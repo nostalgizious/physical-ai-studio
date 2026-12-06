@@ -1,0 +1,118 @@
+# Copyright (C) 2026 Intel Corporation
+# SPDX-License-Identifier: Apache-2.0
+"""Run the camera-estimate, IK-plan controller on the SO-101 rig.
+
+The live loop, device drivers, joint calibration, watchdogs and the shadow/execute
+switch are ``twocam_hardware.run_live``; only the actor is replaced by
+``ikplan_controller.IkPlanController``. The controller plans inside the joint
+ranges of the rig config and slows its plan to the config's joint speeds, the same
+numbers the servo loop enforces.
+
+Start with the gripper hovering over the chosen brick, jaws open.
+
+    py=.venv-duplo/bin/python; ex=examples/duplo_inspection
+    uv --no-config pip install --python $py mujoco==3.10.0 scipy   # once: the planner's dependencies
+    $py $ex/ikplan_hardware.py --config RIG.json --preflight        # no devices: can this rig do the task?
+    $py $ex/ikplan_hardware.py --config RIG.json --seconds 150      # shadow: cameras and encoders, no motion
+    $py $ex/ikplan_hardware.py --config RIG.json --seconds 150 --execute
+
+The arm stands still while a plan is computed (first plan about 6 to 10 s, the
+regrasp plan 3 to 4 s) and after the handoff pose is reached. The log shows each
+state change; the final report lists the estimates and plans.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+from pathlib import Path
+
+import numpy as np
+from ikplan_controller import SQUEEZE, IkPlanController, make_pool
+from ikplan_limits import DECISION_S, JointLimits
+from ikplan_planner import SCENE, decision_targets, plan_clip
+from twocam_scene import YELLOW_CENTER
+
+LOG = logging.getLogger(__name__)
+
+
+class Narrated:
+    """Log the controller's state changes without touching its decisions."""
+
+    def __init__(self, controller: IkPlanController):
+        self.controller, self.last = controller, None
+
+    def __getattr__(self, name):
+        return getattr(self.controller, name)
+
+    def step(self, *observation) -> np.ndarray:
+        target = self.controller.step(*observation)
+        state = self.controller.state
+        if state != self.last:
+            LOG.info("controller: %s", self.controller.status)
+            self.last = state
+        return target
+
+
+def preflight(limits: JointLimits, scene: Path) -> dict:
+    """Without devices: plan a brick at the plate centre inside the rig's limits."""
+    plan = plan_clip(None, [float(v) for v in YELLOW_CENTER], 0.0, scene=scene, limits=limits.to_payload())
+    report = {"limits": limits.describe(), "plannable": bool(plan["ok"]), "error": plan["error"], "plan_wall_s": plan["wall_s"]}
+    if "controls" in plan:
+        targets = decision_targets(plan["controls"])
+        report["planned_duration_s"] = round(len(targets) * DECISION_S, 1)
+        report["duration_at_rig_speeds_s"] = round(len(limits.retime(targets)) * DECISION_S, 1)
+    if not plan["ok"]:
+        report["hint"] = ("The inspection cannot be planned inside this rig's joint ranges. The task needs about "
+                          "shoulder_lift -100..0, elbow_flex 14..90, wrist_flex 25..95, wrist_roll -157..162 degrees.")
+    return report
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--config", type=Path, required=True)
+    parser.add_argument("--scene", type=Path, default=SCENE, help="Rig MuJoCo scene used for kinematics and planning")
+    parser.add_argument("--execute", action="store_true", help="Explicitly enable position commands and torque")
+    parser.add_argument("--seconds", type=float, default=150.0)
+    parser.add_argument("--no-relook", action="store_true", help="Play one plan; no second look before the regrasp")
+    parser.add_argument("--plan-timeout", type=float, default=60.0, help="Stand still and stop if a plan takes longer")
+    parser.add_argument("--grasp-check", action="store_true",
+                        help="Close 0.05 rad tighter than the brick and use the stalled jaw encoder to detect an empty "
+                             "lift, then look and plan again (up to two retries per grasp). Not validated in simulation")
+    parser.add_argument("--preflight", action="store_true", help="Offline: check the rig's limits against the task")
+    parser.add_argument("--save-looks", type=Path,
+                        help="Folder for one image per camera look: both frames with the estimated brick and the "
+                             "encoders' jaw tips drawn in. Check it in a shadow run before --execute")
+    parser.add_argument("--no-align", action="store_true",
+                        help="Do not shift the frames onto the yellow plate's calibrated outline")
+    args = parser.parse_args()
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    limits = JointLimits.from_rig(args.config)
+    if args.preflight:
+        print(json.dumps(preflight(limits, args.scene), indent=2))
+        return
+    import torch
+    from ikplan_planner import registered_offset, rig_model
+    from ikplan_scene import SceneEstimator
+    from twocam_hardware import load_config, run_live
+
+    torch.set_num_threads(1)
+    torch.set_num_interop_threads(1)
+    config = load_config(args.config)
+    plate_offset = registered_offset(config)  # written by rig_register_arm.py; None before registration
+    if plate_offset is None:
+        logging.warning("This rig config has no arm registration: jaw positions may be centimetres off the cameras")
+    estimator = SceneEstimator(rig_model(args.scene, plate_offset), device="cpu", align_plates=not args.no_align,
+                               save_looks=args.save_looks)
+    with make_pool(1) as pool:
+        controller = IkPlanController(estimator, pool, scene=args.scene, relook=not args.no_relook, limits=limits,
+                                      plan_timeout_s=args.plan_timeout, squeeze=SQUEEZE if args.grasp_check else 0.0,
+                                      plate_offset=plate_offset)
+        report = run_live(Narrated(controller), config, execute=args.execute, seconds=args.seconds)
+    report["controller"] = {"final_state": controller.status, "plans": controller.log, "estimates": controller.estimates}
+    print(json.dumps(report, indent=2))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,171 @@
+{
+  "calibration_verified": false,
+  "arm": {
+    "port": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5C94083107-if00",
+    "baudrate": 1000000,
+    "motor_calibration": "follower-calibration.json"
+  },
+  "cameras": {
+    "top": {
+      "type": "realsense",
+      "serial_number": "243722064948",
+      "width": 640,
+      "height": 360,
+      "fps": 30
+    },
+    "side": {
+      "type": "realsense",
+      "serial_number": "409522061795",
+      "width": 640,
+      "height": 360,
+      "fps": 30
+    },
+    "wrist": {
+      "type": "uvc",
+      "device": "/dev/v4l/by-id/usb-Innomaker_Innomaker-U20CAM-1080p-S1_SN0001-video-index0",
+      "backend": "v4l2",
+      "width": 640,
+      "height": 360,
+      "fps": 30
+    }
+  },
+  "joint_calibration": {
+    "shoulder_pan": {
+      "normalized_points": [
+        -2.088677167892456,
+        29.351409912109375
+      ],
+      "radian_points": [
+        0.0,
+        0.7853981633974483
+      ],
+      "safe_rad": [
+        -0.8726646259971648,
+        0.8726646259971648
+      ],
+      "max_velocity_rad_s": 0.3490658503988659,
+      "check_pose": {
+        "kind": "repeat_reference",
+        "normalized": -6.119457721710205,
+        "measured_rad": 0.0,
+        "predicted_rad": -0.10069207620103147
+      }
+    },
+    "shoulder_lift": {
+      "normalized_points": [
+        -0.5067567825317383,
+        87.83783721923828
+      ],
+      "radian_points": [
+        0.0,
+        1.5707963267948966
+      ],
+      "safe_rad": [
+        -0.08726646259971647,
+        1.5707963267948966
+      ],
+      "max_velocity_rad_s": 0.3490658503988659,
+      "check_pose": {
+        "kind": "independent_angle",
+        "normalized": 44.42567443847656,
+        "measured_rad": 0.7853981633974483,
+        "predicted_rad": 0.7989136031856129
+      }
+    },
+    "elbow_flex": {
+      "normalized_points": [
+        8.743169784545898,
+        100.0
+      ],
+      "radian_points": [
+        0.0,
+        1.5707963267948966
+      ],
+      "safe_rad": [
+        -0.17453292519943295,
+        1.5707963267948966
+      ],
+      "max_velocity_rad_s": 0.3490658503988659,
+      "check_pose": {
+        "kind": "independent_angle",
+        "normalized": 48.9071044921875,
+        "measured_rad": 0.7853981633974483,
+        "predicted_rad": 0.6913385108757533
+      }
+    },
+    "wrist_flex": {
+      "normalized_points": [
+        2.721088409423828,
+        91.83673095703125
+      ],
+      "radian_points": [
+        0.0,
+        1.5707963267948966
+      ],
+      "safe_rad": [
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "max_velocity_rad_s": 0.3490658503988659,
+      "check_pose": {
+        "kind": "independent_angle",
+        "normalized": 45.408164978027344,
+        "measured_rad": 0.7853981633974483,
+        "predicted_rad": 0.7524234933250238
+      }
+    },
+    "wrist_roll": {
+      "normalized_points": [
+        -0.2686202824115753,
+        -48.57143020629883
+      ],
+      "radian_points": [
+        0.0,
+        1.5707963267948966
+      ],
+      "safe_rad": [
+        -1.9198621771937625,
+        1.9198621771937625
+      ],
+      "max_velocity_rad_s": 0.3490658503988659,
+      "check_pose": {
+        "kind": "independent_angle",
+        "normalized": -26.83760643005371,
+        "measured_rad": 0.7853981633974483,
+        "predicted_rad": 0.8640173504014257
+      }
+    },
+    "gripper": {
+      "normalized_points": [
+        6.245802402496338,
+        41.1685676574707
+      ],
+      "radian_points": [
+        0.0,
+        0.7853981633974483
+      ],
+      "safe_rad": [
+        -0.08726646259971647,
+        1.5707963267948966
+      ],
+      "max_velocity_rad_s": 0.3490658503988659,
+      "check_pose": {
+        "kind": "independent_angle",
+        "normalized": 75.55406188964844,
+        "measured_rad": 1.5707963267948966,
+        "predicted_rad": 1.5587133296017968
+      }
+    }
+  },
+  "timing": {
+    "max_frame_age_s": 0.15,
+    "max_camera_skew_s": 0.05,
+    "max_joint_age_s": 0.05,
+    "max_joint_camera_skew_s": 0.15,
+    "policy_timeout_s": 0.24,
+    "max_servo_gap_s": 0.05,
+    "max_tracking_error_rad": 0.25,
+    "startup_timeout_s": 8.0,
+    "camera_read_timeout_s": 0.15
+  }
+}

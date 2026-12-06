@@ -1,0 +1,89 @@
+{
+  "dataset": "../data/fullpipe",
+  "config": "artifacts/duplo_inspection/twocam/deployment/rig-5C94083107/rig.json",
+  "samples": {
+    "fit": 24,
+    "held_out": 24
+  },
+  "parameters": {
+    "plate_dx_m": 0.02413,
+    "plate_dy_m": -0.00785,
+    "base_dz_m": 0.00084,
+    "shoulder_pan_offset_rad": -0.06633,
+    "shoulder_lift_offset_rad": 0.009,
+    "elbow_flex_offset_rad": -0.02184,
+    "wrist_flex_offset_rad": 0.12173,
+    "wrist_roll_offset_rad": -1.18346,
+    "gripper_offset_rad": 0.02095
+  },
+  "plate_offset_mm": [
+    24.1,
+    -7.9,
+    0.8
+  ],
+  "joint_offset_deg": {
+    "shoulder_pan": -3.8,
+    "shoulder_lift": 0.52,
+    "elbow_flex": -1.25,
+    "wrist_flex": 6.97,
+    "wrist_roll": -67.81,
+    "gripper": 1.2
+  },
+  "overlap": {
+    "fit": {
+      "before": 0.29,
+      "after": 0.452
+    },
+    "held_out": {
+      "before": 0.266,
+      "after": 0.423
+    }
+  },
+  "gripper_overlap_held_out": {
+    "before": 0.294,
+    "after": 0.514
+  },
+  "roll_scan_best": [
+    [
+      0.523,
+      -75,
+      0
+    ],
+    [
+      0.523,
+      -60,
+      0
+    ],
+    [
+      0.518,
+      -60,
+      20
+    ],
+    [
+      0.516,
+      -75,
+      -20
+    ],
+    [
+      0.513,
+      -45,
+      0
+    ],
+    [
+      0.513,
+      -90,
+      -20
+    ],
+    [
+      0.512,
+      -120,
+      0
+    ],
+    [
+      0.512,
+      -105,
+      -20
+    ]
+  ],
+  "seconds": 262.2
+}

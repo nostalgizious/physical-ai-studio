@@ -1,0 +1,29 @@
+{
+  "torch_vs_native": {
+    "passed": true,
+    "sequences": 3,
+    "steps_per_sequence": 48,
+    "includes_nonzero_hidden": true,
+    "includes_episode_reset": true,
+    "atol": 1e-07,
+    "rtol": 1e-07,
+    "max_abs_error": {
+      "action": 0.0,
+      "next_hidden": 0.0
+    }
+  },
+  "openvino_vs_native": {
+    "passed": true,
+    "sequences": 3,
+    "steps_per_sequence": 48,
+    "includes_nonzero_hidden": true,
+    "includes_episode_reset": true,
+    "atol": 2e-05,
+    "rtol": 2e-05,
+    "max_abs_error": {
+      "action": 1.1920928955078125e-06,
+      "next_hidden": 1.817941665649414e-06
+    }
+  },
+  "device": "CPU"
+}

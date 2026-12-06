@@ -1,0 +1,232 @@
+{
+  "policy": {
+    "name": "vision_student",
+    "source": {
+      "class_path": "twocam_distill.VisionStudent"
+    }
+  },
+  "model": {
+    "runner": {
+      "type": "single_pass"
+    },
+    "artifacts": {
+      "model": "vision_student.xml"
+    }
+  },
+  "metadata": {
+    "created_at": "2026-12-06T07:59:42.358998+00:00",
+    "created_by": "twocam_export.py"
+  },
+  "duplo_export": {
+    "schema_version": 1,
+    "hidden_size": 256,
+    "checkpoint": {
+      "name": "model_0.pt",
+      "sha256": "f6c5a332c8e5f038b3f05850ff8430912cca5e1a2f2ae9390f4f272adcd697a6"
+    },
+    "observation_contract": {
+      "no_reference": true,
+      "progress_clock": true,
+      "heightmap_source": "rgb",
+      "camera_profile": "studio-cad4bf20",
+      "camera_every": 1
+    },
+    "inputs": {
+      "heightmap": {
+        "shape": [
+          1,
+          6,
+          64,
+          64
+        ],
+        "dtype": "uint8"
+      },
+      "wrist": {
+        "shape": [
+          1,
+          3,
+          48,
+          64
+        ],
+        "dtype": "uint8"
+      },
+      "proprio": {
+        "shape": [
+          1,
+          18
+        ],
+        "dtype": "float32"
+      },
+      "clock": {
+        "shape": [
+          1,
+          66
+        ],
+        "dtype": "float32"
+      },
+      "hidden": {
+        "shape": [
+          1,
+          1,
+          256
+        ],
+        "dtype": "float32"
+      }
+    },
+    "outputs": {
+      "action": {
+        "shape": [
+          1,
+          6
+        ],
+        "dtype": "float32"
+      },
+      "next_hidden": {
+        "shape": [
+          1,
+          1,
+          256
+        ],
+        "dtype": "float32"
+      }
+    },
+    "artifact_sha256": {
+      "vision_student.xml": "e9f189fd39873b3cffe0ac5c879ebfb0edb056ce9eb456c84befbd54434d02ed",
+      "vision_student.bin": "0eb6f197fa080482ed11413b56408188dba47523dc850f03bf2ff19e3171ca28"
+    },
+    "deterministic": true,
+    "normalization": "embedded, frozen",
+    "plan": "zeros before normalization; original keep masking and keep-minus-one after normalization",
+    "action": "raw deterministic joint-delta units; apply deployment controller limits before commanding hardware",
+    "actuators": {
+      "order": [
+        "shoulder_pan",
+        "shoulder_lift",
+        "elbow_flex",
+        "wrist_flex",
+        "wrist_roll",
+        "gripper"
+      ],
+      "rad_per_action": [
+        0.1,
+        0.2,
+        0.4,
+        0.35,
+        0.35,
+        0.2
+      ],
+      "action_clip": 1.5,
+      "sim_low_rad": [
+        -1.91986,
+        -1.74533,
+        -1.69,
+        -1.65806,
+        -2.74385,
+        -0.17453
+      ],
+      "sim_high_rad": [
+        1.91986,
+        1.74533,
+        1.69,
+        1.65806,
+        2.84121,
+        1.74533
+      ],
+      "decision_seconds": 0.08
+    },
+    "recurrent_state": "explicit float32 GRU state; zero on every episode/handoff reset",
+    "camera_io": {
+      "profile": "studio-cad4bf20",
+      "fixed_cameras": [
+        "cam_high",
+        "cam_low"
+      ],
+      "fixed_rgb_wh": [
+        256,
+        144
+      ],
+      "fixed_rgb": "uncropped RGB uint8 16:9",
+      "heightmap_channels": [
+        "height_0_to_160mm",
+        "seen",
+        "confidence",
+        "foreground",
+        "top_luma",
+        "side_luma"
+      ],
+      "grid_cell_m": 0.003,
+      "height_max_m": 0.16,
+      "grid_axes": "rows +Y, columns +X from yellow plate center",
+      "wrist": "RGB CHW; full-frame resize to H48 W64",
+      "proprio": "q[6], qvel[6] * 0.3, (last_target[6] - q[6]) / DELTA_SCALE[6]",
+      "clock": "twocam_progress_clock.progress_clock_features; update once per 0.08 s decision"
+    },
+    "source_sha256": {
+      "twocam_distill.py": "5463b399a91550fc434eff77847f2dcf5d37a20b69b8915c6d3ab09a28508e1f",
+      "twocam_camera_rig.py": "c79fd5e407641741887f9933763c91de3a82124449135f3c20925f132ca31cf4",
+      "twocam_fixed_calibration.py": "8e0cf58f101f948f1f461555ef5f5b025bac67bd6f40ab9e23719ef7f12ade11",
+      "twocam_wrist_calibration.py": "35c563d586d17f9824a7ef820ff4976bad6f4b9de7560204b61600aa92ed2cbc",
+      "twocam_rgb_height.py": "e1cee2c69ffcf9a2467b152a547ff620e16278055930c5c59f2a8d53f0ce8898",
+      "twocam_progress_clock.py": "f557a49f2777d47ccd612e054a15922b1746e91db3f70c5e0ae7994fd798de39",
+      "twocam_deploy_contract.py": "d9b06f6e0afa016816d48be96119775fabcc39e21b7500567561e745f40a97ac",
+      "twocam_deploy.py": "d92763cd6e122c99b9dc8983d9e96e8fefa08b506b153b92fd29a43169accaf5",
+      "twocam_export.py": "dbe6fe5afa008cef753be38b78674c5dabec2d57c5aa3b9029cf4c88345c1a9d"
+    },
+    "training_provenance": {
+      "camera_profile": "studio-cad4bf20",
+      "camera_every": 1,
+      "heightmap_source": "rgb",
+      "no_reference": true,
+      "teacher_timing": "state",
+      "offset_starts": false,
+      "teacher_max_seconds": 120.0,
+      "teacher_lift_lead": true,
+      "progress_clock": true,
+      "env_state": {
+        "common_step_counter": 24
+      }
+    },
+    "versions": {
+      "torch": "2.11.0+cpu",
+      "openvino": "2026.5.0-23836-f36b4c17f38-releases/2026/5",
+      "physicalai": "0.4.0"
+    },
+    "compile_options": {
+      "INFERENCE_PRECISION_HINT": "f32",
+      "INFERENCE_NUM_THREADS": 2,
+      "NUM_STREAMS": 1,
+      "ENABLE_CPU_PINNING": false
+    },
+    "parity": {
+      "torch_vs_native": {
+        "passed": true,
+        "sequences": 3,
+        "steps_per_sequence": 48,
+        "includes_nonzero_hidden": true,
+        "includes_episode_reset": true,
+        "atol": 1e-07,
+        "rtol": 1e-07,
+        "max_abs_error": {
+          "action": 0.0,
+          "next_hidden": 0.0
+        }
+      },
+      "openvino_vs_native": {
+        "passed": true,
+        "sequences": 3,
+        "steps_per_sequence": 48,
+        "includes_nonzero_hidden": true,
+        "includes_episode_reset": true,
+        "atol": 2e-05,
+        "rtol": 2e-05,
+        "max_abs_error": {
+          "action": 1.430511474609375e-06,
+          "next_hidden": 1.7881393432617188e-06
+        }
+      },
+      "device": "CPU"
+    }
+  },
+  "format": "policy_package",
+  "version": "1.0"
+}

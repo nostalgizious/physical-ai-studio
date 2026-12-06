@@ -31,7 +31,7 @@ from pathlib import Path
 import numpy as np
 from ikplan_controller import PLAY, SQUEEZE, IkPlanController, make_pool
 from ikplan_limits import DECISION_S, JointLimits
-from ikplan_planner import SCENE, decision_targets, plan_clip
+from ikplan_planner import SCENE, decision_targets, plan_many, registered_offset
 from twocam_scene import YELLOW_CENTER
 
 LOG = logging.getLogger(__name__)
@@ -61,17 +61,28 @@ class Narrated:
         return target
 
 
-def preflight(limits: JointLimits, scene: Path) -> dict:
-    """Without devices: plan a brick at the plate centre inside the rig's limits."""
-    plan = plan_clip(None, [float(v) for v in YELLOW_CENTER], 0.0, scene=scene, limits=limits.to_payload())
-    report = {"limits": limits.describe(), "plannable": bool(plan["ok"]), "error": plan["error"], "plan_wall_s": plan["wall_s"]}
-    if "controls" in plan:
-        targets = decision_targets(plan["controls"])
-        report["planned_duration_s"] = round(len(targets) * DECISION_S, 1)
-        report["duration_at_rig_speeds_s"] = round(len(limits.retime(targets)) * DECISION_S, 1)
-    if not plan["ok"]:
+PREFLIGHT_BRICKS = ((0.0, 0.0, 0.0), (0.03, 0.02, 0.5), (-0.03, -0.025, -0.4), (0.0, 0.04, 0.7), (0.035, -0.03, 0.2),
+                    (-0.02, 0.035, -0.7))  # plate-centre offsets in metres and yaw in radians
+
+
+def preflight(limits: JointLimits, scene: Path, plate_offset=None) -> dict:
+    """Without devices: plan six bricks across the plate inside the rig's limits."""
+    jobs = [("clip", {"measured_q": None, "xy": [float(YELLOW_CENTER[0] + dx), float(YELLOW_CENTER[1] + dy)], "yaw": yaw,
+                      "scene": scene, "limits": limits.to_payload(), "plate_offset": plate_offset})
+            for dx, dy, yaw in PREFLIGHT_BRICKS]
+    plans = plan_many(jobs, workers=3)
+    planned = [plan for plan in plans if plan["ok"]]
+    report = {"limits": limits.describe(), "plate_offset_m": plate_offset, "plannable": bool(planned),
+              "bricks_planned": f"{len(planned)} of {len(plans)}",
+              "errors": sorted({str(plan["error"]) for plan in plans if plan["error"]}),
+              "plan_wall_s": [round(plan["wall_s"], 1) for plan in plans]}
+    if planned:
+        targets = [decision_targets(plan["controls"]) for plan in planned]
+        report["planned_duration_s"] = round(float(np.median([len(t) for t in targets])) * DECISION_S, 1)
+        report["duration_at_rig_speeds_s"] = round(float(np.median([len(limits.retime(t)) for t in targets])) * DECISION_S, 1)
+    else:
         report["hint"] = ("The inspection cannot be planned inside this rig's joint ranges. The task needs about "
-                          "shoulder_lift -100..0, elbow_flex 14..90, wrist_flex 25..95, wrist_roll -157..162 degrees.")
+                          "shoulder_lift -100..0, elbow_flex 14..90, wrist_flex 25..95, wrist_roll -157..110 degrees.")
     return report
 
 
@@ -99,10 +110,10 @@ def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     limits = JointLimits.from_rig(args.config)
     if args.preflight:
-        print(json.dumps(preflight(limits, args.scene), indent=2))
+        print(json.dumps(preflight(limits, args.scene, registered_offset(json.loads(args.config.read_text()))), indent=2))
         return
     import torch
-    from ikplan_planner import registered_offset, rig_model
+    from ikplan_planner import rig_model
     from ikplan_scene import SceneEstimator
     from twocam_hardware import load_config, run_live
 

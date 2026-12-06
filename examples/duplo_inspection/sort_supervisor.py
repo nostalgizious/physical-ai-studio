@@ -12,7 +12,8 @@ parts, once per brick:
    over: camera estimate, IK plan (the arm waits in place for it), pick, two views,
    set-down, second look, regrasp, two views, studs-up hover. While the jaws are
    closed, wrist/side frame pairs go to the held-brick anomaly inspector
-   (``sort_anomaly``) in a background thread.
+   (``sort_anomaly``; started automatically from ``Tom/`` with ``.venv-detector``)
+   in a background thread.
 3. ``place``: after a short dwell the verdict picks the VLA task: the orange tray
    for a defect, the green tray for a good brick. The VLA places the brick and
    returns to standby; then the next brick starts.
@@ -27,7 +28,7 @@ yellow plate's calibrated outline (``ikplan_scene.PlateAlignment``).
 
     py=.venv-duplo/bin/python; ex=examples/duplo_inspection
     $py $ex/sort_supervisor.py --config RIG.json --vla SMOLVLA_EXPORT_DIR --vla-device GPU \\
-        --anomaly http://127.0.0.1:8765 --bricks 3 --seconds 400            # shadow: no motion
+        --bricks 3 --seconds 400                                            # shadow: no motion
     ... add --execute to move the arm
 
 Timing is counted in 80 ms decisions, so the sequence is the same in tests.
@@ -310,7 +311,10 @@ def main() -> None:
     parser.add_argument("--vla", type=Path, required=True, help="SmolVLA export directory (manifest.json, OpenVINO IR)")
     parser.add_argument("--vla-backend", default="openvino")
     parser.add_argument("--vla-device", default="GPU", help="OpenVINO device for the VLA: GPU (integrated Arc), CPU, NPU")
-    parser.add_argument("--anomaly", help="Tom/ folder (in process) or http://host:port of 'sort_anomaly.py serve'")
+    parser.add_argument("--anomaly", default="auto",
+                        help="auto (the repository's Tom/ detector, started here), none, a Tom/ folder, or the "
+                             "http://host:port of a running 'sort_anomaly.py serve'")
+    parser.add_argument("--anomaly-python", help="Python of the detector's environment (default .venv-detector)")
     parser.add_argument("--uncertain-as", choices=("defect", "good"), default="defect",
                         help="Tray for a brick the inspector could not score")
     parser.add_argument("--bricks", type=int, default=1)
@@ -338,7 +342,11 @@ def main() -> None:
     with make_pool(1) as pool:
         inspection = IkPlanController(estimator, pool, relook=not args.no_relook, limits=JointLimits.from_rig(args.config),
                                       plate_offset=plate_offset)
-        supervisor = SortSupervisor(vla, inspection, ArmKinematics(model), inspector=make_inspector(args.anomaly),
+        inspector = make_inspector(args.anomaly, args.anomaly_python)
+        if inspector is None:
+            logging.warning("No anomaly detector: every brick goes to the %s tray",
+                            "orange" if args.uncertain_as == "defect" else "green")
+        supervisor = SortSupervisor(vla, inspection, ArmKinematics(model), inspector=inspector,
                                     bricks=args.bricks, uncertain_as=args.uncertain_as)
         report = run_live(Narrated(supervisor), config, execute=args.execute, seconds=args.seconds, require_16x9=False)
     report["supervisor"] = {"final": supervisor.status, "events": supervisor.events, "verdicts": supervisor.verdicts,

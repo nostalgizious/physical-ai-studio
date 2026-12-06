@@ -29,7 +29,7 @@ import logging
 from pathlib import Path
 
 import numpy as np
-from ikplan_controller import SQUEEZE, IkPlanController, make_pool
+from ikplan_controller import PLAY, SQUEEZE, IkPlanController, make_pool
 from ikplan_limits import DECISION_S, JointLimits
 from ikplan_planner import SCENE, decision_targets, plan_clip
 from twocam_scene import YELLOW_CENTER
@@ -38,10 +38,14 @@ LOG = logging.getLogger(__name__)
 
 
 class Narrated:
-    """Log the controller's state changes without touching its decisions."""
+    """Log the controller's state changes without touching its decisions.
 
-    def __init__(self, controller: IkPlanController):
-        self.controller, self.last = controller, None
+    With a ``scorer`` (``sort_anomaly.AsyncScorer``) the wrist/side frames go to the
+    anomaly inspector while the plan plays with closed jaws.
+    """
+
+    def __init__(self, controller: IkPlanController, scorer=None):
+        self.controller, self.last, self.scorer = controller, None, scorer
 
     def __getattr__(self, name):
         return getattr(self.controller, name)
@@ -49,6 +53,8 @@ class Narrated:
     def step(self, *observation) -> np.ndarray:
         target = self.controller.step(*observation)
         state = self.controller.state
+        if self.scorer is not None and state == PLAY and target[5] < 0.30:
+            self.scorer.offer(observation[2], observation[1])
         if state != self.last:
             LOG.info("controller: %s", self.controller.status)
             self.last = state
@@ -84,6 +90,9 @@ def main() -> None:
     parser.add_argument("--save-looks", type=Path,
                         help="Folder for one image per camera look: both frames with the estimated brick and the "
                              "encoders' jaw tips drawn in. Check it in a shadow run before --execute")
+    parser.add_argument("--anomaly", default="auto",
+                        help="Anomaly detector: auto (the repository's Tom/ with .venv-detector), none, a Tom/ "
+                             "folder, or the http://host:port of a running 'sort_anomaly.py serve'")
     parser.add_argument("--no-align", action="store_true",
                         help="Do not shift the frames onto the yellow plate's calibrated outline")
     args = parser.parse_args()
@@ -109,7 +118,16 @@ def main() -> None:
         controller = IkPlanController(estimator, pool, scene=args.scene, relook=not args.no_relook, limits=limits,
                                       plan_timeout_s=args.plan_timeout, squeeze=SQUEEZE if args.grasp_check else 0.0,
                                       plate_offset=plate_offset)
-        report = run_live(Narrated(controller), config, execute=args.execute, seconds=args.seconds)
+        from sort_anomaly import AsyncScorer, VerdictTracker, make_inspector
+
+        tracker = VerdictTracker()
+        inspector = make_inspector(args.anomaly)
+        scorer = None if inspector is None else AsyncScorer(inspector, tracker)
+        report = run_live(Narrated(controller, scorer), config, execute=args.execute, seconds=args.seconds)
+        if scorer is not None:
+            scorer.wait(5)
+            report["anomaly"] = tracker.summary()
+            logging.info("anomaly verdict: %s", report["anomaly"])
     report["controller"] = {"final_state": controller.status, "plans": controller.log, "estimates": controller.estimates}
     print(json.dumps(report, indent=2))
 

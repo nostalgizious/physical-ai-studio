@@ -1,0 +1,160 @@
+{
+  "calibration_verified": false,
+  "arm": {
+    "port": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5C94083107-if00",
+    "baudrate": 1000000,
+    "motor_calibration": "follower-calibration.json"
+  },
+  "cameras": {
+    "top": {
+      "type": "realsense",
+      "serial_number": "243722064948",
+      "width": 640,
+      "height": 360,
+      "fps": 30
+    },
+    "side": {
+      "type": "realsense",
+      "serial_number": "409522061795",
+      "width": 640,
+      "height": 360,
+      "fps": 30
+    },
+    "wrist": {
+      "type": "uvc",
+      "device": "/dev/v4l/by-id/usb-Innomaker_Innomaker-U20CAM-1080p-S1_SN0001-video-index0",
+      "backend": "v4l2",
+      "width": 640,
+      "height": 360,
+      "fps": 30
+    }
+  },
+  "joint_calibration": {
+    "shoulder_pan": {
+      "normalized_points": [
+        -2.088677167892456,
+        29.351409912109375
+      ],
+      "radian_points": [
+        -0.06633149178644934,
+        0.7190666716109989
+      ],
+      "safe_rad": [
+        -1.9198621771937625,
+        1.9198621771937625
+      ],
+      "max_velocity_rad_s": 1.0471975511965976
+    },
+    "shoulder_lift": {
+      "normalized_points": [
+        -0.5067567825317383,
+        87.83783721923828
+      ],
+      "radian_points": [
+        0.008995742111739381,
+        1.579792068906636
+      ],
+      "safe_rad": [
+        -1.7453292519943295,
+        1.7453292519943295
+      ],
+      "max_velocity_rad_s": 1.0471975511965976
+    },
+    "elbow_flex": {
+      "normalized_points": [
+        8.743169784545898,
+        100.0
+      ],
+      "radian_points": [
+        -0.02184061510317593,
+        1.5489557116917205
+      ],
+      "safe_rad": [
+        -1.6755160819145565,
+        1.6755160819145565
+      ],
+      "max_velocity_rad_s": 1.0471975511965976
+    },
+    "wrist_flex": {
+      "normalized_points": [
+        2.721088409423828,
+        91.83673095703125
+      ],
+      "radian_points": [
+        0.12172853363214597,
+        1.6925248604270426
+      ],
+      "safe_rad": [
+        -1.6580627893946132,
+        1.6580627893946132
+      ],
+      "max_velocity_rad_s": 1.0471975511965976
+    },
+    "wrist_roll": {
+      "normalized_points": [
+        -0.2686202824115753,
+        -48.57143020629883
+      ],
+      "radian_points": [
+        -1.183463664437205,
+        0.3873326623576916
+      ],
+      "safe_rad": [
+        -2.7401669256310974,
+        1.9198621771937625
+      ],
+      "max_velocity_rad_s": 1.0471975511965976
+    },
+    "gripper": {
+      "normalized_points": [
+        6.245802402496338,
+        41.1685676574707
+      ],
+      "radian_points": [
+        0.020945366346291943,
+        0.8063435297437402
+      ],
+      "safe_rad": [
+        -0.17453292519943295,
+        1.7453292519943295
+      ],
+      "max_velocity_rad_s": 1.0471975511965976
+    }
+  },
+  "timing": {
+    "max_frame_age_s": 0.15,
+    "max_camera_skew_s": 0.05,
+    "max_joint_age_s": 0.05,
+    "max_joint_camera_skew_s": 0.15,
+    "policy_timeout_s": 0.24,
+    "max_servo_gap_s": 0.05,
+    "max_tracking_error_rad": 0.25,
+    "startup_timeout_s": 8.0,
+    "camera_read_timeout_s": 0.15
+  },
+  "arm_registration": {
+    "dataset": "../data/fullpipe",
+    "parameters": {
+      "plate_dx_m": 0.02413,
+      "plate_dy_m": -0.00785,
+      "base_dz_m": 0.00084,
+      "shoulder_pan_offset_rad": -0.06633,
+      "shoulder_lift_offset_rad": 0.009,
+      "elbow_flex_offset_rad": -0.02184,
+      "wrist_flex_offset_rad": 0.12173,
+      "wrist_roll_offset_rad": -1.18346,
+      "gripper_offset_rad": 0.02095
+    },
+    "overlap": {
+      "fit": {
+        "before": 0.29,
+        "after": 0.452
+      },
+      "held_out": {
+        "before": 0.266,
+        "after": 0.423
+      }
+    }
+  },
+  "limits_note": "Widened for the inspection plan on 2026-12-06: ranges in registered joint angles, 60 deg/s. calibration_verified stays false until the shadow run's look overlays have been checked on the rig."
+}

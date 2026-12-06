@@ -1,21 +1,22 @@
 # Copyright (C) 2026 Intel Corporation
 # SPDX-License-Identifier: Apache-2.0
-"""Bridge from the held-brick anomaly inspector to the sort supervisor.
+"""The held-brick anomaly inspector for the sort supervisor and the IK inspection.
 
-The inspector is Tom's ``held_inspection.model.HeldInspector`` (branch ``TheRat``,
-folder ``Tom/``): YOLO finds the brick in the jaws in the wrist and side views,
-PatchCore plus a surface classifier score it, and ``inspect(wrist_bgr, side_bgr)``
-returns a fused margin: >= 0 alert, < 0 clear, ``None`` no scored target yet.
+The inspector is Tom's ``held_inspection.model.HeldInspector`` (``Tom/held_inspection``
+with its weights in ``data/teleop_capture/held_inspection_v1``): YOLO finds the
+brick in the jaws in the wrist and side views, PatchCore plus a surface classifier
+score it, and ``inspect(wrist_bgr, side_bgr)`` returns a fused margin: >= 0 its own
+alert, < 0 clear, ``None`` no scored target.
 
-Two ways to reach it:
+Its packages (anomalib, ultralytics) live in their own environment,
+``.venv-detector`` (``setup_rig_env.sh`` creates it), so they cannot disturb the
+arm's. ``make_inspector`` therefore starts this file's small server with that
+environment's Python and talks to it over localhost; the controllers do that
+themselves, nothing has to be started by hand. Other ways in:
 
-* ``TomInspector(TOM_FOLDER)``: in this process. Needs that folder (with its
-  ``data/teleop_capture/held_inspection_v1`` weights two levels up, as on the branch)
-  and its dependencies (torch, anomalib, ultralytics, opencv) in this environment.
-* ``HttpInspector(URL)``: the inspector runs where it already works (the rig PC's
-  ``hackathon`` Conda environment) behind the small server in this file::
-
-      python sort_anomaly.py serve --tom PATH/TO/Tom --port 8765
+    # one pair of images, or a live server for something else to call
+    .venv-detector/bin/python examples/duplo_inspection/sort_anomaly.py check WRIST.png SIDE.png
+    .venv-detector/bin/python examples/duplo_inspection/sort_anomaly.py serve --port 8765
 
 ``VerdictTracker`` turns the per-frame margins collected while the brick is held
 into one verdict for the brick: ``defect``, ``good`` or ``uncertain``.
@@ -25,15 +26,23 @@ into one verdict for the brick: ``defect``, ``good`` or ``uncertain``.
 from __future__ import annotations
 
 import argparse
+import atexit
 import base64
 import json
+import socket
+import subprocess
 import sys
 import threading
+import time
 import urllib.request
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 
 import numpy as np
+
+ROOT = Path(__file__).resolve().parents[2]
+TOM = ROOT / "Tom"
+DETECTOR_PYTHON = ROOT / ".venv-detector/bin/python"
 
 
 def _margin(value) -> float | None:
@@ -71,7 +80,7 @@ class HttpInspector:
 
         body = {}
         for name, frame in (("wrist", wrist_rgb), ("side", side_rgb)):
-            ok, encoded = cv2.imencode(".jpg", np.ascontiguousarray(frame[..., ::-1]), [cv2.IMWRITE_JPEG_QUALITY, 95])
+            ok, encoded = cv2.imencode(".png", np.ascontiguousarray(frame[..., ::-1]))  # lossless: the score reads texture
             if not ok:
                 raise ValueError(f"{name}: frame could not be encoded")
             body[name] = base64.b64encode(encoded.tobytes()).decode()
@@ -81,11 +90,63 @@ class HttpInspector:
             return json.loads(response.read())
 
 
-def make_inspector(spec: str | None):
-    """``http(s)://...`` -> the server; a folder -> in process; ``None`` -> no detector."""
-    if not spec:
+class DetectorServer:
+    """``sort_anomaly.py serve`` as a child process in the detector's environment."""
+
+    def __init__(self, tom_folder: Path = TOM, python: Path = DETECTOR_PYTHON, startup_s: float = 120.0):
+        with socket.socket() as probe:
+            probe.bind(("127.0.0.1", 0))
+            port = probe.getsockname()[1]
+        self.url = f"http://127.0.0.1:{port}"
+        self.process = subprocess.Popen(  # noqa: S603 - our own script with the operator's paths
+            [str(python), str(Path(__file__).resolve()), "serve", "--tom", str(tom_folder), "--port", str(port)])
+        atexit.register(self.close)
+        deadline = time.monotonic() + startup_s
+        while True:
+            if self.process.poll() is not None:
+                raise RuntimeError(f"The detector server exited with code {self.process.returncode}; run "
+                                   f"'{python} {Path(__file__).name} check WRIST.png SIDE.png' to see why")
+            try:
+                with urllib.request.urlopen(self.url + "/health", timeout=1.0):  # noqa: S310 - localhost
+                    return
+            except OSError:
+                if time.monotonic() > deadline:
+                    self.close()
+                    raise RuntimeError("The detector server did not come up in time") from None
+                time.sleep(0.3)
+
+    def close(self) -> None:
+        if self.process.poll() is None:
+            self.process.terminate()
+            try:
+                self.process.wait(5)
+            except subprocess.TimeoutExpired:
+                self.process.kill()
+
+
+def make_inspector(spec: str | None = "auto", python: str | Path | None = None):
+    """The inspector a controller should use.
+
+    ``auto``: the repository's ``Tom`` folder, if it and the detector environment
+    exist, else none. ``none``: no detector. ``http(s)://...``: a server that is
+    already running. A folder: that ``Tom`` folder, served by ``python`` (default
+    ``.venv-detector``), or loaded in this process when ``python`` is ``here``.
+    """
+    python = DETECTOR_PYTHON if python is None else python
+    if spec in (None, "", "none"):
         return None
-    return HttpInspector(spec) if spec.startswith(("http://", "https://")) else TomInspector(Path(spec))
+    if spec == "auto":
+        if not ((TOM / "held_inspection/model.py").is_file() and Path(python).is_file()):
+            return None
+        spec = str(TOM)
+    if spec.startswith(("http://", "https://")):
+        return HttpInspector(spec)
+    if str(python) == "here":
+        return TomInspector(Path(spec))
+    server = DetectorServer(Path(spec), Path(python))
+    inspector = HttpInspector(server.url)
+    inspector.server = server
+    return inspector
 
 
 class VerdictTracker:
@@ -165,6 +226,11 @@ def serve(tom_folder: Path, host: str, port: int, deployment: Path | None) -> No
     lock = threading.Lock()
 
     class Handler(BaseHTTPRequestHandler):
+        def do_GET(self) -> None:  # noqa: N802 - http.server API
+            self.send_response(200 if self.path.rstrip("/") == "/health" else 404)
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+
         def do_POST(self) -> None:  # noqa: N802 - http.server API
             if self.path.rstrip("/") != "/inspect":
                 self.send_error(404)
@@ -191,9 +257,24 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest="command", required=True)
     server = commands.add_parser("serve")
-    server.add_argument("--tom", type=Path, required=True, help="The Tom/ folder of the TheRat branch")
+    server.add_argument("--tom", type=Path, default=TOM, help="Folder that holds held_inspection/")
     server.add_argument("--deployment", type=Path, help="Another deployment.json or model folder")
     server.add_argument("--host", default="127.0.0.1")
     server.add_argument("--port", type=int, default=8765)
+    check = commands.add_parser("check", help="Score wrist/side image pairs and print the per-brick verdict")
+    check.add_argument("images", type=Path, nargs="+", help="WRIST SIDE [WRIST SIDE ...]: frames of one held brick")
+    check.add_argument("--tom", type=Path, default=TOM)
     args = parser.parse_args()
-    serve(args.tom, args.host, args.port, args.deployment)
+    if args.command == "serve":
+        serve(args.tom, args.host, args.port, args.deployment)
+    else:
+        import cv2
+
+        if len(args.images) % 2:
+            parser.error("Give the images in wrist, side pairs")
+        local, tracker = TomInspector(args.tom), VerdictTracker(min_scored=1)
+        for wrist, side in zip(args.images[::2], args.images[1::2], strict=True):
+            sample = local.score(cv2.imread(str(wrist))[..., ::-1], cv2.imread(str(side))[..., ::-1])
+            tracker.add(sample)
+            print(wrist.name, json.dumps(sample))
+        print(json.dumps(tracker.summary()))

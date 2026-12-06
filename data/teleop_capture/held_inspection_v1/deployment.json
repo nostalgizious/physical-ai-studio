@@ -1,0 +1,101 @@
+{
+  "model_folder": "four_color_luminance",
+  "camera_model_folders": {
+    "wrist": "four_color_luminance",
+    "side": "."
+  },
+  "fusion": {
+    "mode": "either_view"
+  },
+  "view_validation": {
+    "wrist": {
+      "four_color_luminance": {
+        "n": 80,
+        "tn": 58,
+        "fp": 2,
+        "fn": 0,
+        "tp": 20,
+        "recall": 1.0,
+        "specificity": 0.9666666666666667,
+        "auroc": 0.9925
+      },
+      ".": {
+        "n": 80,
+        "tn": 57,
+        "fp": 3,
+        "fn": 0,
+        "tp": 20,
+        "recall": 1.0,
+        "specificity": 0.95,
+        "auroc": 0.9641666666666666
+      }
+    },
+    "side": {
+      "four_color_luminance": {
+        "n": 75,
+        "tn": 51,
+        "fp": 8,
+        "fn": 2,
+        "tp": 14,
+        "recall": 0.875,
+        "specificity": 0.864406779661017,
+        "auroc": 0.8453389830508475
+      },
+      ".": {
+        "n": 75,
+        "tn": 53,
+        "fp": 6,
+        "fn": 2,
+        "tp": 14,
+        "recall": 0.875,
+        "specificity": 0.8983050847457628,
+        "auroc": 0.9110169491525424
+      }
+    }
+  },
+  "paired_validation": {
+    "n": 80,
+    "tn": 52,
+    "fp": 8,
+    "fn": 0,
+    "tp": 20,
+    "recall": 1.0,
+    "specificity": 0.8666666666666667,
+    "auroc": 0.9633333333333333,
+    "total_poses": 82,
+    "unscored_positive": 0,
+    "unscored_negative": 0,
+    "no_visible_target_or_uncertain": 2,
+    "no_evidence_but_scored": 0
+  },
+  "surface_folder": "surface_v2/releases/37c7eac3725bf306",
+  "surface_validation": {
+    "outcomes": {
+      "Healthy/alert": 2,
+      "Healthy/clear": 57,
+      "Defective/alert": 20,
+      "Healthy/incomplete": 1,
+      "empty/incomplete": 2
+    },
+    "colors": {
+      "uncertain_or_wrong": 1,
+      "correct": 79
+    },
+    "by_view": {
+      "wrist/no_visible_defect/clear": 59,
+      "side/no_visible_defect/alert": 1,
+      "side/no_visible_defect/clear": 58,
+      "wrist/visible_defect/alert": 20,
+      "side/no_visible_defect/missing": 4,
+      "side/visible_defect/missing": 1,
+      "side/visible_defect/alert": 16,
+      "wrist/no_visible_defect/alert": 1,
+      "wrist/no_target/missing": 2,
+      "side/no_target/missing": 2
+    },
+    "visible_defect_poses": {
+      "wrist/alert": 3,
+      "wrist+side/alert": 17
+    }
+  }
+}

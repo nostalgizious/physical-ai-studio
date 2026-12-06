@@ -58,6 +58,10 @@ class ProcessRunTest(unittest.TestCase):
             self.assertEqual(rows[0]["state"], "sync_gap")
             self.assertEqual(rows[-1]["state"], "sync_gap")
             self.assertTrue(all(not r["paired_margin"] for r in rows if r["state"] == "sync_gap"))
+            self.assertTrue(all(not r["smoothed_margin"] for r in rows if r["state"] == "sync_gap"))
+            alert_row = next(r for r in rows if r["state"] == "alert")
+            self.assertEqual(alert_row["frame_state"], "alert")
+            self.assertEqual(float(alert_row["smoothed_margin"]), float(alert_row["paired_margin"]))
             whole_gap = next(r for r in rows if float(r["time_s"]) == 0.5)
             self.assertEqual(whole_gap["state"], "sync_gap")
             for alert in result["alerts"]:

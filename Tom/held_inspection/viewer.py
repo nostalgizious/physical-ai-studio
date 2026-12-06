@@ -15,10 +15,12 @@ from tkinter import filedialog
 import cv2 as cv
 
 from Tom.duplo_auto.gui import AMBER, BG, GREEN, LINE, MUTED, RED, WHITE, button, label, photo
+from Tom.src.perception.datasets.timelapse import record_window
 
 from .dataset import OUT, ROLES, frame_path, records
-from .process_run import RUNS, analyze, decision, inspect_pair, new_folder
+from .process_run import RUNS, analyze, inspect_pair, new_folder
 from .sources import MAX_SKEW, PairedVideos, live_pairs
+from .temporal import VideoScore, decision
 
 
 class Viewer:
@@ -31,6 +33,10 @@ class Viewer:
         root.geometry(f"{min(1180, root.winfo_screenwidth() - 60)}x{min(800, root.winfo_screenheight() - 90)}")
         root.minsize(820, 580)
         self.pool = ThreadPoolExecutor(max_workers=1)
+        self.gui_pool = ThreadPoolExecutor(max_workers=1)
+        self.gui_stop = Event()
+        self.gui_job = None
+        self.gui_path = None
         self.queue = Queue()
         self.finished = Queue()
         self.stop = Event()
@@ -44,6 +50,7 @@ class Viewer:
         self.index = 0
         self.is_review = True
         self.last = None
+        self.last_verdict = None
         self.job = None
         self.mode = "review"
         latest_report = max(RUNS.glob("**/report.html"), key=lambda p: p.stat().st_mtime, default=None)
@@ -78,10 +85,14 @@ class Viewer:
         self.analyze_btn.pack(side="left", padx=6)
         self.report_btn = button(tools, "Open results", self.open_results)
         self.report_btn.pack(side="left")
+        self.gui_btn = button(tools, "Record GUI", self.toggle_gui_recording)
+        self.gui_btn.pack(side="left", padx=6)
         button(tools, "Arm controls", self.arm_controls).pack(side="right")
         self.run_status = label(tools, "", 10, color=MUTED)
         self.run_status.pack(side="left", padx=8)
         self.report_btn.config(state="normal" if self.result_folder else "disabled")
+        self.gui_status = label(self.root, "", 10, color=MUTED)
+        self.gui_status.bind("<Button-1>", lambda _: os.startfile(self.gui_path) if self.gui_path else None)
         bar = tk.Frame(self.root, bg=WHITE, padx=14, pady=8)
         bar.pack(fill="x", padx=20, pady=4)
         self.verdict = label(bar, "Loading inspection", 18, bold=True, bg=WHITE)
@@ -156,6 +167,42 @@ class Viewer:
         if self.result_folder:
             report = self.result_folder / "report.html"
             os.startfile(report if report.is_file() else self.result_folder)
+
+    def toggle_gui_recording(self) -> None:
+        """Record the displayed inspector independently of inference and raw camera capture."""
+        if self.closing:
+            return
+        if self.gui_job is not None:
+            self.gui_stop.set()
+            self.gui_btn.config(text="Saving GUI…", state="disabled")
+            return
+        self.gui_path = None
+        self.gui_stop.clear()
+        self.gui_started = monotonic()
+        self.gui_status.config(text="Recording inspector window…", fg=RED, cursor="")
+        self.gui_status.pack(after=self.gui_btn.master, fill="x", padx=20)
+        self.gui_btn.config(text="Stop GUI recording")
+        self.gui_job = self.gui_pool.submit(
+            record_window, int(self.root.frame(), 16), RUNS / "gui_recordings", self.gui_stop, realtime=True
+        )
+
+    def poll_gui_recording(self) -> None:
+        if self.gui_job is None:
+            return
+        if not self.gui_job.done():
+            seconds = int(monotonic() - self.gui_started)
+            self.gui_status.config(text=f"Recording GUI   {seconds // 60}:{seconds % 60:02}")
+            return
+        try:
+            self.gui_path = self.gui_job.result()
+            if self.gui_path:
+                self.gui_status.config(text=f"Open saved GUI video  ·  {self.gui_path.name}", fg=GREEN, cursor="hand2")
+            else:
+                self.gui_status.config(text="GUI recording ended before the window could be captured.", fg=AMBER)
+        except Exception as exc:
+            self.gui_status.config(text=f"GUI recording failed: {exc}", fg=RED)
+        self.gui_job = None
+        self.gui_btn.config(text="Record GUI", state="normal")
 
     def arm_controls(self) -> None:
         """Reuse the arm-only worker while the inspector owns the cameras."""
@@ -235,12 +282,19 @@ class Viewer:
             self.job = self.pool.submit(self.run, self.generation, self.stop, self.pause, mode, argument)
 
     def run(self, generation: int, stop: Event, pause: Event, mode: str, argument: dict | tuple | list | None) -> None:
-        def emit(message: str, result: tuple | None = None) -> None:
-            if not stop.is_set():
-                self.queue.put((generation, message, result))
+        history = VideoScore()
 
-        def inspect(frames: tuple | list, message: str) -> None:
-            emit(message, inspect_pair(self.model, frames))
+        def emit(message: str, result: tuple | None = None) -> None:
+            if result is None:
+                history.reset()
+            if not stop.is_set():
+                self.queue.put((generation, message, result, history.current))
+
+        def inspect(frames: tuple | list, message: str, timestamp: float | None = None) -> None:
+            result = inspect_pair(self.model, frames)
+            if timestamp is not None:
+                history.update(timestamp, *result[1:4])
+            emit(message, result)
 
         folder = None
         detail = ""
@@ -261,7 +315,7 @@ class Viewer:
                 source = str(spec.resolve())
                 if spec.is_file():
                     source += " / " + str(json.loads(spec.read_text()).get("surface_folder", ""))
-                summary = analyze(paths, folder, self.model, stop, emit, source)
+                summary = analyze(paths, folder, self.model, stop, emit, source, history=history)
                 detail = f"{summary['status'].title()} · {summary['samples']} samples · {len(summary['alerts'])} alert intervals"
             elif mode == "record":
                 folder = new_folder()
@@ -273,7 +327,8 @@ class Viewer:
                         else:
                             if first is None:
                                 first = monotonic()
-                            inspect(frames, f"Recording · {monotonic() - first:.1f} s")
+                            elapsed = monotonic() - first
+                            inspect(frames, f"Recording · {elapsed:.1f} s", elapsed)
                 if not all((folder / f"{c}.mp4").exists() for c in ROLES):
                     completed_mode = "error"
                     detail = "Recording ended before both cameras supplied video."
@@ -284,6 +339,7 @@ class Viewer:
             elif mode == "videos":
                 with closing(PairedVideos(*argument)) as pair:
                     start = monotonic()
+                    previous = None
                     while not stop.is_set():
                         if pause.is_set():
                             paused_at = monotonic()
@@ -297,8 +353,12 @@ class Viewer:
                             return
                         frames, skew = pair.read(elapsed)
                         if skew <= MAX_SKEW and pair.age(elapsed) <= MAX_SKEW:
-                            inspect(frames, f"{elapsed:.1f} / {pair.duration:.1f} s   ·   {pair.sync}")
+                            indices = tuple(pair.indices)
+                            if indices != previous:
+                                inspect(frames, f"{elapsed:.1f} / {pair.duration:.1f} s   ·   {pair.sync}", elapsed)
+                                previous = indices
                         else:
+                            previous = None
                             emit("Waiting for matching video timestamps")
                         stop.wait(0.025)
             else:
@@ -306,7 +366,7 @@ class Viewer:
                     if frames is None:
                         emit(status)
                     else:
-                        inspect(frames, status)
+                        inspect(frames, status, monotonic())
         except Exception as exc:
             detail = str(exc) or type(exc).__name__
             completed_mode = "error"
@@ -317,6 +377,7 @@ class Viewer:
 
     def clear(self, message: str) -> None:
         self.last = None
+        self.last_verdict = None
         self.photos.clear()
         self.verdict.config(text="Inspection paused", fg=AMBER)
         self.score.config(text="")
@@ -330,11 +391,16 @@ class Viewer:
     def draw(self) -> None:
         images, margins, delta, brick, _ = self.last
         state, word = decision(margins, delta)
+        score = "Unscored" if delta is None else f"Frame {delta:+.2f}"
+        if self.last_verdict is not None:
+            state, word = self.last_verdict.state, self.last_verdict.text
+            if self.last_verdict.score is not None:
+                score = f"Avg {self.last_verdict.score:+.2f}   ·   {score}"
         color = {"alert": RED, "clear": GREEN}.get(state, AMBER)
         self.verdict.config(text=word, fg=color)
         swatches = {"Red": "#fce3e0", "Blue": "#dfebfb", "White": "#ebedf0", "Yellow": "#fff0ad"}
         self.brick.config(text=f"  Held brick · {brick}  " if brick else "", bg=swatches.get(brick, WHITE))
-        self.score.config(text="Unscored" if delta is None else f"Paired {delta:+.2f}   /   cutoff 0.00")
+        self.score.config(text=score if delta is None else f"{score}   /   cutoff 0.00")
         self.photos.clear()
         for role, views, margin in zip(ROLES, images, margins):
             number, *panels = self.panels[role]
@@ -354,6 +420,7 @@ class Viewer:
                     panel.create_image(w / 2, h / 2, image=pixels)
 
     def poll(self) -> None:
+        self.poll_gui_recording()
         latest = None
         try:
             while True:
@@ -363,7 +430,7 @@ class Viewer:
         except Empty:
             pass
         if latest:
-            _, message, result = latest
+            _, message, result, self.last_verdict = latest
             if result is None:
                 self.clear(message)
             else:
@@ -401,15 +468,17 @@ class Viewer:
             return
         self.closing = True
         self.stop.set()
+        self.gui_stop.set()
         if self.teleop and self.teleop.proc:
             self.teleop.stop()
             self.root.after(100, self.close)
             return
-        if self.job is not None and not self.job.done():
+        if any(job is not None and not job.done() for job in (self.job, self.gui_job)):
             self.run_status.config(text="Finishing current run…")
             self.root.after(100, self.close)
             return
         self.pool.shutdown(wait=False, cancel_futures=True)
+        self.gui_pool.shutdown(wait=False, cancel_futures=True)
         self.root.destroy()
 
 

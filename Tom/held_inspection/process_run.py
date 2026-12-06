@@ -19,6 +19,7 @@ import numpy as np
 from .brick_color import held_color
 from .dataset import ROLES, ROOT
 from .sources import MAX_SKEW, PairedVideos
+from .temporal import Verdict, VideoScore, decision
 
 RUNS = ROOT.parent / "inspection_runs"
 RATE = 10
@@ -77,19 +78,9 @@ def inspect_pair(model: "HeldInspector", frames: Sequence[np.ndarray]) -> tuple:
     return images, margins, delta, held_color(views), (monotonic() - start) * 1000
 
 
-def decision(margins: Sequence, delta: float | None) -> tuple[str, str]:
-    missing = [c for c, v in zip(ROLES, margins, strict=True) if v is None]
-    if delta is None:
-        return (
-            ("no_target", "No held brick detected") if len(missing) == 2 else ("incomplete", f"Need {missing[0]} view")
-        )
-    if delta >= 0:
-        roles = [c for c, v in zip(ROLES, margins, strict=True) if v is not None and v >= 0]
-        return "alert", "Anomaly - " + " + ".join(roles)
-    return "clear", "Both views clear"
-
-
-def review_frame(result: tuple | None, message: str, seconds: float, verdict: str) -> np.ndarray:
+def review_frame(
+    result: tuple | None, message: str, seconds: float, verdict: str, smoothed: float | None = None
+) -> np.ndarray:
     """Compose the two scenes, crops and heatmaps for ordinary video players."""
     canvas = np.full((480, 960, 3), (35, 39, 37), dtype=np.uint8)
 
@@ -102,7 +93,9 @@ def review_frame(result: tuple | None, message: str, seconds: float, verdict: st
     if result is None:
         return canvas
     images, margins, delta, brick, _ = result
-    title(f"{brick or ''}     " + (f"Score {delta:+.2f}" if delta is not None else "Unscored"), 638, 29)
+    stats = f"Avg {smoothed:+.2f}   " if smoothed is not None else ""
+    stats += f"Frame {delta:+.2f}" if delta is not None else "Unscored"
+    title(f"{brick or ''}   {stats}", 570, 29)
     for i, (role, (scene, crop, heat), margin) in enumerate(zip(ROLES, images, margins, strict=True)):
         left = 480 * i
         title(role.title() + (f"   {margin:+.2f}" if margin is not None else "   No target"), left + 12, 69)
@@ -141,6 +134,7 @@ def write_report(folder: Path, summary: dict, episodes: list[dict]) -> None:
         f'<video id="video" src="{summary["video"]}" controls preload="metadata"></video>'
         f'<p><a href="{summary["video"]}" download>Save annotated video</a> &middot; <a href="scores.csv">Scores by timestamp</a></p>'
         f"<h2>Alert intervals ({len(episodes)})</h2><p>Select a time to replay that interval or open its strongest heatmap. "
+        "Intervals follow the smoothed verdict. Peak heatmaps show individual frames. "
         "One brick can appear in several intervals.</p>"
         + (f"<ol>{items}</ol>" if episodes else "<p>No alerts in the analyzed samples.</p>")
         + '<script>const video=document.querySelector("video");for(const a of document.querySelectorAll("[data-seek]"))'
@@ -150,12 +144,23 @@ def write_report(folder: Path, summary: dict, episodes: list[dict]) -> None:
 
 
 def analyze(
-    paths: Sequence, folder: Path, model: "HeldInspector", stop: Event, progress: Callable, model_source: str
+    paths: Sequence,
+    folder: Path,
+    model: "HeldInspector",
+    stop: Event,
+    progress: Callable,
+    model_source: str,
+    *,
+    history: VideoScore | None = None,
 ) -> dict:
     """Process the full timeline at 10 Hz and log gaps wherever either camera lacks a fresh frame."""
     counts, episodes = Counter(), []
     active, peak, result = None, None, None
     prev_indices = None
+    if history is None:
+        history = VideoScore()
+    else:
+        history.reset()
 
     def finish_alert() -> None:
         nonlocal active, peak
@@ -180,6 +185,8 @@ def analyze(
             "wrist_margin",
             "side_margin",
             "paired_margin",
+            "smoothed_margin",
+            "frame_state",
         ))
         for index in range(int(pair.duration * RATE) + 1):
             if stop.is_set():
@@ -190,17 +197,20 @@ def analyze(
             # Both cameras can drop out together and still have near-identical old timestamps.
             if not pair.common_start <= pair.start + t <= pair.common_end or skew > MAX_SKEW or pair.age(t) > MAX_SKEW:
                 result = None
-                state, word = "sync_gap", "Waiting for synchronized frames"
+                history.reset()
+                verdict = Verdict("sync_gap", "Waiting for synchronized frames", None)
                 prev_indices = None
             else:
                 if prev_indices != indices:
                     result = inspect_pair(model, frames)
-                state, word = decision(result[1], result[2])
+                    verdict = history.update(t, *result[1:4])
                 prev_indices = indices
             margins, score, color = result[1:4] if result else ((None, None), None, None)
+            state, word = verdict.state, verdict.text
             counts[state] += 1
-            log.writerow((t, *indices, round(skew, 5), state, color, *margins, score))
-            image = review_frame(result, word, t, state)
+            frame_state = decision(margins, score)[0] if result else state
+            log.writerow((t, *indices, round(skew, 5), state, color, *margins, score, verdict.score, frame_state))
+            image = review_frame(result, word, t, state, verdict.score)
             video.write(image)
             if state == "alert":
                 if active is None:
@@ -217,6 +227,8 @@ def analyze(
             status="complete" if sum(counts.values()) == int(pair.duration * RATE) + 1 else "interrupted",
             duration_s=pair.duration,
             analysis_hz=RATE,
+            score_half_life_s=history.HALF_LIFE_S,
+            verdict_confirmation_s=history.CONFIRM_S,
             video=filename,
             samples=sum(counts.values()),
             samples_by_state=dict(counts),

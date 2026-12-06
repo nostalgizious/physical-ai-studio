@@ -1,4 +1,4 @@
-"""Record the Windows capture desk as a sped-up MP4."""
+"""Record a Windows application window as a timelapse or normal-speed MP4."""
 
 from datetime import datetime
 from pathlib import Path
@@ -15,16 +15,21 @@ SAMPLE_INTERVAL = 0.5
 PLAYBACK_FPS = 20
 
 
-def record_window(hwnd: int, folder: Path, stop: Event) -> Path | None:
-    """Sample the desk window until stopped and return the finalized video path."""
+def record_window(hwnd: int, folder: Path, stop: Event, *, realtime: bool = False) -> Path | None:
+    """Record the window off the UI thread. Minimized time is omitted."""
     if sys.platform != "win32":
         raise RuntimeError("Window recording requires Windows.")
     from ctypes import windll, wintypes
 
     folder.mkdir(parents=True, exist_ok=True)
-    path = folder / f"desk_{datetime.now():%Y%m%d_%H%M%S_%f}.mp4"
+    prefix = "inspector" if realtime else "desk"
+    path = folder / f"{prefix}_{datetime.now():%Y%m%d_%H%M%S_%f}.mp4"
+    interval = 0.1 if realtime else SAMPLE_INTERVAL
+    fps = 10 if realtime else PLAYBACK_FPS
     writer = None
     frames = 0
+    previous = None
+    next_frame = 0.0
     try:
         while True:
             started = monotonic()
@@ -32,14 +37,26 @@ def record_window(hwnd: int, folder: Path, stop: Event) -> Path | None:
                 image = ImageGrab.grab(window=hwnd)
                 if writer is None:
                     size = (image.width // 2 * 2, image.height // 2 * 2)
-                    writer = cv.VideoWriter(str(path), cv.VideoWriter_fourcc(*"mp4v"), PLAYBACK_FPS, size)
+                    writer = cv.VideoWriter(str(path), cv.VideoWriter_fourcc(*"mp4v"), fps, size)
                     if not writer.isOpened():
                         raise OSError("Could not open the MP4 video writer.")
                 if image.size != size:
                     image = ImageOps.pad(image, size, method=Image.Resampling.BILINEAR)
-                writer.write(cv.cvtColor(np.asarray(image), cv.COLOR_RGB2BGR))
+                pixels = cv.cvtColor(np.asarray(image), cv.COLOR_RGB2BGR)
+                if realtime:
+                    if previous is None:
+                        next_frame = started
+                    while next_frame + interval <= started:
+                        writer.write(previous)
+                        next_frame += interval
+                    previous = pixels
+                    next_frame += interval
+                writer.write(pixels)
                 frames += 1
-            if stop.wait(max(0, SAMPLE_INTERVAL - (monotonic() - started))):
+            else:
+                previous = None
+            due = next_frame if realtime and previous is not None else started + interval
+            if stop.wait(max(0, due - monotonic())):
                 break
     finally:
         if writer is not None:

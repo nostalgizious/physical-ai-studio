@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brick-robot"
+version = "0.1.0"
+description = "Perception and calibration tools for a LEGO brick picking robot"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26,<3",
+    "opencv-python>=4.10,<6",
+    "pillow>=11.2.1,<14",
+    "pyrealsense2>=2.56,<3",
+    "cv2-enumerate-cameras>=1.4,<2; sys_platform == 'win32'",
+]
+
+[project.scripts]
+brick-calibrate = "perception.calibration.app:main"
+brick-capture-anomaly = "perception.datasets.capture_crops:main"
+brick-depth-camera = "perception.cameras.depth_viewer:main"
+brick-label-anomaly = "perception.datasets.label_images:main"
+brick-live-anomaly = "perception.anomaly.webcam_preview:main"
+brick-inspection = "perception.inspection.app:main"
+brick-inspection-replay = "perception.inspection.replay:main"
+brick-train-anomaly = "perception.anomaly.train_patchcore:main"
+brick-training-gui = "perception.anomaly.training_app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["perception", "perception.*", "motion"]
+namespaces = false

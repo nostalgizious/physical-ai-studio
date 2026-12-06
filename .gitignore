@@ -220,6 +220,38 @@ experiments/
 library/experiments/
 library/results/
 
+# Local camera photos, depth images, and inspection recordings
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[bB][mM][pP]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[gG][iI][fF]
+*.[wW][eE][bB][pP]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[aA][vV][iI][fF]
+*.[mM][pP]4
+*.[mM]4[vV]
+*.[mM][oO][vV]
+*.[aA][vV][iI]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[mM][pP][gG]
+*.[mM][pP][eE][gG]
+*.[mM][jJ][pP][gG]
+*.[mM][jJ][pP][eE][gG]
+*.[wW][mM][vV]
+*.[bB][aA][gG]
+
+# Checkpoints from the first DUPLO anomaly dataset
+/data/anomaly/dataset1/duplo_auto/anomaly/patchcore.pt
+/data/anomaly/dataset1/inspection_v1/PaDiM.pt
+/data/anomaly/dataset1/inspection_v1/PatchCore.pt
+/data/anomaly/dataset1/results/Patchcore/brick_2x4_red/latest/weights/lightning/model.ckpt
+/data/anomaly/dataset1/results/Patchcore/brick_2x4_red/v0/weights/lightning/model.ckpt
+
 # Knowledge-graph cache produced by the graphify tooling
 graphify-out/
 

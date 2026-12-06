@@ -1,0 +1,4 @@
+path: C:/Users/tomra/Documents/Tom/Hackathon/Git/physical-ai-studio/data/teleop_capture/held_inspection_v1/detection
+train: images/train
+val: images/validation
+names: [held_duplo]

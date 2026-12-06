@@ -1,0 +1,54 @@
+{
+  "pose_id": "20261206T030411_999897Z_891afde1",
+  "session": "20261206T030317_848238Z",
+  "condition": "Healthy",
+  "color": "Red",
+  "trigger_utc": "2026-12-06T03:04:11.959368+00:00",
+  "host_receipt_span_ms": 78.0,
+  "cameras": {
+    "wrist": {
+      "device": "Innomaker-U20CAM-1080p-S1",
+      "frame_number": 245,
+      "rgb": "wrist_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": -94.0,
+      "device_timestamp_ms": null
+    },
+    "side": {
+      "device": "409522061795",
+      "frame_number": 780,
+      "rgb": "side_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": -32.0,
+      "device_timestamp_ms": 1796526251912.3176,
+      "depth": "side_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    },
+    "top": {
+      "device": "243722064948",
+      "frame_number": 774,
+      "rgb": "top_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": -16.0,
+      "device_timestamp_ms": 1796526251927.7207,
+      "depth": "top_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    }
+  },
+  "teleop": null,
+  "guided_shot": {
+    "key": "duplo-v1-031",
+    "number": 11,
+    "sequence": "color-first",
+    "block": "Red \u00b7 Healthy",
+    "setup": "Set 3 of 18 \u00b7 View 1 of 5 \u00b7 Top \u00b7 Use another healthy red brick if available.",
+    "pose": "Place one healthy red brick on the right half of the yellow plate, studs up, square to Side. Open the jaws above it so Top can see the studs."
+  }
+}

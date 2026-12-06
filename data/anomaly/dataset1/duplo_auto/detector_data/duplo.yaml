@@ -1,0 +1,5 @@
+names:
+  0: duplo
+path: C:/Users/tomra/Documents/Tom/Hackathon/Git/physical-ai-studio/data/anomaly/dataset1/duplo_auto/detector_data
+train: images/train
+val: images/val

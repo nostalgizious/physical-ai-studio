@@ -1,0 +1,56 @@
+{
+  "pose_id": "20261206T034603_295552Z_cceaaa4e",
+  "session": "20261206T031322_533548Z",
+  "condition": "Brick on plate",
+  "color": "Red",
+  "trigger_utc": "2026-12-06T03:46:03.143581+00:00",
+  "host_receipt_span_ms": 16.0,
+  "cameras": {
+    "wrist": {
+      "device": "Innomaker-U20CAM-1080p-S1",
+      "frame_number": 9636,
+      "rgb": "wrist_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 141.0,
+      "device_timestamp_ms": null
+    },
+    "side": {
+      "device": "409522061795",
+      "frame_number": 26327,
+      "rgb": "side_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 125.0,
+      "device_timestamp_ms": 1796528763262.2593,
+      "depth": "side_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    },
+    "top": {
+      "device": "243722064948",
+      "frame_number": 28632,
+      "rgb": "top_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 125.0,
+      "device_timestamp_ms": 1796528763254.514,
+      "depth": "top_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    }
+  },
+  "teleop": null,
+  "gripper_empty": true,
+  "bricks_on_plates": 1,
+  "guided_shot": {
+    "key": "duplo-plate-v1-020",
+    "number": 500,
+    "sequence": "color-first",
+    "block": "Brick on plate",
+    "setup": "Place one red brick on the near edge of the yellow plate. Keep the gripper empty and all other bricks out of view.",
+    "pose": "Close the jaws on air beside the same brick. Leave it visible on the plate."
+  }
+}

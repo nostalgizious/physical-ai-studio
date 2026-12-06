@@ -1,0 +1,77 @@
+<div id="brick-camera-coordinates">
+  <style>
+    #brick-camera-coordinates {display:grid;gap:calc(var(--font-size-base)*.6)}
+    #brick-camera-coordinates .optics {display:block;width:100%;max-height:270px;touch-action:none;color:var(--foreground)}
+    #brick-camera-coordinates .settings {display:flex;flex-wrap:wrap;gap:var(--font-size-base)}
+    #brick-camera-coordinates .settings label {flex:1 1 145px}
+    #brick-camera-coordinates .settings input {display:block}
+  </style>
+  <h3>Where is the brick in camera coordinates?</h3>
+  <svg class="optics cursor-interaction" viewBox="0 0 640 480" role="img" aria-label="Simulated overhead camera. The cross marks the optical center. Use the controls or click in the camera image to reposition the brick.">
+    <defs><pattern id="brick-camera-grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="var(--border)" stroke-width="2"/></pattern></defs>
+    <rect width="640" height="480" fill="var(--muted)"/>
+    <rect width="640" height="480" fill="url(#brick-camera-grid)"/>
+    <line data-ray x1="320" y1="240" x2="380" y2="210" stroke="var(--muted-foreground)" stroke-width="2" stroke-dasharray="7 5"/>
+    <path d="M306 240H334 M320 226V254" fill="none" stroke="currentColor" stroke-width="3"/>
+    <g data-brick transform="translate(380 210) scale(1.5)">
+      <rect x="-16" y="-16" width="32" height="32" rx="2" fill="var(--viz-series-1)"/>
+      <g fill="var(--muted)" fill-opacity=".65">
+        <circle cx="-8" cy="-8" r="4.7"/><circle cx="8" cy="-8" r="4.7"/>
+        <circle cx="-8" cy="8" r="4.7"/><circle cx="8" cy="8" r="4.7"/>
+      </g>
+    </g>
+  </svg>
+  <div class="settings">
+    <label class="form-label">Horizontal pixel <output data-output="u">380</output><input aria-label="Horizontal pixel" class="form-range" data-key="u" type="range" min="60" max="580" value="380"></label>
+    <label class="form-label">Vertical pixel <output data-output="v">210</output><input aria-label="Vertical pixel" class="form-range" data-key="v" type="range" min="60" max="420" value="210"></label>
+    <label class="form-label">Depth <output data-output="z">40 cm</output><input aria-label="Depth in centimeters" class="form-range" data-key="z" type="range" min="20" max="80" value="40"></label>
+  </div>
+  <output class="tabular-nums" data-position aria-live="polite">X +4.0 cm · Y −2.0 cm · Z 40 cm</output>
+</div>
+<script>
+(() => {
+  const root = document.getElementById("brick-camera-coordinates");
+  const sensor = root.querySelector(".optics");
+  const inputs = Array.from(root.querySelectorAll("input[data-key]"));
+  const byKey = Object.fromEntries(inputs.map(input => [input.dataset.key, input]));
+  const number = n => (n < 0 ? "−" : n > 0 ? "+" : "") + Math.abs(n).toFixed(1);
+  function paint() {
+    const u = Number(byKey.u.value), v = Number(byKey.v.value), z = Number(byKey.z.value);
+    for (const input of inputs) {
+      root.querySelector('[data-output="' + input.dataset.key + '"]').textContent = input.value + (input.dataset.key === "z" ? " cm" : "");
+    }
+    root.querySelector("[data-brick]").setAttribute("transform","translate(" + u + " " + v + ") scale(" + 60/z + ")");
+    const ray = root.querySelector("[data-ray]");
+    ray.setAttribute("x2", u);
+    ray.setAttribute("y2", v);
+    root.querySelector("[data-position]").textContent = "X " + number((u-320)*z/600) + " cm · Y " + number((v-240)*z/600) + " cm · Z " + z + " cm";
+  }
+  function store() {
+    const values = Object.fromEntries(inputs.map(input => [input.dataset.key, Number(input.value)]));
+    window.openai?.setWidgetState?.({modelContent:values}).catch(() => {});
+  }
+  function restore(state) {
+    for (const input of inputs) {
+      const value = state?.modelContent?.[input.dataset.key];
+      if (Number.isFinite(value)) input.value = value;
+    }
+    paint();
+  }
+  for (const input of inputs) {
+    input.addEventListener("input",paint);
+    input.addEventListener("change",store);
+  }
+  sensor.addEventListener("pointerdown",event => {
+    const matrix = sensor.getScreenCTM();
+    if (!matrix) return;
+    const point = new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse());
+    if (point.x < 0 || point.x > 640 || point.y < 0 || point.y > 480) return;
+    byKey.u.value = Math.round(point.x);
+    byKey.v.value = Math.round(point.y);
+    paint();
+    store();
+  });
+  window.addEventListener("openai:set_globals", event => restore(event.detail?.globals?.widgetState));
+  restore(window.openai?.widgetState);
+})();
+</script>

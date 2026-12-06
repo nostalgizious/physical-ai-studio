@@ -1,0 +1,33 @@
+{
+  "detector_sha256": "9293f8ffaa7424a7ec4671769678d41c817609707890859c3e6ab5dcff2cf27f",
+  "detector_confidence": 0.32,
+  "min_side": 48,
+  "fit_instances": 66,
+  "model": "Anomalib PatchCore",
+  "score": "99th percentile inside foreground",
+  "threshold": 46.12193298339844,
+  "heat_low": 16.03344554901123,
+  "heat_high": 65.52148666381835,
+  "validation": {
+    "missed": 1,
+    "false_alarms": 1,
+    "defects": 31,
+    "good": 9,
+    "recall": 0.967741935483871,
+    "specificity": 0.8888888888888888,
+    "auroc": 0.9928315412186379,
+    "input_photos": 40,
+    "skipped": 0
+  },
+  "test": {
+    "missed": 2,
+    "false_alarms": 0,
+    "defects": 31,
+    "good": 8,
+    "recall": 0.935483870967742,
+    "specificity": 1.0,
+    "auroc": 1.0,
+    "input_photos": 41,
+    "skipped": 2
+  }
+}

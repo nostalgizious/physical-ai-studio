@@ -1,0 +1,54 @@
+{
+  "pose_id": "20261206T034253_982632Z_1c65a6d3",
+  "session": "20261206T031322_533548Z",
+  "condition": "Defective",
+  "color": "Yellow",
+  "trigger_utc": "2026-12-06T03:42:53.910924+00:00",
+  "host_receipt_span_ms": 78.0,
+  "cameras": {
+    "wrist": {
+      "device": "Innomaker-U20CAM-1080p-S1",
+      "frame_number": 8702,
+      "rgb": "wrist_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": -47.0,
+      "device_timestamp_ms": null
+    },
+    "side": {
+      "device": "409522061795",
+      "frame_number": 23795,
+      "rgb": "side_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 31.0,
+      "device_timestamp_ms": 1796528573943.9785,
+      "depth": "side_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    },
+    "top": {
+      "device": "243722064948",
+      "frame_number": 25875,
+      "rgb": "top_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 0.0,
+      "device_timestamp_ms": 1796528573900.7886,
+      "depth": "top_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    }
+  },
+  "teleop": null,
+  "guided_shot": {
+    "key": "duplo-v1-336",
+    "number": 466,
+    "sequence": "color-first",
+    "block": "Yellow \u00b7 Defective",
+    "setup": "Set 4 of 6 \u00b7 View 1 of 5 \u00b7 Top \u00b7 Use another defective yellow brick if available.",
+    "pose": "Place one defective yellow brick on the far half of the yellow plate, studs up, square to Side. Open the jaws above it so Top can see the studs. If one side is damaged, point it toward Side."
+  }
+}

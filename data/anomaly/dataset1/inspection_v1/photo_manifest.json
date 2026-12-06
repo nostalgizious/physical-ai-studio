@@ -1,0 +1,1522 @@
+[
+  {
+    "file": "train\\good\\20261205_162115.jpg",
+    "split": "train",
+    "box": [
+      1012,
+      1619,
+      1162,
+      1186
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161842.jpg",
+    "split": "train",
+    "box": [
+      1007,
+      1078,
+      965,
+      1040
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162126.jpg",
+    "split": "train",
+    "box": [
+      1068,
+      1511,
+      1162,
+      1040
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161913.jpg",
+    "split": "train",
+    "box": [
+      951,
+      1369,
+      1092,
+      1078
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161737.jpg",
+    "split": "train",
+    "box": [
+      1059,
+      1520,
+      1120,
+      1078
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161916.jpg",
+    "split": "train",
+    "box": [
+      936,
+      1492,
+      1209,
+      1153
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161818.jpg",
+    "split": "train",
+    "box": [
+      1275,
+      1285,
+      1040,
+      932
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161856.jpg",
+    "split": "train",
+    "box": [
+      1365,
+      1318,
+      1176,
+      1101
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162108.jpg",
+    "split": "train",
+    "box": [
+      1224,
+      1482,
+      1233,
+      1120
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162131.jpg",
+    "split": "train",
+    "box": [
+      2066,
+      1605,
+      1327,
+      1167
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161817.jpg",
+    "split": "train",
+    "box": [
+      1322,
+      1200,
+      894,
+      776
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162221.jpg",
+    "split": "train",
+    "box": null
+  },
+  {
+    "file": "train\\good\\20261205_162307.jpg",
+    "split": "train",
+    "box": [
+      842,
+      1341,
+      1153,
+      1035
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162112.jpg",
+    "split": "train",
+    "box": [
+      1049,
+      1576,
+      1322,
+      1209
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162008.jpg",
+    "split": "train",
+    "box": [
+      776,
+      1558,
+      1464,
+      1355
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162001.jpg",
+    "split": "train",
+    "box": [
+      1355,
+      1487,
+      1134,
+      1078
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162106.jpg",
+    "split": "train",
+    "box": [
+      1158,
+      1605,
+      1275,
+      1233
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161941.jpg",
+    "split": "train",
+    "box": [
+      1369,
+      1534,
+      1120,
+      1125
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162224.jpg",
+    "split": "train",
+    "box": [
+      908,
+      1515,
+      1115,
+      984
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161956.jpg",
+    "split": "train",
+    "box": [
+      1082,
+      1671,
+      1322,
+      1313
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162114.jpg",
+    "split": "train",
+    "box": [
+      1111,
+      1576,
+      1332,
+      1233
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161638.jpg",
+    "split": "train",
+    "box": [
+      1854,
+      1586,
+      941,
+      894
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162223.jpg",
+    "split": "train",
+    "box": [
+      1035,
+      1496,
+      969,
+      941
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162344.jpg",
+    "split": "train",
+    "box": [
+      508,
+      1586,
+      1478,
+      1313
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161957.jpg",
+    "split": "train",
+    "box": [
+      1285,
+      1313,
+      889,
+      899
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162109.jpg",
+    "split": "train",
+    "box": [
+      1191,
+      1478,
+      1186,
+      1040
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161900.jpg",
+    "split": "train",
+    "box": [
+      1176,
+      1252,
+      1087,
+      1054
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162128.jpg",
+    "split": "train",
+    "box": [
+      1572,
+      1478,
+      1101,
+      998
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161908.jpg",
+    "split": "train",
+    "box": [
+      2071,
+      1374,
+      1040,
+      988
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161740.jpg",
+    "split": "train",
+    "box": [
+      1355,
+      1431,
+      1082,
+      1035
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161854.jpg",
+    "split": "train",
+    "box": [
+      1233,
+      1299,
+      1026,
+      984
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162207.jpg",
+    "split": "train",
+    "box": [
+      974,
+      1501,
+      969,
+      932
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161859.jpg",
+    "split": "train",
+    "box": [
+      1351,
+      1289,
+      1045,
+      1031
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161947.jpg",
+    "split": "train",
+    "box": [
+      1096,
+      1529,
+      1092,
+      1224
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161905.jpg",
+    "split": "train",
+    "box": [
+      894,
+      1416,
+      1144,
+      1026
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162213.jpg",
+    "split": "train",
+    "box": [
+      1553,
+      1680,
+      1200,
+      1224
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161735.jpg",
+    "split": "train",
+    "box": [
+      1981,
+      1407,
+      951,
+      904
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162117.jpg",
+    "split": "train",
+    "box": [
+      1426,
+      1449,
+      1021,
+      936
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162210.jpg",
+    "split": "train",
+    "box": [
+      1892,
+      1421,
+      1045,
+      875
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161741.jpg",
+    "split": "train",
+    "box": [
+      1313,
+      1398,
+      988,
+      974
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162121.jpg",
+    "split": "train",
+    "box": [
+      1986,
+      1515,
+      1205,
+      1035
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161858.jpg",
+    "split": "train",
+    "box": [
+      1379,
+      1332,
+      1101,
+      1092
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161910.jpg",
+    "split": "train",
+    "box": [
+      1459,
+      1393,
+      1035,
+      1021
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161743.jpg",
+    "split": "train",
+    "box": [
+      1294,
+      1355,
+      1031,
+      913
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161616.jpg",
+    "split": "train",
+    "box": [
+      1718,
+      1619,
+      974,
+      946
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162303.jpg",
+    "split": "train",
+    "box": [
+      395,
+      1459,
+      1388,
+      1200
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161949.jpg",
+    "split": "train",
+    "box": [
+      805,
+      1572,
+      1360,
+      1247
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162306.jpg",
+    "split": "train",
+    "box": [
+      1064,
+      1308,
+      1064,
+      904
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162208.jpg",
+    "split": "train",
+    "box": [
+      1275,
+      1652,
+      1167,
+      1144
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161909.jpg",
+    "split": "train",
+    "box": [
+      80,
+      2000,
+      160,
+      146
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161945.jpg",
+    "split": "train",
+    "box": [
+      1384,
+      1492,
+      1026,
+      984
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162022.jpg",
+    "split": "train",
+    "box": [
+      1661,
+      1468,
+      1200,
+      1158
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161959.jpg",
+    "split": "train",
+    "box": [
+      1360,
+      1515,
+      1087,
+      1040
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162044.jpg",
+    "split": "train",
+    "box": [
+      1261,
+      1115,
+      941,
+      899
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161746.jpg",
+    "split": "train",
+    "box": [
+      1256,
+      1459,
+      1153,
+      1096
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162342.jpg",
+    "split": "train",
+    "box": [
+      1515,
+      1501,
+      1106,
+      1045
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162218.jpg",
+    "split": "train",
+    "box": null
+  },
+  {
+    "file": "train\\good\\20261205_161951.jpg",
+    "split": "train",
+    "box": [
+      913,
+      1445,
+      1158,
+      1002
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161929.jpg",
+    "split": "train",
+    "box": [
+      960,
+      1454,
+      1078,
+      1035
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162349.jpg",
+    "split": "train",
+    "box": [
+      508,
+      1586,
+      1478,
+      1313
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162233.jpg",
+    "split": "train",
+    "box": [
+      1238,
+      1520,
+      1045,
+      1054
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161733.jpg",
+    "split": "train",
+    "box": [
+      1318,
+      1304,
+      795,
+      762
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161621.jpg",
+    "split": "train",
+    "box": [
+      1718,
+      1402,
+      1016,
+      969
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161708.jpg",
+    "split": "train",
+    "box": [
+      1426,
+      1506,
+      998,
+      969
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_162123.jpg",
+    "split": "train",
+    "box": [
+      2151,
+      1431,
+      1045,
+      856
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161744.jpg",
+    "split": "train",
+    "box": [
+      918,
+      1313,
+      1087,
+      918
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161747.jpg",
+    "split": "train",
+    "box": [
+      1200,
+      1308,
+      894,
+      871
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161829.jpg",
+    "split": "train",
+    "box": [
+      861,
+      1515,
+      1318,
+      1247
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161912.jpg",
+    "split": "train",
+    "box": [
+      1049,
+      1341,
+      1224,
+      1064
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161922.jpg",
+    "split": "train",
+    "box": [
+      1176,
+      1407,
+      1092,
+      1054
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161946.jpg",
+    "split": "train",
+    "box": [
+      1144,
+      1445,
+      984,
+      927
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161649.jpg",
+    "split": "train",
+    "box": [
+      984,
+      1652,
+      1261,
+      1195
+    ]
+  },
+  {
+    "file": "train\\good\\20261205_161749.jpg",
+    "split": "train",
+    "box": [
+      1369,
+      1336,
+      1040,
+      941
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_161820.jpg",
+    "split": "validation",
+    "box": [
+      1384,
+      1256,
+      1096,
+      979
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_162214.jpg",
+    "split": "validation",
+    "box": [
+      1233,
+      1449,
+      1129,
+      974
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_162129.jpg",
+    "split": "validation",
+    "box": [
+      560,
+      1445,
+      1172,
+      955
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_161906.jpg",
+    "split": "validation",
+    "box": [
+      1365,
+      1402,
+      1172,
+      1115
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_161953.jpg",
+    "split": "validation",
+    "box": [
+      1228,
+      1624,
+      1238,
+      1205
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_161954.jpg",
+    "split": "validation",
+    "box": [
+      1096,
+      1633,
+      1256,
+      1238
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_162215.jpg",
+    "split": "validation",
+    "box": null
+  },
+  {
+    "file": "test\\good\\20261205_162305.jpg",
+    "split": "validation",
+    "box": [
+      1228,
+      1294,
+      927,
+      880
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_162111.jpg",
+    "split": "validation",
+    "box": [
+      984,
+      1534,
+      1266,
+      1139
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_162211.jpg",
+    "split": "test",
+    "box": null
+  },
+  {
+    "file": "test\\good\\20261205_161943.jpg",
+    "split": "test",
+    "box": [
+      1031,
+      1586,
+      1261,
+      1191
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_162220.jpg",
+    "split": "test",
+    "box": [
+      1233,
+      1501,
+      1172,
+      1045
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_162217.jpg",
+    "split": "test",
+    "box": [
+      1219,
+      1384,
+      1026,
+      861
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_162127.jpg",
+    "split": "test",
+    "box": [
+      814,
+      1548,
+      1186,
+      1144
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_162124.jpg",
+    "split": "test",
+    "box": [
+      1181,
+      1534,
+      1021,
+      1007
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_161918.jpg",
+    "split": "test",
+    "box": [
+      988,
+      1346,
+      1233,
+      1073
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_162120.jpg",
+    "split": "test",
+    "box": [
+      1214,
+      1671,
+      1224,
+      1289
+    ]
+  },
+  {
+    "file": "test\\good\\20261205_162107.jpg",
+    "split": "test",
+    "box": [
+      1445,
+      1576,
+      1054,
+      1059
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162158.jpg",
+    "split": "validation",
+    "box": [
+      1266,
+      1544,
+      1266,
+      1144
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162034.jpg",
+    "split": "validation",
+    "box": [
+      1393,
+      1445,
+      1172,
+      1129
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162148.jpg",
+    "split": "validation",
+    "box": [
+      1854,
+      2541,
+      136,
+      118
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161807.jpg",
+    "split": "validation",
+    "box": [
+      1713,
+      1581,
+      1473,
+      1384
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161924.jpg",
+    "split": "validation",
+    "box": [
+      1040,
+      1407,
+      1299,
+      1195
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162013.jpg",
+    "split": "validation",
+    "box": [
+      1205,
+      1412,
+      1209,
+      1068
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161722.jpg",
+    "split": "validation",
+    "box": [
+      1148,
+      1327,
+      1045,
+      871
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162004.jpg",
+    "split": "validation",
+    "box": [
+      1492,
+      1482,
+      1059,
+      1049
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162030.jpg",
+    "split": "validation",
+    "box": [
+      1416,
+      1435,
+      1384,
+      1351
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162049.jpg",
+    "split": "validation",
+    "box": [
+      1718,
+      1435,
+      1365,
+      1285
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161802.jpg",
+    "split": "validation",
+    "box": [
+      1176,
+      1384,
+      984,
+      932
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161644.jpg",
+    "split": "validation",
+    "box": [
+      1765,
+      1633,
+      1176,
+      1078
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162053.jpg",
+    "split": "validation",
+    "box": [
+      1266,
+      1167,
+      1266,
+      1209
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162019.jpg",
+    "split": "validation",
+    "box": [
+      1176,
+      1539,
+      1374,
+      1318
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162139.jpg",
+    "split": "validation",
+    "box": [
+      1049,
+      1605,
+      1106,
+      1054
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162248.jpg",
+    "split": "validation",
+    "box": [
+      720,
+      1572,
+      1346,
+      1191
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162246.jpg",
+    "split": "validation",
+    "box": [
+      1082,
+      1548,
+      1068,
+      1101
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161813.jpg",
+    "split": "validation",
+    "box": [
+      1464,
+      1304,
+      941,
+      899
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162028.jpg",
+    "split": "validation",
+    "box": [
+      1158,
+      1506,
+      1266,
+      1252
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162227.jpg",
+    "split": "validation",
+    "box": [
+      1336,
+      1501,
+      955,
+      965
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161715.jpg",
+    "split": "validation",
+    "box": [
+      499,
+      1398,
+      1153,
+      1002
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162228.jpg",
+    "split": "validation",
+    "box": [
+      1252,
+      1421,
+      936,
+      833
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162155.jpg",
+    "split": "validation",
+    "box": [
+      922,
+      1586,
+      1219,
+      1120
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162252.jpg",
+    "split": "validation",
+    "box": [
+      1134,
+      1581,
+      1322,
+      1247
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161652.jpg",
+    "split": "validation",
+    "box": [
+      1233,
+      1496,
+      1115,
+      1012
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162021.jpg",
+    "split": "validation",
+    "box": [
+      1252,
+      1393,
+      1247,
+      1115
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162245.jpg",
+    "split": "validation",
+    "box": [
+      353,
+      1581,
+      1407,
+      1205
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162135.jpg",
+    "split": "validation",
+    "box": [
+      1120,
+      1520,
+      1200,
+      1082
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162254.jpg",
+    "split": "validation",
+    "box": [
+      1045,
+      1511,
+      1332,
+      1219
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162243.jpg",
+    "split": "validation",
+    "box": [
+      861,
+      1539,
+      1087,
+      1064
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161725.jpg",
+    "split": "validation",
+    "box": [
+      1671,
+      1487,
+      1059,
+      1049
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162020.jpg",
+    "split": "test",
+    "box": [
+      1242,
+      1482,
+      1096,
+      1073
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162157.jpg",
+    "split": "test",
+    "box": [
+      1158,
+      1638,
+      1158,
+      1153
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162029.jpg",
+    "split": "test",
+    "box": [
+      1256,
+      1473,
+      1365,
+      1313
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162143.jpg",
+    "split": "test",
+    "box": [
+      1332,
+      1614,
+      1158,
+      1167
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162100.jpg",
+    "split": "test",
+    "box": [
+      1266,
+      1544,
+      1035,
+      1059
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162101.jpg",
+    "split": "test",
+    "box": [
+      1515,
+      1496,
+      1082,
+      1016
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161848.jpg",
+    "split": "test",
+    "box": [
+      1294,
+      1304,
+      1205,
+      1106
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161730.jpg",
+    "split": "test",
+    "box": [
+      1167,
+      1384,
+      908,
+      838
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161851.jpg",
+    "split": "test",
+    "box": [
+      1318,
+      1327,
+      1054,
+      998
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161755.jpg",
+    "split": "test",
+    "box": [
+      1511,
+      1299,
+      861,
+      828
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162033.jpg",
+    "split": "test",
+    "box": [
+      847,
+      1534,
+      1341,
+      1336
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162230.jpg",
+    "split": "test",
+    "box": [
+      913,
+      1661,
+      1280,
+      1304
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162301.jpg",
+    "split": "test",
+    "box": [
+      621,
+      1459,
+      1134,
+      1125
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162036.jpg",
+    "split": "test",
+    "box": [
+      1191,
+      1412,
+      1369,
+      1275
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162153.jpg",
+    "split": "test",
+    "box": [
+      913,
+      1605,
+      1214,
+      1214
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162236(0).jpg",
+    "split": "test",
+    "box": [
+      1219,
+      1506,
+      1007,
+      974
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162242.jpg",
+    "split": "test",
+    "box": [
+      1238,
+      1365,
+      1031,
+      866
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162204.jpg",
+    "split": "test",
+    "box": [
+      998,
+      1694,
+      1238,
+      1219
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162103.jpg",
+    "split": "test",
+    "box": [
+      1473,
+      1501,
+      1219,
+      1087
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161835.jpg",
+    "split": "test",
+    "box": [
+      852,
+      1511,
+      1332,
+      1256
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161711.jpg",
+    "split": "test",
+    "box": [
+      1496,
+      1398,
+      1129,
+      993
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161921.jpg",
+    "split": "test",
+    "box": [
+      739,
+      1351,
+      1120,
+      960
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162026.jpg",
+    "split": "test",
+    "box": [
+      1355,
+      1398,
+      1209,
+      1139
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162011.jpg",
+    "split": "test",
+    "box": [
+      1209,
+      1435,
+      1120,
+      1064
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162236.jpg",
+    "split": "test",
+    "box": [
+      1219,
+      1506,
+      1007,
+      969
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161700.jpg",
+    "split": "test",
+    "box": [
+      1421,
+      1402,
+      927,
+      819
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162238.jpg",
+    "split": "test",
+    "box": [
+      1068,
+      1487,
+      1172,
+      1035
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161844.jpg",
+    "split": "test",
+    "box": [
+      1162,
+      1294,
+      1049,
+      1045
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_161705.jpg",
+    "split": "test",
+    "box": [
+      1402,
+      1435,
+      965,
+      861
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162258.jpg",
+    "split": "test",
+    "box": [
+      1021,
+      1421,
+      1002,
+      984
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162231.jpg",
+    "split": "test",
+    "box": [
+      1059,
+      1572,
+      1304,
+      1195
+    ]
+  },
+  {
+    "file": "test\\defect\\20261205_162240.jpg",
+    "split": "test",
+    "box": [
+      424,
+      1416,
+      1096,
+      951
+    ]
+  }
+]

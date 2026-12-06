@@ -1,0 +1,64 @@
+# Inspecting a DUPLO brick
+
+Double-click **Inspect DUPLO.cmd** in the Tom folder. The Windows launcher uses your existing `hackathon` Python environment. It opens the inspection desk with the example side recording selected when present. The model bundle is already trained in `data/anomaly/dataset1/inspection_v1` at the repository root.
+
+## Run an inspection
+
+1. For the example, press **Start**. Recording playback starts paused on the first frame. Click the outline around the **red brick**, or drag a snug rectangle around it. Press **Play / pause**. The left pane shows the selected target, and the right panes show its full-resolution source crop and corresponding anomaly overlay. Warm colors mark regions with higher model responses. Scores and thresholds use the same raw scale.
+2. For a phone or wrist camera exposed to Windows, choose **Camera**, enter its index and press **Start**. For a RealSense, choose **D415** and its serial. This mode requests 1080p RGB first and falls back to lower stream profiles. Check the preview for the intended camera. To change source, press **Stop**, choose another index, serial or file, and restart. The recording dropdown lists sibling RGB video files. MP4, MOV, AVI, MKV and WebM depend on an available decoder. The GUI accepts new resolutions and aspect ratios. It inspects one source at a time. Preserve the original aspect ratio upstream.
+3. Keep one brick identity throughout an inspection. Confirm **Top** before pickup when the studs can be seen. Present two side faces at static holds, put the brick down on the yellow plate, regrasp it after the quarter turn, and present the remaining two sides. As in the handoff, return the held brick to the inspection point **12 cm above the yellow plate centre** for the station views. The four sides and top have separate slots. The underside is outside this inspection.
+4. At each hold, choose its physical face from the dropdown. Check that the crop contains the correct face and that fingers, reflections or a plate do not hide the defect area. Click **Confirm visible face** after three stable scores are available. After rotating, select the target again. A square brick can present the same silhouette every 90 degrees. The operator supplies face identity in this desk. In deployment, take it from the planner and verified grasp pose. Set-down frames and clipped or hidden faces do not count as coverage.
+5. The frame indicator turns red at or above the selected model threshold, green below, and amber during acquisition or poor views. The **brick indicator** at the top is separate. Two or three high scores in a confirmed three-frame burst latch **REJECT**. One high score requests **RELOOK**. All five required face slots must pass for a green brick. A recorded reject stays with that brick. Use **New brick** only when the physical target changes. Switching camera sources retains that brick's previously confirmed views.
+6. Evidence is written under `data/inspections/<brick_id>/`. Each confirmed view has a scene, crop, overlay and JSON entry with source, frame indices, timestamps, crop box, threshold and burst scores. The GUI also writes per-stream JSONL with a score or a reason a frame was skipped. Close-ups in the GUI are scaled for display only.
+
+## What the example and first photos support
+
+The original 154 photos are mostly single colored bricks against a pale background. Sampled photos include red, blue and yellow pieces with visible markings. The recording adds a yellow pickup plate, colored bins, white jaws, an arm, motion blur, glare and a pink cast in some wrist views. A whole-frame detector can learn a plate or a background as readily as a defect. Train and score the same padded square crop around the brick.
+
+The supplied session contains 614 overhead RGB frames, 619 side RGB frames, 317 wrist RGB frames and two matching-length D415 depth recordings. All five streams decoded at 640 × 480. The wrist clip covers about 21.49 seconds in host time although its container declares 30 FPS. Both wrist and side timestamps have a gap around 0.87 seconds. Use frame IDs for indexing and host timestamps for cross-camera matching. Log the time offset and reject pairings outside a measured tolerance. Without a common clock, treat each camera as an independent observation of a supervisor-confirmed hold. Preserve the raw depth and its camera-specific scale for later geometry checks.
+
+**What runs today.** The desk uses OpenCV color components as candidate boxes, then follows the selected brick by hue, position and area continuity. Color proposals can also outline plates. For less distinctive colors, dragging a box initializes local template matching during a hold. Re-select after an occlusion, ambiguous match or large appearance change. The scorer takes the crop from the native frame before resizing it to 256 × 256. Small regions, blur, extreme exposure and motion trigger a retry. Three samples must be spaced apart, with the burst reset across time gaps. These are initial engineering cutoffs. A 32-pixel-wide crop can still hide a hairline defect. Raise the optical resolution, zoom or distance until the smallest required defect is visible on held views. Foreground visibility and target identity still need operator confirmation.
+
+**Model choice.** Anomalib PatchCore and PaDiM were fitted on the same 71 localized good training photos and compared on a separate validation subset of 31 defect and eight good crops. Both used a pretrained Wide ResNet-50-2 backbone and the same crop pipeline. Each operating threshold was chosen to detect at least 95% of validation defect photos. Among qualifying settings the selection favored specificity, then recall, then AUROC.
+
+| Model | Validation defects caught | Validation good falsely flagged | Fit and validation time on this CPU |
+| --- | ---: | ---: | ---: |
+| PatchCore | 30 / 31 | 0 / 8 | 42 s |
+| PaDiM | 30 / 31 | 5 / 8 | 23 s |
+
+PatchCore was chosen before scoring the separate test subset. At **51.81**, it caught **29 of 32 defects**, flagged **0 of 8 good** and achieved **0.980 image AUROC** on localized test crops. Four of the 154 photos had no eligible automatic crop and are listed with a null box in `photo_manifest.json`. The photo split is by image and may share physical bricks and backgrounds across subsets. These figures measure cropped photo performance. Onboard defect accuracy and false accepts per physical brick require fresh ground truth. The heatmap has image-level supervision and needs comparison with marked defect regions before using it as a defect boundary.
+
+## Process a recording end to end
+
+Run the following from the repository root in the hackathon environment. The inventory reads every decodable frame, including depth, and reports declared versus decoded counts, timing gaps and color-proposal counts. A proposal can be a plate. Proposal counts measure availability, not detection accuracy.
+
+```powershell
+$session = "$env:USERPROFILE\Downloads\data\20261205_180609"
+python -m perception.inspection.recording_inventory $session
+python -m perception.inspection.replay Tom/inspection-example.csv --recordings $session
+```
+
+The example CSV contains two pre-pick top windows for exercising the pipeline. The source footage has no verified defect label or annotated four-face sequence. For a scored replay, prepare **one CSV per physical brick**. Use one row per held view and camera with source filename, face, inclusive zero-based first and last frame, and the brick's normalized centre at the first frame (`seed_x`, `seed_y` from 0 to 1). The replay attempts every frame in each window, writes the per-frame audit, retains the strongest stable burst per window and emits `replay.json`. An undecodable window, unresolved target or missing face stays visible in the report. The GUI supports manual rectangles for difficult scenes. The batch seed selects a unique color proposal. Record and review seed failures.
+
+To reproduce the comparison without overwriting the shipped bundle:
+
+```powershell
+python -m perception.inspection.model_bundle --output data/anomaly/dataset1/inspection_v2
+python -m perception.inspection.app --bundle data/anomaly/dataset1/inspection_v2
+```
+
+## Collect evidence for robustness
+
+1. **Define what inspectors must see.** With the team, list the actual defect types, minimum visible size, relevant faces and cost of a false accept. Record each physical brick's ID, color, true condition and face with the defect. If the underside matters, add a verified underside view before issuing a complete verdict. Where the defect is invisible to every camera, request another view.
+2. **Record complete cycles.** Keep original color, metric depth, camera serials and calibration, timestamps, exposure, physical brick ID, grasp number, phase and face assignments. Capture the two D415 RGB snapshots at 1920 × 1080 if supported by the rig, with the wrist view for pre-pick top. Aim for several sessions on different days with different bricks under blinds-open and blinds-closed lighting. Vary allowed colors, pose and glare. Also label empty plate, wrong brick, moving, dropped, merged with neighbor and occluded cases. These exercise the localization and abstention logic.
+3. **Annotate the held views.** Mark target box or mask, visible face, occlusion, and which faces actually show a defect. A side of a defective brick can look normal. Keep several real defect masks per defect type for heatmap checks. Use timestamps and face poses to cut clips. Group every frame, camera and augmentation of a physical brick into one split. Reserve an entire later recording session and previously unseen bricks for final testing.
+4. **Improve targeting on the rig.** Feed the supervisor's projected jaw midpoint and brick depth into the crop selector during the hold. Calibrate RGB-depth registration before projecting masks. Use jaw masks from measured joint angles and per-camera calibration, then validate projected face area, visibility and angle. The handoff proposes ≥70% visible, cosine ≥0.55 and ≥1,000 native pixels as geometric screening checks. These require calibration and visibility estimates unavailable from a single RGB rectangle. Retain the other camera when one sees a reflection. Manually review mismatched identities or conflicting views.
+5. **Retrain and select using held-out bricks.** Build a normal-only memory bank from real rig crops across cameras, lighting, colors and required faces. Compare PatchCore against PaDiM again; include EfficientAD if inference latency limits cycle time. Tune score thresholds, short-burst voting, and rel﻿ook margin on labeled validation *bricks*. Treat a confirmed defect on any face as a reject. Send missing or conflicting evidence for another hold, then manual review if still unresolved. Never count abstentions as correct. Spend the next labeling effort on scenarios with missed defects and failed crops.
+6. **Report the complete system.** Count defects placed on green, good bricks rejected, incomplete bricks, wrong-target crops, unscorable frames and time per brick. Report per color, defect type, face, camera and lighting. Include the denominator and uncertainty. Set the allowable false-accept and incomplete rates with the organizers before the locked test. For perspective, zero misses in 60 independent defective bricks still leaves a roughly 5% one-sided upper bound on the miss rate. Repeated frames of one brick cannot supply that evidence.
+7. **Integrate after replay acceptance.** The supervisor provides brick ID, camera ID, RGB frame, timestamp, pose/face and settled flag. Bind verdict to that same grasp/brick ID through the regrasp. Feed only complete pass or confirmed reject to placement skill selection. An incomplete result triggers a re-look. Keep full-resolution inspection images in parallel with the VLA's 640 × 480 inputs. For the target Panther Lake deployment, benchmark OpenVINO export on NPU and CPU against the PyTorch scores, operating threshold, and full-cycle latency before selecting a device. Modal training, robot pose integration and NPU parity are deployment steps. This desk runs the local Anomalib models on CPU.
+
+## Public implementations used to choose the approach
+
+- [Anomalib](https://github.com/open-edge-platform/anomalib) provides the actual PatchCore and PaDiM implementations used here.
+- [The authors' PatchCore inspection repository](https://github.com/amazon-science/patchcore-inspection) provides the industrial inspection baseline, patch memory approach and localization reference.
+- [Meta SAM 2](https://github.com/facebookresearch/sam2) is a candidate for prompted video masks if tracking failures dominate on the rig. Evaluate it on target identity, jaw occlusion and runtime on the actual deployment device before replacing the local cropper.

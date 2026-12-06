@@ -1,0 +1,11 @@
+{"source": "C:\\Users\\tomra\\Downloads\\data\\20261205_180609\\409522061795_color.mp4", "model": "PatchCore", "live": false, "threshold": 51.81391906738281, "declared_frames": 619}
+{"frame": 0, "time_s": 1796490370.323282, "box": null, "score": null, "state": "Select the brick in the scene"}
+{"frame": 0, "time_s": 1796490370.323282, "box": [358, 332, 80, 44], "score": null, "state": "Hold the brick still"}
+{"frame": 53, "time_s": 1796490372.892259, "box": null, "score": null, "state": "Select the brick in the scene"}
+{"frame": 72, "time_s": 1796490373.532804, "box": null, "score": null, "state": "Select the brick in the scene"}
+{"frame": 197, "time_s": 1796490377.728632, "box": null, "score": null, "state": "Select the brick in the scene"}
+{"frame": 264, "time_s": 1796490379.980638, "box": null, "score": null, "state": "Select the brick in the scene"}
+{"frame": 264, "time_s": 1796490379.980638, "box": [344, 210, 80, 56], "score": null, "state": "Hold the brick still"}
+{"frame": 386, "time_s": 1796490384.079427, "box": null, "score": null, "state": "Select the brick in the scene"}
+{"frame": 386, "time_s": 1796490384.079427, "box": [141, 311, 499, 85], "score": null, "state": "Hold the brick still"}
+{"frame": 386, "time_s": 1796490384.079427, "box": [89, 291, 137, 53], "score": null, "state": "Hold the brick still"}

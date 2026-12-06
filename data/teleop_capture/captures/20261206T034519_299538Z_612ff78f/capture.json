@@ -1,0 +1,56 @@
+{
+  "pose_id": "20261206T034519_299538Z_612ff78f",
+  "session": "20261206T031322_533548Z",
+  "condition": "Empty scene",
+  "color": null,
+  "trigger_utc": "2026-12-06T03:45:19.227862+00:00",
+  "host_receipt_span_ms": 16.0,
+  "cameras": {
+    "wrist": {
+      "device": "Innomaker-U20CAM-1080p-S1",
+      "frame_number": 9419,
+      "rgb": "wrist_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 47.0,
+      "device_timestamp_ms": null
+    },
+    "side": {
+      "device": "409522061795",
+      "frame_number": 25739,
+      "rgb": "side_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 47.0,
+      "device_timestamp_ms": 1796528719249.7,
+      "depth": "side_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    },
+    "top": {
+      "device": "243722064948",
+      "frame_number": 27997,
+      "rgb": "top_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 31.0,
+      "device_timestamp_ms": 1796528719241.8254,
+      "depth": "top_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    }
+  },
+  "teleop": null,
+  "gripper_empty": true,
+  "bricks_on_plates": 0,
+  "guided_shot": {
+    "key": "duplo-v1-007",
+    "number": 487,
+    "sequence": "color-first",
+    "block": "Bare plates",
+    "setup": "Empty the gripper and clear all bricks from view. Work over the left half of the yellow plate.",
+    "pose": "Hold the closed, empty jaws above the same spot."
+  }
+}

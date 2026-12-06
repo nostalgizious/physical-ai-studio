@@ -1,0 +1,77 @@
+[
+  {
+    "strategy": "contrast",
+    "validation": {
+      "tp": 15,
+      "fp": 6,
+      "fn": 0,
+      "tn": 39,
+      "auroc": 0.96
+    },
+    "original_validation": {
+      "tp": 15,
+      "fp": 7,
+      "fn": 0,
+      "tn": 38,
+      "auroc": 0.957037037037037
+    },
+    "grouped_train": {
+      "tp": 40,
+      "fp": 9,
+      "fn": 5,
+      "tn": 156,
+      "auroc": 0.9713131313131314
+    },
+    "cutoff": 2.922667980194092
+  },
+  {
+    "strategy": "frozen_cnn",
+    "validation": {
+      "tp": 15,
+      "fp": 16,
+      "fn": 0,
+      "tn": 29,
+      "auroc": 0.9362962962962964
+    },
+    "original_validation": {
+      "tp": 15,
+      "fp": 19,
+      "fn": 0,
+      "tn": 26,
+      "auroc": 0.9614814814814815
+    },
+    "grouped_train": {
+      "tp": 42,
+      "fp": 70,
+      "fn": 3,
+      "tn": 95,
+      "auroc": 0.8731313131313131
+    },
+    "cutoff": 0.994186520576477
+  },
+  {
+    "strategy": "contrast_cnn_patchcore",
+    "validation": {
+      "tp": 15,
+      "fp": 4,
+      "fn": 0,
+      "tn": 41,
+      "auroc": 0.9792592592592593
+    },
+    "original_validation": {
+      "tp": 15,
+      "fp": 5,
+      "fn": 0,
+      "tn": 40,
+      "auroc": 0.9822222222222222
+    },
+    "grouped_train": {
+      "tp": 39,
+      "fp": 8,
+      "fn": 6,
+      "tn": 157,
+      "auroc": 0.9682154882154883
+    },
+    "cutoff": 2.7955069541931152
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "duration_seconds": 21.4,
+  "processed_pairs": 157,
+  "held_pairs": 76,
+  "median_ms": 108.99999999674037,
+  "input_files": [
+    "Innomaker_Innomaker-U20CAM-1080p-S1_SN0001.mp4",
+    "409522061795_color.mp4"
+  ],
+  "mode": "paired GUI video playback on CPU"
+}

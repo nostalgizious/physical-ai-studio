@@ -1,0 +1,26 @@
+{
+  "wrist": {
+    "kind": "patchcore",
+    "index": 4,
+    "crop": "wrist",
+    "center": 38.97179046630859,
+    "spread": 8.554943225860583,
+    "heat_high": 45.34913494778668,
+    "heat_low": 19.103518295288087
+  },
+  "side": {
+    "kind": "patchcore",
+    "index": 1,
+    "crop": "side",
+    "center": 36.855521011352536,
+    "spread": 5.069354629516603,
+    "heat_high": 41.97007358888843,
+    "heat_low": 18.62669277191162
+  },
+  "fusion": {
+    "mode": "weighted",
+    "weight": 0.2
+  },
+  "threshold": -0.022562165052251434,
+  "luminance": true
+}

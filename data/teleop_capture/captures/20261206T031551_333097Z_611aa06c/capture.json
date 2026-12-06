@@ -1,0 +1,54 @@
+{
+  "pose_id": "20261206T031551_333097Z_611aa06c",
+  "session": "20261206T031322_533548Z",
+  "condition": "Healthy",
+  "color": "Blue",
+  "trigger_utc": "2026-12-06T03:15:51.290463+00:00",
+  "host_receipt_span_ms": 0.0,
+  "cameras": {
+    "wrist": {
+      "device": "Innomaker-U20CAM-1080p-S1",
+      "frame_number": 702,
+      "rgb": "wrist_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 15.0,
+      "device_timestamp_ms": null
+    },
+    "side": {
+      "device": "409522061795",
+      "frame_number": 1939,
+      "rgb": "side_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 15.0,
+      "device_timestamp_ms": 1796526951290.702,
+      "depth": "side_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    },
+    "top": {
+      "device": "243722064948",
+      "frame_number": 2123,
+      "rgb": "top_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 15.0,
+      "device_timestamp_ms": 1796526951286.3804,
+      "depth": "top_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    }
+  },
+  "teleop": null,
+  "guided_shot": {
+    "key": "duplo-v1-119",
+    "number": 139,
+    "sequence": "color-first",
+    "block": "Blue \u00b7 Healthy",
+    "setup": "Set 4 of 18 \u00b7 View 4 of 5 \u00b7 Back",
+    "pose": "Turn the same brick a quarter-turn to show its back face to Side. Regrasp if needed and hold it 12 cm above the plate center."
+  }
+}

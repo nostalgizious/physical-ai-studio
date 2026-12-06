@@ -1,0 +1,2859 @@
+{
+  "new": {
+    "outcomes": {
+      "Healthy/clear": 73,
+      "Healthy/alert": 5,
+      "Healthy/incomplete": 2,
+      "Defective/alert": 40,
+      "empty/incomplete": 9
+    },
+    "colors": {
+      "correct": 119,
+      "uncertain_or_wrong": 1
+    },
+    "by_view": {
+      "wrist/no_visible_defect/clear": 79,
+      "side/no_visible_defect/clear": 74,
+      "side/no_visible_defect/alert": 6,
+      "side/no_visible_defect/missing": 8,
+      "wrist/no_visible_defect/alert": 1,
+      "wrist/visible_defect/alert": 38,
+      "side/visible_defect/alert": 27,
+      "side/visible_defect/clear": 4,
+      "side/visible_defect/missing": 1,
+      "wrist/visible_defect/clear": 2,
+      "wrist/no_target/missing": 9,
+      "side/no_target/missing": 9
+    },
+    "visible_defect_poses": {
+      "wrist+side/alert": 32,
+      "wrist/alert": 8
+    }
+  },
+  "median_pair_ms": 207.23019999422831,
+  "poses": [
+    {
+      "pose": 1,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.02958885112881017,
+      "views": {
+        "wrist": {
+          "margin": -0.4440293048149287,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.02958885112881017,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 2,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 0.008574394889414243,
+      "views": {
+        "wrist": {
+          "margin": -0.22677052332491132,
+          "color": "Red"
+        },
+        "side": {
+          "margin": 0.008574394889414243,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 3,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.5190660244213009,
+      "views": {
+        "wrist": {
+          "margin": -0.5190660244213009,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.6143319088015139,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 4,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.5112706823025619,
+      "views": {
+        "wrist": {
+          "margin": -0.523601342243703,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.5112706823025619,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 5,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.3076049851340535,
+      "views": {
+        "wrist": {
+          "margin": -0.5171696505960788,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.3076049851340535,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 6,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "incomplete",
+      "score": null,
+      "views": {
+        "wrist": {
+          "margin": -0.481875560375556,
+          "color": "Red"
+        },
+        "side": null
+      }
+    },
+    {
+      "pose": 7,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.4411516215980571,
+      "views": {
+        "wrist": {
+          "margin": -0.4411516215980571,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.5621358027950656,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 8,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.0881747012214182,
+      "views": {
+        "wrist": {
+          "margin": -0.3563487688872498,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.0881747012214182,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 9,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.047157875986128944,
+      "views": {
+        "wrist": {
+          "margin": -0.3077894242125136,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.047157875986128944,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 10,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 0.16802871373307582,
+      "views": {
+        "wrist": {
+          "margin": 0.049277595188661524,
+          "color": "Red"
+        },
+        "side": {
+          "margin": 0.16802871373307582,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 81,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.3226924789499279,
+      "views": {
+        "wrist": {
+          "margin": -0.3226924789499279,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.33345593203523366,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 82,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.2299320421049992,
+      "views": {
+        "wrist": {
+          "margin": -0.28428758928125997,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.2299320421049992,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 83,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.36295705780627924,
+      "views": {
+        "wrist": {
+          "margin": -0.36295705780627924,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.49163664686161185,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 84,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.032651869794954776,
+      "views": {
+        "wrist": {
+          "margin": -0.40854582339247114,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.032651869794954776,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 85,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.045057032104425,
+      "views": {
+        "wrist": {
+          "margin": -0.37989898203394595,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.045057032104425,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 86,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.39948149146270906,
+      "views": {
+        "wrist": {
+          "margin": -0.39948149146270906,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.4310323835369593,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 87,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.44268914526523695,
+      "views": {
+        "wrist": {
+          "margin": -0.44752833291448446,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.44268914526523695,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 88,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.38880650438952113,
+      "views": {
+        "wrist": {
+          "margin": -0.38880650438952113,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.3899621800484295,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 89,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "clear",
+      "score": -0.22448856449208704,
+      "views": {
+        "wrist": {
+          "margin": -0.22448856449208704,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.5502680796820036,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 90,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 0.23867168505627104,
+      "views": {
+        "wrist": {
+          "margin": -0.4867342326695628,
+          "color": "Red"
+        },
+        "side": {
+          "margin": 0.23867168505627104,
+          "color": null
+        }
+      }
+    },
+    {
+      "pose": 101,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 0.5336552455348297,
+      "views": {
+        "wrist": {
+          "margin": 0.5336552455348297,
+          "color": "Red"
+        },
+        "side": {
+          "margin": 0.5217333222267188,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 102,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 1.0472756061614152,
+      "views": {
+        "wrist": {
+          "margin": 1.0472756061614152,
+          "color": "Red"
+        },
+        "side": {
+          "margin": 0.32049942716951985,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 103,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 0.6653168759123952,
+      "views": {
+        "wrist": {
+          "margin": 0.6653168759123952,
+          "color": "Red"
+        },
+        "side": {
+          "margin": -0.5004627086372935,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 104,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 0.4398740935495558,
+      "views": {
+        "wrist": {
+          "margin": 0.4398740935495558,
+          "color": "Red"
+        },
+        "side": null
+      }
+    },
+    {
+      "pose": 105,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 0.7331781214462924,
+      "views": {
+        "wrist": {
+          "margin": 0.7331781214462924,
+          "color": "Red"
+        },
+        "side": {
+          "margin": 0.07651720112829381,
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "pose": 106,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 0.6696274979986172,
+      "views": {
+        "wrist": {
+          "margin": 0.6696274979986172,
+          "color": "Red"
+        },
+        "side": null
+      }
+    },
+    {
+      "pose": 107,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 0.8040024860509325,
+      "views": {
+        "wrist": {
+          "margin": 0.8040024860509325,
+          "color": "Red"
+        },
+        "side": null
+      }
+    },
+    {
+      "pose": 108,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 0.6296279269496408,
+      "views": {
+        "wrist": {
+          "margin": 0.6296279269496408,
+          "color": "Red"
+        },
+        "side": null
+      }
+    },
+    {
+      "pose": 109,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 0.047692304105760676,
+      "views": {
+        "wrist": {
+          "margin": 0.047692304105760676,
+          "color": "Red"
+        },
+        "side": null
+      }
+    },
+    {
+      "pose": 110,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Red",
+      "detected_color": "Red",
+      "verdict": "alert",
+      "score": 0.5699825482208558,
+      "views": {
+        "wrist": {
+          "margin": 0.5699825482208558,
+          "color": "Red"
+        },
+        "side": null
+      }
+    },
+    {
+      "pose": 166,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.08127997083187619,
+      "views": {
+        "wrist": {
+          "margin": -0.447342690371495,
+          "color": null
+        },
+        "side": {
+          "margin": -0.08127997083187619,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 167,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.27211962884546437,
+      "views": {
+        "wrist": {
+          "margin": -0.27211962884546437,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.43020752452245276,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 168,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.1834590723461329,
+      "views": {
+        "wrist": {
+          "margin": -0.26830682773466774,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.1834590723461329,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 169,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.17615321840076725,
+      "views": {
+        "wrist": {
+          "margin": -0.1834375342403161,
+          "color": null
+        },
+        "side": {
+          "margin": -0.17615321840076725,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 170,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.023715073383821818,
+      "views": {
+        "wrist": {
+          "margin": -0.37739131570002715,
+          "color": null
+        },
+        "side": {
+          "margin": -0.023715073383821818,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 171,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.36907830890621507,
+      "views": {
+        "wrist": {
+          "margin": -0.44717547407247504,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.36907830890621507,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 172,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.12754168787833162,
+      "views": {
+        "wrist": {
+          "margin": -0.1380126186201112,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.12754168787833162,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 173,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.17328812985886763,
+      "views": {
+        "wrist": {
+          "margin": -0.3811655065561901,
+          "color": null
+        },
+        "side": {
+          "margin": -0.17328812985886763,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 174,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Uncertain",
+      "verdict": "incomplete",
+      "score": null,
+      "views": {
+        "wrist": {
+          "margin": -0.14616588188833568,
+          "color": null
+        },
+        "side": null
+      }
+    },
+    {
+      "pose": 175,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.051270809281224024,
+      "views": {
+        "wrist": {
+          "margin": -0.38010497177548896,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.051270809281224024,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 176,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.36150360979039237,
+      "views": {
+        "wrist": {
+          "margin": -0.44191084625975696,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.36150360979039237,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 177,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.47001968978448483,
+      "views": {
+        "wrist": {
+          "margin": -0.47001968978448483,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.5417721624277292,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 178,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.31815813092983997,
+      "views": {
+        "wrist": {
+          "margin": -0.31815813092983997,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.47970368645175043,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 179,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.3934225209544907,
+      "views": {
+        "wrist": {
+          "margin": -0.3934225209544907,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.4301763223290651,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 180,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.3424283849947337,
+      "views": {
+        "wrist": {
+          "margin": -0.3424283849947337,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.45075875978976354,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 181,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.1512877587727689,
+      "views": {
+        "wrist": {
+          "margin": -0.4445271864029986,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.1512877587727689,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 182,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "alert",
+      "score": 0.05089839211661817,
+      "views": {
+        "wrist": {
+          "margin": -0.3504544875970211,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": 0.05089839211661817,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 183,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.4008781186954108,
+      "views": {
+        "wrist": {
+          "margin": -0.4008781186954108,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.5182320061692341,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 184,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.46881497150972584,
+      "views": {
+        "wrist": {
+          "margin": -0.46881497150972584,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.5104474507044523,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 185,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "clear",
+      "score": -0.4311551027882224,
+      "views": {
+        "wrist": {
+          "margin": -0.4592291470355522,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.4311551027882224,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 231,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "alert",
+      "score": 0.3718356352927848,
+      "views": {
+        "wrist": {
+          "margin": 0.3718356352927848,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": 0.2326508873176485,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 232,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "alert",
+      "score": 1.0159149595270722,
+      "views": {
+        "wrist": {
+          "margin": 1.0159149595270722,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": 0.1266657561171468,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 233,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "alert",
+      "score": 0.6540854319671434,
+      "views": {
+        "wrist": {
+          "margin": 0.4352349322793572,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": 0.6540854319671434,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 234,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "alert",
+      "score": 0.48859550790480344,
+      "views": {
+        "wrist": {
+          "margin": 0.4223587923536683,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": 0.48859550790480344,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 235,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "alert",
+      "score": 0.5514787946662738,
+      "views": {
+        "wrist": {
+          "margin": 0.5514787946662738,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": 0.4940217160033016,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 236,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "alert",
+      "score": 0.5737150914662262,
+      "views": {
+        "wrist": {
+          "margin": 0.3820892805605458,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": 0.5737150914662262,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 237,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "alert",
+      "score": 0.6268349708849493,
+      "views": {
+        "wrist": {
+          "margin": 0.6268349708849493,
+          "color": null
+        },
+        "side": {
+          "margin": -0.11705937329359865,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 238,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "alert",
+      "score": 0.608954278017146,
+      "views": {
+        "wrist": {
+          "margin": 0.608954278017146,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.059729778155820576,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 239,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "alert",
+      "score": 0.6231331608515052,
+      "views": {
+        "wrist": {
+          "margin": 0.6231331608515052,
+          "color": null
+        },
+        "side": {
+          "margin": -0.07790190142911671,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 240,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Blue",
+      "detected_color": "Blue",
+      "verdict": "alert",
+      "score": 0.6132071595655846,
+      "views": {
+        "wrist": {
+          "margin": 0.6132071595655846,
+          "color": "Blue"
+        },
+        "side": {
+          "margin": -0.11994199988419224,
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "pose": 241,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "alert",
+      "score": 0.12656499694146175,
+      "views": {
+        "wrist": {
+          "margin": -0.15753702383522314,
+          "color": "White"
+        },
+        "side": {
+          "margin": 0.12656499694146175,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 242,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.24534454936659145,
+      "views": {
+        "wrist": {
+          "margin": -0.4815217130811879,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.24534454936659145,
+          "color": null
+        }
+      }
+    },
+    {
+      "pose": 243,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.09824933293005553,
+      "views": {
+        "wrist": {
+          "margin": -0.35441432099617354,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.09824933293005553,
+          "color": null
+        }
+      }
+    },
+    {
+      "pose": 244,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.28298620340671693,
+      "views": {
+        "wrist": {
+          "margin": -0.3082863639733361,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.28298620340671693,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 245,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.08013798160424761,
+      "views": {
+        "wrist": {
+          "margin": -0.3555630145372435,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.08013798160424761,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 316,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.2122547940572861,
+      "views": {
+        "wrist": {
+          "margin": -0.35258424807916205,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.2122547940572861,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 317,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.6174013768585648,
+      "views": {
+        "wrist": {
+          "margin": -0.675356008368275,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.6174013768585648,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 318,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.39301872884094174,
+      "views": {
+        "wrist": {
+          "margin": -0.39301872884094174,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.42956602108866443,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 319,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.37714187135479055,
+      "views": {
+        "wrist": {
+          "margin": -0.37714187135479055,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.4527157983275062,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 320,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.32375781616953514,
+      "views": {
+        "wrist": {
+          "margin": -0.39481530627802464,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.32375781616953514,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 321,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.32033499209937494,
+      "views": {
+        "wrist": {
+          "margin": -0.32033499209937494,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.33912814119995077,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 322,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.4403311394554809,
+      "views": {
+        "wrist": {
+          "margin": -0.5866574038112299,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.4403311394554809,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 323,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.3283759028369982,
+      "views": {
+        "wrist": {
+          "margin": -0.3283759028369982,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.41006718175802037,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 324,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.4655526311249661,
+      "views": {
+        "wrist": {
+          "margin": -0.4655526311249661,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.5073957435868443,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 325,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.40007544782782306,
+      "views": {
+        "wrist": {
+          "margin": -0.5479583749656723,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.40007544782782306,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 326,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.3869990365293099,
+      "views": {
+        "wrist": {
+          "margin": -0.63165253848087,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.3869990365293099,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 327,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.1740578743518527,
+      "views": {
+        "wrist": {
+          "margin": -0.1740578743518527,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.3151858021300349,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 328,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.40355484399285046,
+      "views": {
+        "wrist": {
+          "margin": -0.5561538386220974,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.40355484399285046,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 329,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.4000653015897929,
+      "views": {
+        "wrist": {
+          "margin": -0.48459552016606006,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.4000653015897929,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 330,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "clear",
+      "score": -0.5033365395868177,
+      "views": {
+        "wrist": {
+          "margin": -0.5033365395868177,
+          "color": "White"
+        },
+        "side": {
+          "margin": -0.5039630602998761,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 346,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "alert",
+      "score": 0.9964751229387623,
+      "views": {
+        "wrist": {
+          "margin": 0.9964751229387623,
+          "color": "White"
+        },
+        "side": {
+          "margin": 0.8968214588795476,
+          "color": null
+        }
+      }
+    },
+    {
+      "pose": 347,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "alert",
+      "score": 0.7654858173405318,
+      "views": {
+        "wrist": {
+          "margin": 0.7654858173405318,
+          "color": "White"
+        },
+        "side": {
+          "margin": 0.4992785120640377,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 348,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "alert",
+      "score": 0.5580036246361494,
+      "views": {
+        "wrist": {
+          "margin": 0.5580036246361494,
+          "color": "White"
+        },
+        "side": {
+          "margin": 0.556632764569385,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 349,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "alert",
+      "score": 0.5770108547921523,
+      "views": {
+        "wrist": {
+          "margin": 0.5770108547921523,
+          "color": "White"
+        },
+        "side": null
+      }
+    },
+    {
+      "pose": 350,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "alert",
+      "score": 0.6437987529647744,
+      "views": {
+        "wrist": {
+          "margin": 0.6437987529647744,
+          "color": "White"
+        },
+        "side": {
+          "margin": 0.49637150436483124,
+          "color": null
+        }
+      }
+    },
+    {
+      "pose": 351,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "alert",
+      "score": 0.38204104215567014,
+      "views": {
+        "wrist": {
+          "margin": -0.1163179030635962,
+          "color": "White"
+        },
+        "side": {
+          "margin": 0.38204104215567014,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 352,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "alert",
+      "score": 0.544351516959025,
+      "views": {
+        "wrist": {
+          "margin": -0.22271401975132965,
+          "color": "White"
+        },
+        "side": {
+          "margin": 0.544351516959025,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 353,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "alert",
+      "score": 0.31476265720239077,
+      "views": {
+        "wrist": {
+          "margin": 0.31476265720239077,
+          "color": "White"
+        },
+        "side": {
+          "margin": 0.3047375979920655,
+          "color": null
+        }
+      }
+    },
+    {
+      "pose": 354,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "alert",
+      "score": 0.5060114350714502,
+      "views": {
+        "wrist": {
+          "margin": 0.3024655638584518,
+          "color": "White"
+        },
+        "side": {
+          "margin": 0.5060114350714502,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "pose": 355,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "White",
+      "detected_color": "White",
+      "verdict": "alert",
+      "score": 0.3913922584597768,
+      "views": {
+        "wrist": {
+          "margin": 0.3913922584597768,
+          "color": "White"
+        },
+        "side": {
+          "margin": 0.3212432971038297,
+          "color": null
+        }
+      }
+    },
+    {
+      "pose": 401,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.1365890129864212,
+      "views": {
+        "wrist": {
+          "margin": -0.42739383811854625,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.1365890129864212,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 402,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.09566804960895595,
+      "views": {
+        "wrist": {
+          "margin": -0.5600877298093453,
+          "color": null
+        },
+        "side": {
+          "margin": -0.09566804960895595,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 403,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.34507638831376797,
+      "views": {
+        "wrist": {
+          "margin": -0.5345580195890743,
+          "color": null
+        },
+        "side": {
+          "margin": -0.34507638831376797,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 404,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.124636139962989,
+      "views": {
+        "wrist": {
+          "margin": -0.124636139962989,
+          "color": null
+        },
+        "side": {
+          "margin": -0.27312923361827585,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 405,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.35433821594417214,
+      "views": {
+        "wrist": {
+          "margin": -0.481946691645293,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.35433821594417214,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 406,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.2062556399521644,
+      "views": {
+        "wrist": {
+          "margin": -0.3485405734049433,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.2062556399521644,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 407,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.41810880873883227,
+      "views": {
+        "wrist": {
+          "margin": -0.42729816339024246,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.41810880873883227,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 408,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.26904564404722625,
+      "views": {
+        "wrist": {
+          "margin": -0.45262960498739496,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.26904564404722625,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 409,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.22293257441080194,
+      "views": {
+        "wrist": {
+          "margin": -0.39845404186095745,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.22293257441080194,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 410,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.4352168230861441,
+      "views": {
+        "wrist": {
+          "margin": -0.4352168230861441,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.45086727430778445,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 411,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.23701539206409883,
+      "views": {
+        "wrist": {
+          "margin": -0.6355373427509843,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.23701539206409883,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 412,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.34583609039771684,
+      "views": {
+        "wrist": {
+          "margin": -0.49814024553716096,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.34583609039771684,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 413,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.3607333010998398,
+      "views": {
+        "wrist": {
+          "margin": -0.3607333010998398,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.4091350739938016,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 414,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.35651202232767076,
+      "views": {
+        "wrist": {
+          "margin": -0.41490850987543176,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.35651202232767076,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 415,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.3724585467792073,
+      "views": {
+        "wrist": {
+          "margin": -0.3724585467792073,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.3951010989239724,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 416,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.1621720960831643,
+      "views": {
+        "wrist": {
+          "margin": -0.1621720960831643,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.4109510295940247,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 417,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.22254902149881353,
+      "views": {
+        "wrist": {
+          "margin": -0.5502127923452758,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.22254902149881353,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 418,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.04738059093377978,
+      "views": {
+        "wrist": {
+          "margin": -0.48146402849353803,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.04738059093377978,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 419,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.3999111390464168,
+      "views": {
+        "wrist": {
+          "margin": -0.421309951150871,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": -0.3999111390464168,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 420,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "truth": "Healthy",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "clear",
+      "score": -0.3227453052009846,
+      "views": {
+        "wrist": {
+          "margin": -0.3227453052009846,
+          "color": null
+        },
+        "side": {
+          "margin": -0.3501332331648495,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 451,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "alert",
+      "score": 0.990958514374755,
+      "views": {
+        "wrist": {
+          "margin": 0.990958514374755,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": 0.9636652768530637,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 452,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "alert",
+      "score": 1.311761585291083,
+      "views": {
+        "wrist": {
+          "margin": 1.311761585291083,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": 1.1315275320077645,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 453,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "alert",
+      "score": 0.8749974612626921,
+      "views": {
+        "wrist": {
+          "margin": 0.8749974612626921,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": 0.6322435751308433,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 454,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "alert",
+      "score": 0.8688399426329693,
+      "views": {
+        "wrist": {
+          "margin": 0.6849719340142776,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": 0.8688399426329693,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 455,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "alert",
+      "score": 1.0620165192006403,
+      "views": {
+        "wrist": {
+          "margin": 0.6658701108325521,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": 1.0620165192006403,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 456,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "alert",
+      "score": 0.9973719662788547,
+      "views": {
+        "wrist": {
+          "margin": 0.9973719662788547,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": 0.9881789093987556,
+          "color": null
+        }
+      }
+    },
+    {
+      "pose": 457,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "alert",
+      "score": 0.8304800906499061,
+      "views": {
+        "wrist": {
+          "margin": 0.432270246604876,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": 0.8304800906499061,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 458,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "alert",
+      "score": 0.9803567023496799,
+      "views": {
+        "wrist": {
+          "margin": 0.25296577203957354,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": 0.9803567023496799,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 459,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "alert",
+      "score": 0.6997219649497906,
+      "views": {
+        "wrist": {
+          "margin": 0.3846273651170501,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": 0.6997219649497906,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 460,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "truth": "Defective",
+      "expected_color": "Yellow",
+      "detected_color": "Yellow",
+      "verdict": "alert",
+      "score": 0.6639381724821085,
+      "views": {
+        "wrist": {
+          "margin": 0.2672971003377057,
+          "color": "Yellow"
+        },
+        "side": {
+          "margin": 0.6639381724821085,
+          "color": "Yellow"
+        }
+      }
+    },
+    {
+      "pose": 486,
+      "labels": {
+        "wrist": "no_target",
+        "side": "no_target"
+      },
+      "truth": "empty",
+      "expected_color": null,
+      "detected_color": null,
+      "verdict": "incomplete",
+      "score": null,
+      "views": {
+        "wrist": null,
+        "side": null
+      }
+    },
+    {
+      "pose": 487,
+      "labels": {
+        "wrist": "no_target",
+        "side": "no_target"
+      },
+      "truth": "empty",
+      "expected_color": null,
+      "detected_color": null,
+      "verdict": "incomplete",
+      "score": null,
+      "views": {
+        "wrist": null,
+        "side": null
+      }
+    },
+    {
+      "pose": 488,
+      "labels": {
+        "wrist": "no_target",
+        "side": "no_target"
+      },
+      "truth": "empty",
+      "expected_color": null,
+      "detected_color": null,
+      "verdict": "incomplete",
+      "score": null,
+      "views": {
+        "wrist": null,
+        "side": null
+      }
+    },
+    {
+      "pose": 489,
+      "labels": {
+        "wrist": "no_target",
+        "side": "no_target"
+      },
+      "truth": "empty",
+      "expected_color": null,
+      "detected_color": null,
+      "verdict": "incomplete",
+      "score": null,
+      "views": {
+        "wrist": null,
+        "side": null
+      }
+    },
+    {
+      "pose": 490,
+      "labels": {
+        "wrist": "no_target",
+        "side": "no_target"
+      },
+      "truth": "empty",
+      "expected_color": null,
+      "detected_color": null,
+      "verdict": "incomplete",
+      "score": null,
+      "views": {
+        "wrist": null,
+        "side": null
+      }
+    },
+    {
+      "pose": 493,
+      "labels": {
+        "wrist": "no_target",
+        "side": "no_target"
+      },
+      "truth": "empty",
+      "expected_color": "Blue",
+      "detected_color": null,
+      "verdict": "incomplete",
+      "score": null,
+      "views": {
+        "wrist": null,
+        "side": null
+      }
+    },
+    {
+      "pose": 494,
+      "labels": {
+        "wrist": "no_target",
+        "side": "no_target"
+      },
+      "truth": "empty",
+      "expected_color": "Blue",
+      "detected_color": null,
+      "verdict": "incomplete",
+      "score": null,
+      "views": {
+        "wrist": null,
+        "side": null
+      }
+    },
+    {
+      "pose": 495,
+      "labels": {
+        "wrist": "no_target",
+        "side": "no_target"
+      },
+      "truth": "empty",
+      "expected_color": "White",
+      "detected_color": null,
+      "verdict": "incomplete",
+      "score": null,
+      "views": {
+        "wrist": null,
+        "side": null
+      }
+    },
+    {
+      "pose": 496,
+      "labels": {
+        "wrist": "no_target",
+        "side": "no_target"
+      },
+      "truth": "empty",
+      "expected_color": "White",
+      "detected_color": null,
+      "verdict": "incomplete",
+      "score": null,
+      "views": {
+        "wrist": null,
+        "side": null
+      }
+    }
+  ],
+  "previous_standardized": {
+    "outcomes": {
+      "Healthy/alert": 23,
+      "Healthy/clear": 55,
+      "Healthy/incomplete": 2,
+      "Defective/alert": 38,
+      "Defective/clear": 2,
+      "empty/incomplete": 9
+    },
+    "colors": {
+      "correct": 119,
+      "uncertain_or_wrong": 1
+    },
+    "by_view": {
+      "wrist/no_visible_defect/clear": 72,
+      "side/no_visible_defect/alert": 17,
+      "wrist/no_visible_defect/alert": 8,
+      "side/no_visible_defect/clear": 62,
+      "side/no_visible_defect/missing": 9,
+      "wrist/visible_defect/alert": 38,
+      "side/visible_defect/alert": 24,
+      "side/visible_defect/clear": 7,
+      "side/visible_defect/missing": 1,
+      "wrist/visible_defect/clear": 2,
+      "wrist/no_target/missing": 9,
+      "side/no_target/missing": 9
+    },
+    "visible_defect_poses": {
+      "wrist+side/alert": 30,
+      "wrist/alert": 8,
+      "wrist+side/clear": 2
+    }
+  },
+  "recalibrated_standardized": {
+    "outcomes": {
+      "Healthy/alert": 23,
+      "Healthy/clear": 55,
+      "Healthy/incomplete": 2,
+      "Defective/alert": 39,
+      "Defective/clear": 1,
+      "empty/incomplete": 9
+    },
+    "colors": {
+      "correct": 119,
+      "uncertain_or_wrong": 1
+    },
+    "by_view": {
+      "wrist/no_visible_defect/clear": 72,
+      "side/no_visible_defect/alert": 17,
+      "wrist/no_visible_defect/alert": 8,
+      "side/no_visible_defect/clear": 62,
+      "side/no_visible_defect/missing": 9,
+      "wrist/visible_defect/alert": 39,
+      "side/visible_defect/alert": 25,
+      "side/visible_defect/clear": 6,
+      "side/visible_defect/missing": 1,
+      "wrist/visible_defect/clear": 1,
+      "wrist/no_target/missing": 9,
+      "side/no_target/missing": 9
+    },
+    "visible_defect_poses": {
+      "wrist+side/alert": 31,
+      "wrist/alert": 8,
+      "wrist+side/clear": 1
+    }
+  }
+}

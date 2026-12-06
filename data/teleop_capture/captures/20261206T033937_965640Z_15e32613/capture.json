@@ -1,0 +1,54 @@
+{
+  "pose_id": "20261206T033937_965640Z_15e32613",
+  "session": "20261206T031322_533548Z",
+  "condition": "Healthy",
+  "color": "Yellow",
+  "trigger_utc": "2026-12-06T03:39:37.821842+00:00",
+  "host_receipt_span_ms": 62.0,
+  "cameras": {
+    "wrist": {
+      "device": "Innomaker-U20CAM-1080p-S1",
+      "frame_number": 7736,
+      "rgb": "wrist_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 109.0,
+      "device_timestamp_ms": null
+    },
+    "side": {
+      "device": "409522061795",
+      "frame_number": 21136,
+      "rgb": "side_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 47.0,
+      "device_timestamp_ms": 1796528377869.4963,
+      "depth": "side_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    },
+    "top": {
+      "device": "243722064948",
+      "frame_number": 23003,
+      "rgb": "top_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 94.0,
+      "device_timestamp_ms": 1796528377893.079,
+      "depth": "top_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    }
+  },
+  "teleop": null,
+  "guided_shot": {
+    "key": "duplo-v1-261",
+    "number": 361,
+    "sequence": "color-first",
+    "block": "Yellow \u00b7 Healthy",
+    "setup": "Set 1 of 18 \u00b7 View 1 of 5 \u00b7 Top",
+    "pose": "Place one healthy yellow brick on the center of the yellow plate, studs up, square to Side. Open the jaws above it so Top can see the studs."
+  }
+}

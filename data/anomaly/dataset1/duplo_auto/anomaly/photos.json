@@ -1,0 +1,1014 @@
+[
+  {
+    "file": "train/good/20261205_162115.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161842.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162126.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161913.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161737.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161916.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161818.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161856.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162108.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 2,
+    "skipped": "Expected one brick"
+  },
+  {
+    "file": "train/good/20261205_162131.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161817.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162221.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1,
+    "skipped": "At frame edge"
+  },
+  {
+    "file": "train/good/20261205_162307.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162112.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162008.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162001.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162106.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161941.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162224.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161956.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1,
+    "skipped": "At frame edge"
+  },
+  {
+    "file": "train/good/20261205_162114.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161638.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162223.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162344.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161957.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162109.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161900.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162128.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161908.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161740.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161854.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162207.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161859.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161947.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 2,
+    "skipped": "Expected one brick"
+  },
+  {
+    "file": "train/good/20261205_161905.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162213.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161735.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162117.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162210.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161741.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162121.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161858.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161910.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 2,
+    "skipped": "Expected one brick"
+  },
+  {
+    "file": "train/good/20261205_161743.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161616.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162303.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161949.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162306.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162208.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161909.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 3,
+    "skipped": "Expected one brick"
+  },
+  {
+    "file": "train/good/20261205_161945.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162022.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161959.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162044.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161746.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162342.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162218.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1,
+    "skipped": "At frame edge"
+  },
+  {
+    "file": "train/good/20261205_161951.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161929.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162349.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162233.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161733.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161621.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161708.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_162123.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161744.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161747.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161829.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161912.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161922.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161946.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161649.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "train/good/20261205_161749.jpg",
+    "split": "train",
+    "defect": false,
+    "detected": 1
+  },
+  {
+    "file": "test/good/20261205_161820.jpg",
+    "split": "validation",
+    "defect": false,
+    "detected": 1,
+    "score": 32.128238677978516
+  },
+  {
+    "file": "test/good/20261205_162214.jpg",
+    "split": "validation",
+    "defect": false,
+    "detected": 1,
+    "score": 35.74514389038086
+  },
+  {
+    "file": "test/good/20261205_162129.jpg",
+    "split": "validation",
+    "defect": false,
+    "detected": 1,
+    "score": 34.78334426879883
+  },
+  {
+    "file": "test/good/20261205_161906.jpg",
+    "split": "validation",
+    "defect": false,
+    "detected": 1,
+    "score": 37.56816864013672
+  },
+  {
+    "file": "test/good/20261205_161953.jpg",
+    "split": "validation",
+    "defect": false,
+    "detected": 1,
+    "score": 33.356754302978516
+  },
+  {
+    "file": "test/good/20261205_161954.jpg",
+    "split": "validation",
+    "defect": false,
+    "detected": 1,
+    "score": 32.924190521240234
+  },
+  {
+    "file": "test/good/20261205_162215.jpg",
+    "split": "validation",
+    "defect": false,
+    "detected": 1,
+    "score": 46.80272674560547
+  },
+  {
+    "file": "test/good/20261205_162305.jpg",
+    "split": "validation",
+    "defect": false,
+    "detected": 1,
+    "score": 41.54210662841797
+  },
+  {
+    "file": "test/good/20261205_162111.jpg",
+    "split": "validation",
+    "defect": false,
+    "detected": 1,
+    "score": 31.821500778198242
+  },
+  {
+    "file": "test/good/20261205_162211.jpg",
+    "split": "test",
+    "defect": false,
+    "detected": 1,
+    "skipped": "At frame edge"
+  },
+  {
+    "file": "test/good/20261205_161943.jpg",
+    "split": "test",
+    "defect": false,
+    "detected": 1,
+    "score": 39.557655334472656
+  },
+  {
+    "file": "test/good/20261205_162220.jpg",
+    "split": "test",
+    "defect": false,
+    "detected": 1,
+    "score": 42.545433044433594
+  },
+  {
+    "file": "test/good/20261205_162217.jpg",
+    "split": "test",
+    "defect": false,
+    "detected": 1,
+    "score": 39.15928268432617
+  },
+  {
+    "file": "test/good/20261205_162127.jpg",
+    "split": "test",
+    "defect": false,
+    "detected": 1,
+    "score": 41.79719924926758
+  },
+  {
+    "file": "test/good/20261205_162124.jpg",
+    "split": "test",
+    "defect": false,
+    "detected": 1,
+    "score": 31.82872772216797
+  },
+  {
+    "file": "test/good/20261205_161918.jpg",
+    "split": "test",
+    "defect": false,
+    "detected": 1,
+    "score": 38.08572769165039
+  },
+  {
+    "file": "test/good/20261205_162120.jpg",
+    "split": "test",
+    "defect": false,
+    "detected": 1,
+    "score": 34.763309478759766
+  },
+  {
+    "file": "test/good/20261205_162107.jpg",
+    "split": "test",
+    "defect": false,
+    "detected": 1,
+    "score": 36.455135345458984
+  },
+  {
+    "file": "test/defect/20261205_162158.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 66.61567687988281
+  },
+  {
+    "file": "test/defect/20261205_162034.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 60.34054946899414
+  },
+  {
+    "file": "test/defect/20261205_162148.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 64.21266174316406
+  },
+  {
+    "file": "test/defect/20261205_161807.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 54.83187484741211
+  },
+  {
+    "file": "test/defect/20261205_161924.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 48.40055847167969
+  },
+  {
+    "file": "test/defect/20261205_162013.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 61.59563064575195
+  },
+  {
+    "file": "test/defect/20261205_161722.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 46.12193298339844
+  },
+  {
+    "file": "test/defect/20261205_162004.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 59.299720764160156
+  },
+  {
+    "file": "test/defect/20261205_162030.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 50.54083251953125
+  },
+  {
+    "file": "test/defect/20261205_162049.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 57.757049560546875
+  },
+  {
+    "file": "test/defect/20261205_161802.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 57.686180114746094
+  },
+  {
+    "file": "test/defect/20261205_161644.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 56.318321228027344
+  },
+  {
+    "file": "test/defect/20261205_162053.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 65.46389770507812
+  },
+  {
+    "file": "test/defect/20261205_162019.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 63.07779312133789
+  },
+  {
+    "file": "test/defect/20261205_162139.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 54.946327209472656
+  },
+  {
+    "file": "test/defect/20261205_162248.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 64.2374267578125
+  },
+  {
+    "file": "test/defect/20261205_162246.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 72.19992065429688
+  },
+  {
+    "file": "test/defect/20261205_161813.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 54.75392150878906
+  },
+  {
+    "file": "test/defect/20261205_162028.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 59.068511962890625
+  },
+  {
+    "file": "test/defect/20261205_162227.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 62.51557922363281
+  },
+  {
+    "file": "test/defect/20261205_161715.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 49.261619567871094
+  },
+  {
+    "file": "test/defect/20261205_162228.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 59.04791259765625
+  },
+  {
+    "file": "test/defect/20261205_162155.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 44.1836051940918
+  },
+  {
+    "file": "test/defect/20261205_162252.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 57.28371047973633
+  },
+  {
+    "file": "test/defect/20261205_161652.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 63.09341049194336
+  },
+  {
+    "file": "test/defect/20261205_162021.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 57.385887145996094
+  },
+  {
+    "file": "test/defect/20261205_162245.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 60.5059700012207
+  },
+  {
+    "file": "test/defect/20261205_162135.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 51.488956451416016
+  },
+  {
+    "file": "test/defect/20261205_162254.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 54.033145904541016
+  },
+  {
+    "file": "test/defect/20261205_162243.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 59.40475845336914
+  },
+  {
+    "file": "test/defect/20261205_161725.jpg",
+    "split": "validation",
+    "defect": true,
+    "detected": 1,
+    "score": 51.069522857666016
+  },
+  {
+    "file": "test/defect/20261205_162020.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 62.893253326416016
+  },
+  {
+    "file": "test/defect/20261205_162157.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 68.26284790039062
+  },
+  {
+    "file": "test/defect/20261205_162029.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 55.76827621459961
+  },
+  {
+    "file": "test/defect/20261205_162143.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 66.14299011230469
+  },
+  {
+    "file": "test/defect/20261205_162100.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 65.78364562988281
+  },
+  {
+    "file": "test/defect/20261205_162101.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 65.24413299560547
+  },
+  {
+    "file": "test/defect/20261205_161848.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 50.26288986206055
+  },
+  {
+    "file": "test/defect/20261205_161730.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 50.56398391723633
+  },
+  {
+    "file": "test/defect/20261205_161851.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 51.99448776245117
+  },
+  {
+    "file": "test/defect/20261205_161755.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 61.566802978515625
+  },
+  {
+    "file": "test/defect/20261205_162033.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 59.72913360595703
+  },
+  {
+    "file": "test/defect/20261205_162230.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 62.98713302612305
+  },
+  {
+    "file": "test/defect/20261205_162301.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 61.03736877441406
+  },
+  {
+    "file": "test/defect/20261205_162036.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 57.99984359741211
+  },
+  {
+    "file": "test/defect/20261205_162153.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 69.85958099365234
+  },
+  {
+    "file": "test/defect/20261205_162236(0).jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 71.263916015625
+  },
+  {
+    "file": "test/defect/20261205_162242.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 66.1565933227539
+  },
+  {
+    "file": "test/defect/20261205_162204.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 50.70064926147461
+  },
+  {
+    "file": "test/defect/20261205_162103.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 61.09434509277344
+  },
+  {
+    "file": "test/defect/20261205_161835.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 2,
+    "skipped": "Expected one brick"
+  },
+  {
+    "file": "test/defect/20261205_161711.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 45.054420471191406
+  },
+  {
+    "file": "test/defect/20261205_161921.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 54.17539978027344
+  },
+  {
+    "file": "test/defect/20261205_162026.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 59.44126892089844
+  },
+  {
+    "file": "test/defect/20261205_162011.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 61.32099151611328
+  },
+  {
+    "file": "test/defect/20261205_162236.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 70.35731506347656
+  },
+  {
+    "file": "test/defect/20261205_161700.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 62.87841033935547
+  },
+  {
+    "file": "test/defect/20261205_162238.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 67.82522583007812
+  },
+  {
+    "file": "test/defect/20261205_161844.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 56.760597229003906
+  },
+  {
+    "file": "test/defect/20261205_161705.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 44.22216796875
+  },
+  {
+    "file": "test/defect/20261205_162258.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 57.39219665527344
+  },
+  {
+    "file": "test/defect/20261205_162231.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 53.63380432128906
+  },
+  {
+    "file": "test/defect/20261205_162240.jpg",
+    "split": "test",
+    "defect": true,
+    "detected": 1,
+    "score": 67.19258117675781
+  }
+]

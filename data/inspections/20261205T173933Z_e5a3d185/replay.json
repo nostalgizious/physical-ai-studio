@@ -1,0 +1,68 @@
+{
+  "brick_id": "20261205T173933Z_e5a3d185",
+  "verdict": "REJECT",
+  "attempts": [
+    {
+      "window": {
+        "source": "243722064948_color.mp4",
+        "face": "Top",
+        "first_frame": "0",
+        "last_frame": "25",
+        "seed_x": "0.51",
+        "seed_y": "0.49"
+      },
+      "decoded": 26,
+      "scored": 24,
+      "decision": "REJECT"
+    },
+    {
+      "window": {
+        "source": "Innomaker_Innomaker-U20CAM-1080p-S1_SN0001.mp4",
+        "face": "Top",
+        "first_frame": "93",
+        "last_frame": "102",
+        "seed_x": "0.64",
+        "seed_y": "0.60"
+      },
+      "decoded": 10,
+      "scored": 0,
+      "decision": "INCOMPLETE"
+    }
+  ],
+  "views": [
+    {
+      "face": "Top",
+      "source": "C:\\Users\\tomra\\Downloads\\data\\20261205_180609\\243722064948_color.mp4",
+      "model": "PatchCore",
+      "threshold": 51.81391906738281,
+      "burst": [
+        {
+          "frame": 8,
+          "time_s": 1796490371.5668,
+          "score": 78.38328552246094
+        },
+        {
+          "frame": 11,
+          "time_s": 1796490371.667457,
+          "score": 73.92681121826172
+        },
+        {
+          "frame": 14,
+          "time_s": 1796490371.768395,
+          "score": 75.6823501586914
+        }
+      ],
+      "box": [
+        309,
+        221,
+        33,
+        35
+      ],
+      "frame": 14,
+      "time_s": 1796490371.768395,
+      "score": 75.6823501586914,
+      "decision": "REJECT",
+      "evidence": "view_001_bd9205"
+    }
+  ]
+}

@@ -356,7 +356,18 @@ describe('SchemaForm', () => {
             </RobotFormProvider>
         );
 
-        await user.click(await screen.findByRole('button', { name: 'Identify' }));
+        const identify = await screen.findByRole('button', { name: 'Identify' });
+        expect(identify).toBeDisabled();
+        expect(await screen.findByText(/No robot ports found/)).toBeVisible();
+        server.use(
+            http.get('/api/robots/catalog/{robot_type}/discover', () =>
+                HttpResponse.json([{ serial_number: null, connection_string: '/dev/ttyACM0' }])
+            )
+        );
+        await user.click(screen.getByRole('button', { name: 'Refresh robot ports' }));
+        await user.click(screen.getByRole('button', { name: /Select robot/ }));
+        await user.click(await screen.findByRole('option', { name: 'No serial number' }));
+        await user.click(identify);
 
         expect(await screen.findByText(/Identify Failed/)).toBeVisible();
         expect(screen.getByText(/Could not reach the robot\./)).toBeVisible();
@@ -374,7 +385,7 @@ describe('SchemaForm', () => {
                     label: 'Select robot',
                     device_discovery: true,
                     identify: true,
-                    bind: { connection: 'port' },
+                    bind: { connection: 'port', serial_number: 'serial_number' },
                 },
             ],
         };
@@ -387,7 +398,7 @@ describe('SchemaForm', () => {
         const user = userEvent.setup();
 
         render(
-            <RobotFormProvider>
+            <RobotFormProvider robot={{ type: 'SO101_Follower', name: '', payload: { serial_number: 'SO101-TEST' } }}>
                 <SchemaForm schema={identifySchema} />
             </RobotFormProvider>
         );

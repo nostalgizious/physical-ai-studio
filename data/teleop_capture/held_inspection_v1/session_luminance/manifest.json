@@ -1,0 +1,6819 @@
+[
+  {
+    "number": 1,
+    "pose": "20261206T030355_545472Z_4eac39dc",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 0,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030355_545472Z_4eac39dc/wrist_rgb.png",
+      "side": "captures/20261206T030355_545472Z_4eac39dc/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 2,
+    "pose": "20261206T030356_768977Z_92250c02",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 0,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030356_768977Z_92250c02/wrist_rgb.png",
+      "side": "captures/20261206T030356_768977Z_92250c02/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 3,
+    "pose": "20261206T030357_915475Z_a6d20478",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 0,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030357_915475Z_a6d20478/wrist_rgb.png",
+      "side": "captures/20261206T030357_915475Z_a6d20478/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 4,
+    "pose": "20261206T030358_990120Z_127dfc04",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 0,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030358_990120Z_127dfc04/wrist_rgb.png",
+      "side": "captures/20261206T030358_990120Z_127dfc04/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 5,
+    "pose": "20261206T030400_143464Z_a3fdfe57",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 0,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030400_143464Z_a3fdfe57/wrist_rgb.png",
+      "side": "captures/20261206T030400_143464Z_a3fdfe57/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 6,
+    "pose": "20261206T030401_435523Z_2db8ef0b",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 1,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030401_435523Z_2db8ef0b/wrist_rgb.png",
+      "side": "captures/20261206T030401_435523Z_2db8ef0b/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 7,
+    "pose": "20261206T030402_901831Z_7b7b0bbe",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 1,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030402_901831Z_7b7b0bbe/wrist_rgb.png",
+      "side": "captures/20261206T030402_901831Z_7b7b0bbe/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 8,
+    "pose": "20261206T030404_444664Z_d2941b5f",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 1,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030404_444664Z_d2941b5f/wrist_rgb.png",
+      "side": "captures/20261206T030404_444664Z_d2941b5f/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 9,
+    "pose": "20261206T030407_057283Z_913b826a",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 1,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030407_057283Z_913b826a/wrist_rgb.png",
+      "side": "captures/20261206T030407_057283Z_913b826a/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 10,
+    "pose": "20261206T030411_159570Z_357fd4d2",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 1,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030411_159570Z_357fd4d2/wrist_rgb.png",
+      "side": "captures/20261206T030411_159570Z_357fd4d2/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 11,
+    "pose": "20261206T030411_999897Z_891afde1",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 2,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030411_999897Z_891afde1/wrist_rgb.png",
+      "side": "captures/20261206T030411_999897Z_891afde1/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 12,
+    "pose": "20261206T030412_996439Z_a2c3ed1d",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 2,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030412_996439Z_a2c3ed1d/wrist_rgb.png",
+      "side": "captures/20261206T030412_996439Z_a2c3ed1d/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 13,
+    "pose": "20261206T030414_156094Z_159d87a0",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 2,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030414_156094Z_159d87a0/wrist_rgb.png",
+      "side": "captures/20261206T030414_156094Z_159d87a0/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 14,
+    "pose": "20261206T030415_161929Z_d00a31c7",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 2,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030415_161929Z_d00a31c7/wrist_rgb.png",
+      "side": "captures/20261206T030415_161929Z_d00a31c7/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 15,
+    "pose": "20261206T030416_399705Z_84e0e0be",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 2,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030416_399705Z_84e0e0be/wrist_rgb.png",
+      "side": "captures/20261206T030416_399705Z_84e0e0be/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 16,
+    "pose": "20261206T030417_406567Z_3a72f181",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 3,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030417_406567Z_3a72f181/wrist_rgb.png",
+      "side": "captures/20261206T030417_406567Z_3a72f181/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 17,
+    "pose": "20261206T030418_638059Z_36cb6325",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 3,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030418_638059Z_36cb6325/wrist_rgb.png",
+      "side": "captures/20261206T030418_638059Z_36cb6325/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 18,
+    "pose": "20261206T030420_029454Z_b6a2c4ef",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 3,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030420_029454Z_b6a2c4ef/wrist_rgb.png",
+      "side": "captures/20261206T030420_029454Z_b6a2c4ef/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 19,
+    "pose": "20261206T030421_492634Z_32186306",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 3,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030421_492634Z_32186306/wrist_rgb.png",
+      "side": "captures/20261206T030421_492634Z_32186306/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 20,
+    "pose": "20261206T030423_576612Z_d2ecb5e6",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 3,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030423_576612Z_d2ecb5e6/wrist_rgb.png",
+      "side": "captures/20261206T030423_576612Z_d2ecb5e6/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 21,
+    "pose": "20261206T030425_901284Z_8b21d614",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 4,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030425_901284Z_8b21d614/wrist_rgb.png",
+      "side": "captures/20261206T030425_901284Z_8b21d614/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 22,
+    "pose": "20261206T030428_210629Z_d1840054",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 4,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030428_210629Z_d1840054/wrist_rgb.png",
+      "side": "captures/20261206T030428_210629Z_d1840054/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 23,
+    "pose": "20261206T030429_762932Z_de7f1735",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 4,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030429_762932Z_de7f1735/wrist_rgb.png",
+      "side": "captures/20261206T030429_762932Z_de7f1735/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 24,
+    "pose": "20261206T030431_601970Z_8e264312",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 4,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030431_601970Z_8e264312/wrist_rgb.png",
+      "side": "captures/20261206T030431_601970Z_8e264312/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 25,
+    "pose": "20261206T030433_454375Z_54adceff",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 4,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030433_454375Z_54adceff/wrist_rgb.png",
+      "side": "captures/20261206T030433_454375Z_54adceff/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 26,
+    "pose": "20261206T030435_527233Z_f7aee26b",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 5,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030435_527233Z_f7aee26b/wrist_rgb.png",
+      "side": "captures/20261206T030435_527233Z_f7aee26b/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 27,
+    "pose": "20261206T030438_529864Z_384bbfc7",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 5,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030438_529864Z_384bbfc7/wrist_rgb.png",
+      "side": "captures/20261206T030438_529864Z_384bbfc7/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 28,
+    "pose": "20261206T030440_145937Z_8e07f37a",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 5,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030440_145937Z_8e07f37a/wrist_rgb.png",
+      "side": "captures/20261206T030440_145937Z_8e07f37a/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 29,
+    "pose": "20261206T030442_553904Z_bf55bc62",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 5,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030442_553904Z_bf55bc62/wrist_rgb.png",
+      "side": "captures/20261206T030442_553904Z_bf55bc62/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 30,
+    "pose": "20261206T030444_801717Z_7191e5a4",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 5,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030444_801717Z_7191e5a4/wrist_rgb.png",
+      "side": "captures/20261206T030444_801717Z_7191e5a4/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 31,
+    "pose": "20261206T030448_033537Z_ac8f1d72",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 6,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030448_033537Z_ac8f1d72/wrist_rgb.png",
+      "side": "captures/20261206T030448_033537Z_ac8f1d72/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 32,
+    "pose": "20261206T030451_273656Z_289d7f30",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 6,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030451_273656Z_289d7f30/wrist_rgb.png",
+      "side": "captures/20261206T030451_273656Z_289d7f30/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 33,
+    "pose": "20261206T030453_118239Z_50540367",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 6,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030453_118239Z_50540367/wrist_rgb.png",
+      "side": "captures/20261206T030453_118239Z_50540367/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 34,
+    "pose": "20261206T030455_582546Z_68fc3222",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 6,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030455_582546Z_68fc3222/wrist_rgb.png",
+      "side": "captures/20261206T030455_582546Z_68fc3222/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 35,
+    "pose": "20261206T030457_361747Z_f5db98e8",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 6,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030457_361747Z_f5db98e8/wrist_rgb.png",
+      "side": "captures/20261206T030457_361747Z_f5db98e8/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 36,
+    "pose": "20261206T030458_595957Z_d85740de",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 7,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030458_595957Z_d85740de/wrist_rgb.png",
+      "side": "captures/20261206T030458_595957Z_d85740de/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 37,
+    "pose": "20261206T030500_367147Z_38b482d6",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 7,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030500_367147Z_38b482d6/wrist_rgb.png",
+      "side": "captures/20261206T030500_367147Z_38b482d6/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 38,
+    "pose": "20261206T030501_834629Z_141f4836",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 7,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030501_834629Z_141f4836/wrist_rgb.png",
+      "side": "captures/20261206T030501_834629Z_141f4836/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 39,
+    "pose": "20261206T030503_063582Z_e1739df9",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 7,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030503_063582Z_e1739df9/wrist_rgb.png",
+      "side": "captures/20261206T030503_063582Z_e1739df9/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 40,
+    "pose": "20261206T030504_299166Z_4003ba50",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 7,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030504_299166Z_4003ba50/wrist_rgb.png",
+      "side": "captures/20261206T030504_299166Z_4003ba50/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 41,
+    "pose": "20261206T030505_912546Z_e14a6f39",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 8,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030505_912546Z_e14a6f39/wrist_rgb.png",
+      "side": "captures/20261206T030505_912546Z_e14a6f39/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 42,
+    "pose": "20261206T030507_901261Z_238ea8b1",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 8,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030507_901261Z_238ea8b1/wrist_rgb.png",
+      "side": "captures/20261206T030507_901261Z_238ea8b1/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 43,
+    "pose": "20261206T030509_524370Z_79ff5250",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 8,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030509_524370Z_79ff5250/wrist_rgb.png",
+      "side": "captures/20261206T030509_524370Z_79ff5250/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 44,
+    "pose": "20261206T030510_601601Z_2188bbcc",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 8,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030510_601601Z_2188bbcc/wrist_rgb.png",
+      "side": "captures/20261206T030510_601601Z_2188bbcc/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 45,
+    "pose": "20261206T030511_610513Z_68216183",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 8,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030511_610513Z_68216183/wrist_rgb.png",
+      "side": "captures/20261206T030511_610513Z_68216183/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 46,
+    "pose": "20261206T030512_770494Z_e9acb0f0",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 9,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030512_770494Z_e9acb0f0/wrist_rgb.png",
+      "side": "captures/20261206T030512_770494Z_e9acb0f0/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 47,
+    "pose": "20261206T030514_223110Z_d6882aa4",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 9,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030514_223110Z_d6882aa4/wrist_rgb.png",
+      "side": "captures/20261206T030514_223110Z_d6882aa4/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 48,
+    "pose": "20261206T030515_604072Z_c4dc7744",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 9,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030515_604072Z_c4dc7744/wrist_rgb.png",
+      "side": "captures/20261206T030515_604072Z_c4dc7744/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 49,
+    "pose": "20261206T030517_066418Z_34255e80",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 9,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030517_066418Z_34255e80/wrist_rgb.png",
+      "side": "captures/20261206T030517_066418Z_34255e80/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 50,
+    "pose": "20261206T030525_541013Z_32ffbdeb",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 9,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030525_541013Z_32ffbdeb/wrist_rgb.png",
+      "side": "captures/20261206T030525_541013Z_32ffbdeb/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 51,
+    "pose": "20261206T030527_067028Z_3a4c2a38",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 10,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030527_067028Z_3a4c2a38/wrist_rgb.png",
+      "side": "captures/20261206T030527_067028Z_3a4c2a38/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 52,
+    "pose": "20261206T030528_149086Z_3c17ef66",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 10,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030528_149086Z_3c17ef66/wrist_rgb.png",
+      "side": "captures/20261206T030528_149086Z_3c17ef66/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 53,
+    "pose": "20261206T030529_446192Z_5809224e",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 10,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030529_446192Z_5809224e/wrist_rgb.png",
+      "side": "captures/20261206T030529_446192Z_5809224e/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 54,
+    "pose": "20261206T030531_284762Z_c070e1a3",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 10,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030531_284762Z_c070e1a3/wrist_rgb.png",
+      "side": "captures/20261206T030531_284762Z_c070e1a3/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 55,
+    "pose": "20261206T030533_068252Z_45b16579",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 10,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030533_068252Z_45b16579/wrist_rgb.png",
+      "side": "captures/20261206T030533_068252Z_45b16579/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 56,
+    "pose": "20261206T030534_536844Z_0ac5536b",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 11,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030534_536844Z_0ac5536b/wrist_rgb.png",
+      "side": "captures/20261206T030534_536844Z_0ac5536b/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 57,
+    "pose": "20261206T030536_077175Z_76dbad64",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 11,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030536_077175Z_76dbad64/wrist_rgb.png",
+      "side": "captures/20261206T030536_077175Z_76dbad64/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 58,
+    "pose": "20261206T030539_557929Z_ff926cd4",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 11,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030539_557929Z_ff926cd4/wrist_rgb.png",
+      "side": "captures/20261206T030539_557929Z_ff926cd4/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 59,
+    "pose": "20261206T030540_791618Z_66e071b8",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 11,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030540_791618Z_66e071b8/wrist_rgb.png",
+      "side": "captures/20261206T030540_791618Z_66e071b8/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 60,
+    "pose": "20261206T030542_016788Z_3114dfd4",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 11,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030542_016788Z_3114dfd4/wrist_rgb.png",
+      "side": "captures/20261206T030542_016788Z_3114dfd4/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 61,
+    "pose": "20261206T030543_706889Z_e165d049",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 12,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030543_706889Z_e165d049/wrist_rgb.png",
+      "side": "captures/20261206T030543_706889Z_e165d049/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 62,
+    "pose": "20261206T030545_794920Z_ed13a29b",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 12,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030545_794920Z_ed13a29b/wrist_rgb.png",
+      "side": "captures/20261206T030545_794920Z_ed13a29b/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 63,
+    "pose": "20261206T030547_042928Z_3ae29c45",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 12,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030547_042928Z_3ae29c45/wrist_rgb.png",
+      "side": "captures/20261206T030547_042928Z_3ae29c45/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 64,
+    "pose": "20261206T030548_115042Z_801df20b",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 12,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030548_115042Z_801df20b/wrist_rgb.png",
+      "side": "captures/20261206T030548_115042Z_801df20b/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 65,
+    "pose": "20261206T030549_486563Z_5128a816",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 12,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030549_486563Z_5128a816/wrist_rgb.png",
+      "side": "captures/20261206T030549_486563Z_5128a816/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 66,
+    "pose": "20261206T030550_873256Z_ab5304da",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 13,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030550_873256Z_ab5304da/wrist_rgb.png",
+      "side": "captures/20261206T030550_873256Z_ab5304da/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 67,
+    "pose": "20261206T030552_563558Z_bc6ab474",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 13,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030552_563558Z_bc6ab474/wrist_rgb.png",
+      "side": "captures/20261206T030552_563558Z_bc6ab474/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 68,
+    "pose": "20261206T030553_801200Z_6710f5bb",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 13,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030553_801200Z_6710f5bb/wrist_rgb.png",
+      "side": "captures/20261206T030553_801200Z_6710f5bb/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 69,
+    "pose": "20261206T030555_039136Z_d0c20e38",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 13,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_target"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030555_039136Z_d0c20e38/wrist_rgb.png",
+      "side": "captures/20261206T030555_039136Z_d0c20e38/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 70,
+    "pose": "20261206T030557_044673Z_8593bf28",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 13,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030557_044673Z_8593bf28/wrist_rgb.png",
+      "side": "captures/20261206T030557_044673Z_8593bf28/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 71,
+    "pose": "20261206T030559_116496Z_4ae4fb18",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 14,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030559_116496Z_4ae4fb18/wrist_rgb.png",
+      "side": "captures/20261206T030559_116496Z_4ae4fb18/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 72,
+    "pose": "20261206T030600_894206Z_da851c46",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 14,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030600_894206Z_da851c46/wrist_rgb.png",
+      "side": "captures/20261206T030600_894206Z_da851c46/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 73,
+    "pose": "20261206T030602_437474Z_ecf63748",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 14,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030602_437474Z_ecf63748/wrist_rgb.png",
+      "side": "captures/20261206T030602_437474Z_ecf63748/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 74,
+    "pose": "20261206T030604_298966Z_06368251",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 14,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_target"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030604_298966Z_06368251/wrist_rgb.png",
+      "side": "captures/20261206T030604_298966Z_06368251/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 75,
+    "pose": "20261206T030605_686388Z_a16837a9",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 14,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_target"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030605_686388Z_a16837a9/wrist_rgb.png",
+      "side": "captures/20261206T030605_686388Z_a16837a9/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 76,
+    "pose": "20261206T030608_992371Z_91b36eb1",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 15,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030608_992371Z_91b36eb1/wrist_rgb.png",
+      "side": "captures/20261206T030608_992371Z_91b36eb1/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 77,
+    "pose": "20261206T030610_605516Z_915dfc0b",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 15,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030610_605516Z_915dfc0b/wrist_rgb.png",
+      "side": "captures/20261206T030610_605516Z_915dfc0b/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 78,
+    "pose": "20261206T030612_218087Z_601d8c11",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 15,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030612_218087Z_601d8c11/wrist_rgb.png",
+      "side": "captures/20261206T030612_218087Z_601d8c11/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 79,
+    "pose": "20261206T030622_778561Z_aec42eda",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 15,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030622_778561Z_aec42eda/wrist_rgb.png",
+      "side": "captures/20261206T030622_778561Z_aec42eda/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 80,
+    "pose": "20261206T030624_246974Z_3597b755",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 15,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030624_246974Z_3597b755/wrist_rgb.png",
+      "side": "captures/20261206T030624_246974Z_3597b755/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 81,
+    "pose": "20261206T030625_172863Z_10ca703e",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 16,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030625_172863Z_10ca703e/wrist_rgb.png",
+      "side": "captures/20261206T030625_172863Z_10ca703e/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 82,
+    "pose": "20261206T030626_411541Z_9e6c8974",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 16,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030626_411541Z_9e6c8974/wrist_rgb.png",
+      "side": "captures/20261206T030626_411541Z_9e6c8974/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 83,
+    "pose": "20261206T030627_402168Z_7854f5e0",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 16,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030627_402168Z_7854f5e0/wrist_rgb.png",
+      "side": "captures/20261206T030627_402168Z_7854f5e0/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 84,
+    "pose": "20261206T030628_639148Z_b529b839",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 16,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030628_639148Z_b529b839/wrist_rgb.png",
+      "side": "captures/20261206T030628_639148Z_b529b839/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 85,
+    "pose": "20261206T030629_866973Z_0078c21d",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 16,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030629_866973Z_0078c21d/wrist_rgb.png",
+      "side": "captures/20261206T030629_866973Z_0078c21d/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 86,
+    "pose": "20261206T030631_080310Z_0c2a03b2",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 17,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030631_080310Z_0c2a03b2/wrist_rgb.png",
+      "side": "captures/20261206T030631_080310Z_0c2a03b2/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 87,
+    "pose": "20261206T030632_075890Z_b3461c4b",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 17,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030632_075890Z_b3461c4b/wrist_rgb.png",
+      "side": "captures/20261206T030632_075890Z_b3461c4b/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 88,
+    "pose": "20261206T030633_077248Z_5b78855b",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 17,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030633_077248Z_5b78855b/wrist_rgb.png",
+      "side": "captures/20261206T030633_077248Z_5b78855b/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 89,
+    "pose": "20261206T030634_293386Z_0777239d",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 17,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030634_293386Z_0777239d/wrist_rgb.png",
+      "side": "captures/20261206T030634_293386Z_0777239d/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 90,
+    "pose": "20261206T030637_141587Z_6362ef76",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Healthy",
+    "group": 17,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030637_141587Z_6362ef76/wrist_rgb.png",
+      "side": "captures/20261206T030637_141587Z_6362ef76/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 91,
+    "pose": "20261206T030651_406872Z_2890b61e",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 18,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030651_406872Z_2890b61e/wrist_rgb.png",
+      "side": "captures/20261206T030651_406872Z_2890b61e/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 92,
+    "pose": "20261206T030652_949583Z_cff03553",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 18,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030652_949583Z_cff03553/wrist_rgb.png",
+      "side": "captures/20261206T030652_949583Z_cff03553/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 93,
+    "pose": "20261206T030657_264171Z_261a0663",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 18,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030657_264171Z_261a0663/wrist_rgb.png",
+      "side": "captures/20261206T030657_264171Z_261a0663/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 94,
+    "pose": "20261206T030659_100439Z_185ad6c5",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 18,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030659_100439Z_185ad6c5/wrist_rgb.png",
+      "side": "captures/20261206T030659_100439Z_185ad6c5/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 95,
+    "pose": "20261206T030700_892906Z_7377ee95",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 18,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030700_892906Z_7377ee95/wrist_rgb.png",
+      "side": "captures/20261206T030700_892906Z_7377ee95/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 96,
+    "pose": "20261206T030702_519185Z_ddec5bb2",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 19,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030702_519185Z_ddec5bb2/wrist_rgb.png",
+      "side": "captures/20261206T030702_519185Z_ddec5bb2/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 97,
+    "pose": "20261206T030713_947523Z_47efb77f",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 19,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030713_947523Z_47efb77f/wrist_rgb.png",
+      "side": "captures/20261206T030713_947523Z_47efb77f/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 98,
+    "pose": "20261206T030715_875488Z_b9b21efc",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 19,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030715_875488Z_b9b21efc/wrist_rgb.png",
+      "side": "captures/20261206T030715_875488Z_b9b21efc/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 99,
+    "pose": "20261206T030749_013993Z_6e48cc1f",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 19,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030749_013993Z_6e48cc1f/wrist_rgb.png",
+      "side": "captures/20261206T030749_013993Z_6e48cc1f/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 100,
+    "pose": "20261206T030751_162149Z_594ec9ae",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 19,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030751_162149Z_594ec9ae/wrist_rgb.png",
+      "side": "captures/20261206T030751_162149Z_594ec9ae/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 101,
+    "pose": "20261206T030753_004486Z_f383997a",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 20,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030753_004486Z_f383997a/wrist_rgb.png",
+      "side": "captures/20261206T030753_004486Z_f383997a/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 102,
+    "pose": "20261206T030754_782195Z_c4aacda2",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 20,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030754_782195Z_c4aacda2/wrist_rgb.png",
+      "side": "captures/20261206T030754_782195Z_c4aacda2/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 103,
+    "pose": "20261206T030756_086267Z_ce044e5b",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 20,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030756_086267Z_ce044e5b/wrist_rgb.png",
+      "side": "captures/20261206T030756_086267Z_ce044e5b/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 104,
+    "pose": "20261206T030757_484818Z_67a5c2be",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 20,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030757_484818Z_67a5c2be/wrist_rgb.png",
+      "side": "captures/20261206T030757_484818Z_67a5c2be/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 105,
+    "pose": "20261206T030758_643366Z_7c1baac0",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 20,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030758_643366Z_7c1baac0/wrist_rgb.png",
+      "side": "captures/20261206T030758_643366Z_7c1baac0/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 106,
+    "pose": "20261206T030800_107950Z_63089637",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 21,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030800_107950Z_63089637/wrist_rgb.png",
+      "side": "captures/20261206T030800_107950Z_63089637/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 107,
+    "pose": "20261206T030801_896888Z_1373b3a9",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 21,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030801_896888Z_1373b3a9/wrist_rgb.png",
+      "side": "captures/20261206T030801_896888Z_1373b3a9/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 108,
+    "pose": "20261206T030803_359003Z_cc4ca7a1",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 21,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030803_359003Z_cc4ca7a1/wrist_rgb.png",
+      "side": "captures/20261206T030803_359003Z_cc4ca7a1/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 109,
+    "pose": "20261206T030814_473534Z_3fd14b1b",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 21,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030814_473534Z_3fd14b1b/wrist_rgb.png",
+      "side": "captures/20261206T030814_473534Z_3fd14b1b/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 110,
+    "pose": "20261206T030815_699787Z_0bbca27d",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 21,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030815_699787Z_0bbca27d/wrist_rgb.png",
+      "side": "captures/20261206T030815_699787Z_0bbca27d/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 111,
+    "pose": "20261206T030817_173932Z_3cb6f3ff",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 22,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030817_173932Z_3cb6f3ff/wrist_rgb.png",
+      "side": "captures/20261206T030817_173932Z_3cb6f3ff/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 112,
+    "pose": "20261206T030818_576061Z_cee1115c",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 22,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030818_576061Z_cee1115c/wrist_rgb.png",
+      "side": "captures/20261206T030818_576061Z_cee1115c/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 113,
+    "pose": "20261206T030819_890247Z_9fbf9404",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 22,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030819_890247Z_9fbf9404/wrist_rgb.png",
+      "side": "captures/20261206T030819_890247Z_9fbf9404/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 114,
+    "pose": "20261206T030822_199830Z_9ec6e7fd",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 22,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030822_199830Z_9ec6e7fd/wrist_rgb.png",
+      "side": "captures/20261206T030822_199830Z_9ec6e7fd/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 115,
+    "pose": "20261206T030823_420630Z_0d5d82ce",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 22,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030823_420630Z_0d5d82ce/wrist_rgb.png",
+      "side": "captures/20261206T030823_420630Z_0d5d82ce/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 116,
+    "pose": "20261206T030838_800155Z_5a7230eb",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 23,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030838_800155Z_5a7230eb/wrist_rgb.png",
+      "side": "captures/20261206T030838_800155Z_5a7230eb/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 117,
+    "pose": "20261206T030840_021666Z_55bc4561",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 23,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030840_021666Z_55bc4561/wrist_rgb.png",
+      "side": "captures/20261206T030840_021666Z_55bc4561/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 118,
+    "pose": "20261206T030844_951242Z_35a4ba79",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 23,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030844_951242Z_35a4ba79/wrist_rgb.png",
+      "side": "captures/20261206T030844_951242Z_35a4ba79/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 119,
+    "pose": "20261206T030858_346180Z_0a9b6970",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 23,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030858_346180Z_0a9b6970/wrist_rgb.png",
+      "side": "captures/20261206T030858_346180Z_0a9b6970/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 120,
+    "pose": "20261206T030903_346906Z_2466c379",
+    "session": "20261206T030317_848238Z",
+    "color": "Red",
+    "condition": "Defective",
+    "group": 23,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T030903_346906Z_2466c379/wrist_rgb.png",
+      "side": "captures/20261206T030903_346906Z_2466c379/side_rgb.png"
+    },
+    "split": "test"
+  },
+  {
+    "number": 121,
+    "pose": "20261206T031518_549172Z_f0369dd7",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 24,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031518_549172Z_f0369dd7/wrist_rgb.png",
+      "side": "captures/20261206T031518_549172Z_f0369dd7/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 122,
+    "pose": "20261206T031519_719393Z_c1bb193f",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 24,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031519_719393Z_c1bb193f/wrist_rgb.png",
+      "side": "captures/20261206T031519_719393Z_c1bb193f/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 123,
+    "pose": "20261206T031521_197380Z_b7921095",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 24,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031521_197380Z_b7921095/wrist_rgb.png",
+      "side": "captures/20261206T031521_197380Z_b7921095/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 124,
+    "pose": "20261206T031522_876784Z_1e271641",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 24,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031522_876784Z_1e271641/wrist_rgb.png",
+      "side": "captures/20261206T031522_876784Z_1e271641/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 125,
+    "pose": "20261206T031527_224890Z_51ac3b26",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 24,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031527_224890Z_51ac3b26/wrist_rgb.png",
+      "side": "captures/20261206T031527_224890Z_51ac3b26/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 126,
+    "pose": "20261206T031528_248633Z_62472069",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 25,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031528_248633Z_62472069/wrist_rgb.png",
+      "side": "captures/20261206T031528_248633Z_62472069/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 127,
+    "pose": "20261206T031529_500958Z_608882f1",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 25,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031529_500958Z_608882f1/wrist_rgb.png",
+      "side": "captures/20261206T031529_500958Z_608882f1/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 128,
+    "pose": "20261206T031531_715322Z_af2d42a1",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 25,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031531_715322Z_af2d42a1/wrist_rgb.png",
+      "side": "captures/20261206T031531_715322Z_af2d42a1/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 129,
+    "pose": "20261206T031533_264116Z_c6856280",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 25,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031533_264116Z_c6856280/wrist_rgb.png",
+      "side": "captures/20261206T031533_264116Z_c6856280/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 130,
+    "pose": "20261206T031534_952801Z_a64d0d18",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 25,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_target"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031534_952801Z_a64d0d18/wrist_rgb.png",
+      "side": "captures/20261206T031534_952801Z_a64d0d18/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 131,
+    "pose": "20261206T031538_173996Z_36ad6ff7",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 26,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031538_173996Z_36ad6ff7/wrist_rgb.png",
+      "side": "captures/20261206T031538_173996Z_36ad6ff7/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 132,
+    "pose": "20261206T031539_790414Z_981c0b81",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 26,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031539_790414Z_981c0b81/wrist_rgb.png",
+      "side": "captures/20261206T031539_790414Z_981c0b81/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 133,
+    "pose": "20261206T031541_399268Z_09452cea",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 26,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031541_399268Z_09452cea/wrist_rgb.png",
+      "side": "captures/20261206T031541_399268Z_09452cea/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 134,
+    "pose": "20261206T031543_231522Z_76ef675a",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 26,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031543_231522Z_76ef675a/wrist_rgb.png",
+      "side": "captures/20261206T031543_231522Z_76ef675a/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 135,
+    "pose": "20261206T031544_912855Z_3afedd79",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 26,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031544_912855Z_3afedd79/wrist_rgb.png",
+      "side": "captures/20261206T031544_912855Z_3afedd79/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 136,
+    "pose": "20261206T031546_903721Z_0c5e7ae0",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 27,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031546_903721Z_0c5e7ae0/wrist_rgb.png",
+      "side": "captures/20261206T031546_903721Z_0c5e7ae0/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 137,
+    "pose": "20261206T031548_821124Z_a24e4f00",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 27,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031548_821124Z_a24e4f00/wrist_rgb.png",
+      "side": "captures/20261206T031548_821124Z_a24e4f00/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 138,
+    "pose": "20261206T031549_996469Z_e65c4349",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 27,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031549_996469Z_e65c4349/wrist_rgb.png",
+      "side": "captures/20261206T031549_996469Z_e65c4349/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 139,
+    "pose": "20261206T031551_333097Z_611aa06c",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 27,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031551_333097Z_611aa06c/wrist_rgb.png",
+      "side": "captures/20261206T031551_333097Z_611aa06c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 140,
+    "pose": "20261206T031553_024149Z_55b7660c",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 27,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031553_024149Z_55b7660c/wrist_rgb.png",
+      "side": "captures/20261206T031553_024149Z_55b7660c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 141,
+    "pose": "20261206T031555_450923Z_cbef9b4a",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 28,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031555_450923Z_cbef9b4a/wrist_rgb.png",
+      "side": "captures/20261206T031555_450923Z_cbef9b4a/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 142,
+    "pose": "20261206T031556_915459Z_497a5163",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 28,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031556_915459Z_497a5163/wrist_rgb.png",
+      "side": "captures/20261206T031556_915459Z_497a5163/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 143,
+    "pose": "20261206T031559_050411Z_61196cde",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 28,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031559_050411Z_61196cde/wrist_rgb.png",
+      "side": "captures/20261206T031559_050411Z_61196cde/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 144,
+    "pose": "20261206T031600_520236Z_17d6920c",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 28,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031600_520236Z_17d6920c/wrist_rgb.png",
+      "side": "captures/20261206T031600_520236Z_17d6920c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 145,
+    "pose": "20261206T031605_589104Z_c6c146c4",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 28,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031605_589104Z_c6c146c4/wrist_rgb.png",
+      "side": "captures/20261206T031605_589104Z_c6c146c4/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 146,
+    "pose": "20261206T031607_213286Z_1b564cc2",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 29,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031607_213286Z_1b564cc2/wrist_rgb.png",
+      "side": "captures/20261206T031607_213286Z_1b564cc2/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 147,
+    "pose": "20261206T031609_212108Z_a40d1260",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 29,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031609_212108Z_a40d1260/wrist_rgb.png",
+      "side": "captures/20261206T031609_212108Z_a40d1260/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 148,
+    "pose": "20261206T031610_450230Z_5a269f6c",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 29,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031610_450230Z_5a269f6c/wrist_rgb.png",
+      "side": "captures/20261206T031610_450230Z_5a269f6c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 149,
+    "pose": "20261206T031612_082530Z_abe3049a",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 29,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031612_082530Z_abe3049a/wrist_rgb.png",
+      "side": "captures/20261206T031612_082530Z_abe3049a/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 150,
+    "pose": "20261206T031613_752368Z_b770394c",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 29,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031613_752368Z_b770394c/wrist_rgb.png",
+      "side": "captures/20261206T031613_752368Z_b770394c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 151,
+    "pose": "20261206T031615_072275Z_b3191d90",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 30,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031615_072275Z_b3191d90/wrist_rgb.png",
+      "side": "captures/20261206T031615_072275Z_b3191d90/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 152,
+    "pose": "20261206T031616_914329Z_ba23b3de",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 30,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031616_914329Z_ba23b3de/wrist_rgb.png",
+      "side": "captures/20261206T031616_914329Z_ba23b3de/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 153,
+    "pose": "20261206T031627_237507Z_c8e1c94a",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 30,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031627_237507Z_c8e1c94a/wrist_rgb.png",
+      "side": "captures/20261206T031627_237507Z_c8e1c94a/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 154,
+    "pose": "20261206T031734_799082Z_1c27fa84",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 30,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031734_799082Z_1c27fa84/wrist_rgb.png",
+      "side": "captures/20261206T031734_799082Z_1c27fa84/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 155,
+    "pose": "20261206T031736_426186Z_f56ae490",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 30,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031736_426186Z_f56ae490/wrist_rgb.png",
+      "side": "captures/20261206T031736_426186Z_f56ae490/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 156,
+    "pose": "20261206T031737_449260Z_83de3b23",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 31,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031737_449260Z_83de3b23/wrist_rgb.png",
+      "side": "captures/20261206T031737_449260Z_83de3b23/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 157,
+    "pose": "20261206T031741_663842Z_c5f05547",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 31,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031741_663842Z_c5f05547/wrist_rgb.png",
+      "side": "captures/20261206T031741_663842Z_c5f05547/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 158,
+    "pose": "20261206T031744_015374Z_18e70fbf",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 31,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031744_015374Z_18e70fbf/wrist_rgb.png",
+      "side": "captures/20261206T031744_015374Z_18e70fbf/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 159,
+    "pose": "20261206T031748_195732Z_6917defe",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 31,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031748_195732Z_6917defe/wrist_rgb.png",
+      "side": "captures/20261206T031748_195732Z_6917defe/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 160,
+    "pose": "20261206T031754_435838Z_48db6aa3",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 31,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031754_435838Z_48db6aa3/wrist_rgb.png",
+      "side": "captures/20261206T031754_435838Z_48db6aa3/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 161,
+    "pose": "20261206T031756_482428Z_4ea5f466",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 32,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031756_482428Z_4ea5f466/wrist_rgb.png",
+      "side": "captures/20261206T031756_482428Z_4ea5f466/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 162,
+    "pose": "20261206T031758_324593Z_f3425081",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 32,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031758_324593Z_f3425081/wrist_rgb.png",
+      "side": "captures/20261206T031758_324593Z_f3425081/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 163,
+    "pose": "20261206T031800_756238Z_cd531709",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 32,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031800_756238Z_cd531709/wrist_rgb.png",
+      "side": "captures/20261206T031800_756238Z_cd531709/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 164,
+    "pose": "20261206T031802_759126Z_4a59457b",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 32,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031802_759126Z_4a59457b/wrist_rgb.png",
+      "side": "captures/20261206T031802_759126Z_4a59457b/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 165,
+    "pose": "20261206T031804_585402Z_08ad4a3b",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 32,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031804_585402Z_08ad4a3b/wrist_rgb.png",
+      "side": "captures/20261206T031804_585402Z_08ad4a3b/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 186,
+    "pose": "20261206T031846_777645Z_1c3e71d7",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 37,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031846_777645Z_1c3e71d7/wrist_rgb.png",
+      "side": "captures/20261206T031846_777645Z_1c3e71d7/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 187,
+    "pose": "20261206T031849_497212Z_d232aaf1",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 37,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031849_497212Z_d232aaf1/wrist_rgb.png",
+      "side": "captures/20261206T031849_497212Z_d232aaf1/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 188,
+    "pose": "20261206T031851_124670Z_26184377",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 37,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031851_124670Z_26184377/wrist_rgb.png",
+      "side": "captures/20261206T031851_124670Z_26184377/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 189,
+    "pose": "20261206T031852_958652Z_827c3227",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 37,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031852_958652Z_827c3227/wrist_rgb.png",
+      "side": "captures/20261206T031852_958652Z_827c3227/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 190,
+    "pose": "20261206T031854_721056Z_9d8435e1",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 37,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031854_721056Z_9d8435e1/wrist_rgb.png",
+      "side": "captures/20261206T031854_721056Z_9d8435e1/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 191,
+    "pose": "20261206T031856_124905Z_2cb3caff",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 38,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T031856_124905Z_2cb3caff/wrist_rgb.png",
+      "side": "captures/20261206T031856_124905Z_2cb3caff/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 192,
+    "pose": "20261206T033233_468405Z_7321fcff",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 38,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033233_468405Z_7321fcff/wrist_rgb.png",
+      "side": "captures/20261206T033233_468405Z_7321fcff/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 193,
+    "pose": "20261206T033234_711134Z_d4afb45a",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 38,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033234_711134Z_d4afb45a/wrist_rgb.png",
+      "side": "captures/20261206T033234_711134Z_d4afb45a/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 194,
+    "pose": "20261206T033236_499492Z_1cffab4c",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 38,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033236_499492Z_1cffab4c/wrist_rgb.png",
+      "side": "captures/20261206T033236_499492Z_1cffab4c/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 195,
+    "pose": "20261206T033237_613703Z_92b58da1",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 38,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033237_613703Z_92b58da1/wrist_rgb.png",
+      "side": "captures/20261206T033237_613703Z_92b58da1/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 196,
+    "pose": "20261206T033239_152331Z_2802a251",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 39,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033239_152331Z_2802a251/wrist_rgb.png",
+      "side": "captures/20261206T033239_152331Z_2802a251/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 197,
+    "pose": "20261206T033240_495125Z_34be97e6",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 39,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033240_495125Z_34be97e6/wrist_rgb.png",
+      "side": "captures/20261206T033240_495125Z_34be97e6/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 198,
+    "pose": "20261206T033242_272945Z_530df6e1",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 39,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033242_272945Z_530df6e1/wrist_rgb.png",
+      "side": "captures/20261206T033242_272945Z_530df6e1/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 199,
+    "pose": "20261206T033243_817002Z_e1baf441",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 39,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033243_817002Z_e1baf441/wrist_rgb.png",
+      "side": "captures/20261206T033243_817002Z_e1baf441/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 200,
+    "pose": "20261206T033245_444749Z_719ac0fa",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 39,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033245_444749Z_719ac0fa/wrist_rgb.png",
+      "side": "captures/20261206T033245_444749Z_719ac0fa/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 201,
+    "pose": "20261206T033246_904709Z_eb82e2e9",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 40,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033246_904709Z_eb82e2e9/wrist_rgb.png",
+      "side": "captures/20261206T033246_904709Z_eb82e2e9/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 202,
+    "pose": "20261206T033248_310546Z_8b46c532",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 40,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033248_310546Z_8b46c532/wrist_rgb.png",
+      "side": "captures/20261206T033248_310546Z_8b46c532/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 203,
+    "pose": "20261206T033250_527712Z_bc462548",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 40,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033250_527712Z_bc462548/wrist_rgb.png",
+      "side": "captures/20261206T033250_527712Z_bc462548/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 204,
+    "pose": "20261206T033252_671290Z_9cdfc211",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 40,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033252_671290Z_9cdfc211/wrist_rgb.png",
+      "side": "captures/20261206T033252_671290Z_9cdfc211/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 205,
+    "pose": "20261206T033257_607147Z_0a8d1874",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 40,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033257_607147Z_0a8d1874/wrist_rgb.png",
+      "side": "captures/20261206T033257_607147Z_0a8d1874/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 206,
+    "pose": "20261206T033259_010959Z_b1092c5e",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 41,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033259_010959Z_b1092c5e/wrist_rgb.png",
+      "side": "captures/20261206T033259_010959Z_b1092c5e/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 207,
+    "pose": "20261206T033300_257490Z_5bd2c39d",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 41,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033300_257490Z_5bd2c39d/wrist_rgb.png",
+      "side": "captures/20261206T033300_257490Z_5bd2c39d/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 208,
+    "pose": "20261206T033301_870515Z_38088c98",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 41,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033301_870515Z_38088c98/wrist_rgb.png",
+      "side": "captures/20261206T033301_870515Z_38088c98/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 209,
+    "pose": "20261206T033303_719361Z_45cc6724",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 41,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033303_719361Z_45cc6724/wrist_rgb.png",
+      "side": "captures/20261206T033303_719361Z_45cc6724/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 210,
+    "pose": "20261206T033306_379934Z_1a298c9b",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Healthy",
+    "group": 41,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033306_379934Z_1a298c9b/wrist_rgb.png",
+      "side": "captures/20261206T033306_379934Z_1a298c9b/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 211,
+    "pose": "20261206T033318_720927Z_408cd2d0",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 42,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033318_720927Z_408cd2d0/wrist_rgb.png",
+      "side": "captures/20261206T033318_720927Z_408cd2d0/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 212,
+    "pose": "20261206T033320_993712Z_8e4b127c",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 42,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033320_993712Z_8e4b127c/wrist_rgb.png",
+      "side": "captures/20261206T033320_993712Z_8e4b127c/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 213,
+    "pose": "20261206T033322_552895Z_bb5ad093",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 42,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033322_552895Z_bb5ad093/wrist_rgb.png",
+      "side": "captures/20261206T033322_552895Z_bb5ad093/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 214,
+    "pose": "20261206T033324_171132Z_138246ca",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 42,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033324_171132Z_138246ca/wrist_rgb.png",
+      "side": "captures/20261206T033324_171132Z_138246ca/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 215,
+    "pose": "20261206T033325_806987Z_322d0806",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 42,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033325_806987Z_322d0806/wrist_rgb.png",
+      "side": "captures/20261206T033325_806987Z_322d0806/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 216,
+    "pose": "20261206T033337_872917Z_eb5b5db9",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 43,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033337_872917Z_eb5b5db9/wrist_rgb.png",
+      "side": "captures/20261206T033337_872917Z_eb5b5db9/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 217,
+    "pose": "20261206T033339_208341Z_fb36010c",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 43,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033339_208341Z_fb36010c/wrist_rgb.png",
+      "side": "captures/20261206T033339_208341Z_fb36010c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 218,
+    "pose": "20261206T033341_052539Z_fdae91db",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 43,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033341_052539Z_fdae91db/wrist_rgb.png",
+      "side": "captures/20261206T033341_052539Z_fdae91db/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 219,
+    "pose": "20261206T033342_228624Z_08eb769a",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 43,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033342_228624Z_08eb769a/wrist_rgb.png",
+      "side": "captures/20261206T033342_228624Z_08eb769a/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 220,
+    "pose": "20261206T033350_412622Z_9f5797df",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 43,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033350_412622Z_9f5797df/wrist_rgb.png",
+      "side": "captures/20261206T033350_412622Z_9f5797df/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 221,
+    "pose": "20261206T033351_814266Z_f4e8f70c",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 44,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033351_814266Z_f4e8f70c/wrist_rgb.png",
+      "side": "captures/20261206T033351_814266Z_f4e8f70c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 222,
+    "pose": "20261206T033352_978452Z_c529ba66",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 44,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033352_978452Z_c529ba66/wrist_rgb.png",
+      "side": "captures/20261206T033352_978452Z_c529ba66/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 223,
+    "pose": "20261206T033354_165111Z_ccd42dd4",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 44,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033354_165111Z_ccd42dd4/wrist_rgb.png",
+      "side": "captures/20261206T033354_165111Z_ccd42dd4/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 224,
+    "pose": "20261206T033355_474966Z_df0becbe",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 44,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033355_474966Z_df0becbe/wrist_rgb.png",
+      "side": "captures/20261206T033355_474966Z_df0becbe/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 225,
+    "pose": "20261206T033404_735434Z_81c25cbc",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 44,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033404_735434Z_81c25cbc/wrist_rgb.png",
+      "side": "captures/20261206T033404_735434Z_81c25cbc/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 226,
+    "pose": "20261206T033406_065197Z_b7d42b63",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 45,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033406_065197Z_b7d42b63/wrist_rgb.png",
+      "side": "captures/20261206T033406_065197Z_b7d42b63/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 227,
+    "pose": "20261206T033407_396278Z_f227de83",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 45,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033407_396278Z_f227de83/wrist_rgb.png",
+      "side": "captures/20261206T033407_396278Z_f227de83/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 228,
+    "pose": "20261206T033408_499699Z_b30dc68d",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 45,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033408_499699Z_b30dc68d/wrist_rgb.png",
+      "side": "captures/20261206T033408_499699Z_b30dc68d/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 229,
+    "pose": "20261206T033410_052778Z_ea0114c0",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 45,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033410_052778Z_ea0114c0/wrist_rgb.png",
+      "side": "captures/20261206T033410_052778Z_ea0114c0/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 230,
+    "pose": "20261206T033411_440652Z_964097c0",
+    "session": "20261206T031322_533548Z",
+    "color": "Blue",
+    "condition": "Defective",
+    "group": 45,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033411_440652Z_964097c0/wrist_rgb.png",
+      "side": "captures/20261206T033411_440652Z_964097c0/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 246,
+    "pose": "20261206T033524_758434Z_e5040db3",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 49,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033524_758434Z_e5040db3/wrist_rgb.png",
+      "side": "captures/20261206T033524_758434Z_e5040db3/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 247,
+    "pose": "20261206T033525_717112Z_719114e4",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 49,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033525_717112Z_719114e4/wrist_rgb.png",
+      "side": "captures/20261206T033525_717112Z_719114e4/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 248,
+    "pose": "20261206T033527_061745Z_dbbb2f10",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 49,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033527_061745Z_dbbb2f10/wrist_rgb.png",
+      "side": "captures/20261206T033527_061745Z_dbbb2f10/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 249,
+    "pose": "20261206T033528_174643Z_a00aedbb",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 49,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033528_174643Z_a00aedbb/wrist_rgb.png",
+      "side": "captures/20261206T033528_174643Z_a00aedbb/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 250,
+    "pose": "20261206T033529_285611Z_a50e3f13",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 49,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033529_285611Z_a50e3f13/wrist_rgb.png",
+      "side": "captures/20261206T033529_285611Z_a50e3f13/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 251,
+    "pose": "20261206T033530_191632Z_5c27869a",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 50,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033530_191632Z_5c27869a/wrist_rgb.png",
+      "side": "captures/20261206T033530_191632Z_5c27869a/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 252,
+    "pose": "20261206T033531_601487Z_69c6b42f",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 50,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033531_601487Z_69c6b42f/wrist_rgb.png",
+      "side": "captures/20261206T033531_601487Z_69c6b42f/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 253,
+    "pose": "20261206T033533_159412Z_462f9e71",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 50,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033533_159412Z_462f9e71/wrist_rgb.png",
+      "side": "captures/20261206T033533_159412Z_462f9e71/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 254,
+    "pose": "20261206T033534_562080Z_46f066c9",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 50,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033534_562080Z_46f066c9/wrist_rgb.png",
+      "side": "captures/20261206T033534_562080Z_46f066c9/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 255,
+    "pose": "20261206T033535_830459Z_f4727b2f",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 50,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033535_830459Z_f4727b2f/wrist_rgb.png",
+      "side": "captures/20261206T033535_830459Z_f4727b2f/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 256,
+    "pose": "20261206T033536_859341Z_0b7a8492",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 51,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033536_859341Z_0b7a8492/wrist_rgb.png",
+      "side": "captures/20261206T033536_859341Z_0b7a8492/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 257,
+    "pose": "20261206T033538_212700Z_b4c2e69c",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 51,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033538_212700Z_b4c2e69c/wrist_rgb.png",
+      "side": "captures/20261206T033538_212700Z_b4c2e69c/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 258,
+    "pose": "20261206T033539_900163Z_c611fca0",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 51,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033539_900163Z_c611fca0/wrist_rgb.png",
+      "side": "captures/20261206T033539_900163Z_c611fca0/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 259,
+    "pose": "20261206T033541_096648Z_ccf457b2",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 51,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033541_096648Z_ccf457b2/wrist_rgb.png",
+      "side": "captures/20261206T033541_096648Z_ccf457b2/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 260,
+    "pose": "20261206T033542_803301Z_c31deb77",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 51,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033542_803301Z_c31deb77/wrist_rgb.png",
+      "side": "captures/20261206T033542_803301Z_c31deb77/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 261,
+    "pose": "20261206T033544_340634Z_32d7994a",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 52,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033544_340634Z_32d7994a/wrist_rgb.png",
+      "side": "captures/20261206T033544_340634Z_32d7994a/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 262,
+    "pose": "20261206T033546_025923Z_a27b4599",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 52,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033546_025923Z_a27b4599/wrist_rgb.png",
+      "side": "captures/20261206T033546_025923Z_a27b4599/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 263,
+    "pose": "20261206T033548_609431Z_af971175",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 52,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033548_609431Z_af971175/wrist_rgb.png",
+      "side": "captures/20261206T033548_609431Z_af971175/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 264,
+    "pose": "20261206T033550_006909Z_03caa250",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 52,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033550_006909Z_03caa250/wrist_rgb.png",
+      "side": "captures/20261206T033550_006909Z_03caa250/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 265,
+    "pose": "20261206T033555_915557Z_44d94134",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 52,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033555_915557Z_44d94134/wrist_rgb.png",
+      "side": "captures/20261206T033555_915557Z_44d94134/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 266,
+    "pose": "20261206T033603_221452Z_26ec1f6f",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 53,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033603_221452Z_26ec1f6f/wrist_rgb.png",
+      "side": "captures/20261206T033603_221452Z_26ec1f6f/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 267,
+    "pose": "20261206T033604_403567Z_be849f16",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 53,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033604_403567Z_be849f16/wrist_rgb.png",
+      "side": "captures/20261206T033604_403567Z_be849f16/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 268,
+    "pose": "20261206T033605_488384Z_b0f1c41f",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 53,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033605_488384Z_b0f1c41f/wrist_rgb.png",
+      "side": "captures/20261206T033605_488384Z_b0f1c41f/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 269,
+    "pose": "20261206T033606_867227Z_581a6210",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 53,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033606_867227Z_581a6210/wrist_rgb.png",
+      "side": "captures/20261206T033606_867227Z_581a6210/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 270,
+    "pose": "20261206T033607_824667Z_435d1bde",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 53,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033607_824667Z_435d1bde/wrist_rgb.png",
+      "side": "captures/20261206T033607_824667Z_435d1bde/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 271,
+    "pose": "20261206T033609_062467Z_7f1644cc",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 54,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033609_062467Z_7f1644cc/wrist_rgb.png",
+      "side": "captures/20261206T033609_062467Z_7f1644cc/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 272,
+    "pose": "20261206T033610_319749Z_6be3aef8",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 54,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033610_319749Z_6be3aef8/wrist_rgb.png",
+      "side": "captures/20261206T033610_319749Z_6be3aef8/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 273,
+    "pose": "20261206T033611_510438Z_38ed4cf0",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 54,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033611_510438Z_38ed4cf0/wrist_rgb.png",
+      "side": "captures/20261206T033611_510438Z_38ed4cf0/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 274,
+    "pose": "20261206T033613_412996Z_56d43b60",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 54,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033613_412996Z_56d43b60/wrist_rgb.png",
+      "side": "captures/20261206T033613_412996Z_56d43b60/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 275,
+    "pose": "20261206T033614_526103Z_c8dca416",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 54,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033614_526103Z_c8dca416/wrist_rgb.png",
+      "side": "captures/20261206T033614_526103Z_c8dca416/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 276,
+    "pose": "20261206T033615_801140Z_f8ecfd5a",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 55,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033615_801140Z_f8ecfd5a/wrist_rgb.png",
+      "side": "captures/20261206T033615_801140Z_f8ecfd5a/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 277,
+    "pose": "20261206T033616_970653Z_671c7e30",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 55,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033616_970653Z_671c7e30/wrist_rgb.png",
+      "side": "captures/20261206T033616_970653Z_671c7e30/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 278,
+    "pose": "20261206T033619_026961Z_10f62020",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 55,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033619_026961Z_10f62020/wrist_rgb.png",
+      "side": "captures/20261206T033619_026961Z_10f62020/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 279,
+    "pose": "20261206T033620_508372Z_41fe79ef",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 55,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033620_508372Z_41fe79ef/wrist_rgb.png",
+      "side": "captures/20261206T033620_508372Z_41fe79ef/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 280,
+    "pose": "20261206T033622_945334Z_5e28d609",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 55,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033622_945334Z_5e28d609/wrist_rgb.png",
+      "side": "captures/20261206T033622_945334Z_5e28d609/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 281,
+    "pose": "20261206T033624_078425Z_d14059eb",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 56,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033624_078425Z_d14059eb/wrist_rgb.png",
+      "side": "captures/20261206T033624_078425Z_d14059eb/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 282,
+    "pose": "20261206T033625_348536Z_6918a17e",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 56,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033625_348536Z_6918a17e/wrist_rgb.png",
+      "side": "captures/20261206T033625_348536Z_6918a17e/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 283,
+    "pose": "20261206T033626_733986Z_f2db36a3",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 56,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033626_733986Z_f2db36a3/wrist_rgb.png",
+      "side": "captures/20261206T033626_733986Z_f2db36a3/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 284,
+    "pose": "20261206T033627_922564Z_18426d77",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 56,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033627_922564Z_18426d77/wrist_rgb.png",
+      "side": "captures/20261206T033627_922564Z_18426d77/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 285,
+    "pose": "20261206T033628_806857Z_d7f729fb",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 56,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033628_806857Z_d7f729fb/wrist_rgb.png",
+      "side": "captures/20261206T033628_806857Z_d7f729fb/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 286,
+    "pose": "20261206T033630_006149Z_cc4d2ddc",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 57,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033630_006149Z_cc4d2ddc/wrist_rgb.png",
+      "side": "captures/20261206T033630_006149Z_cc4d2ddc/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 287,
+    "pose": "20261206T033631_341180Z_3bd627a9",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 57,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033631_341180Z_3bd627a9/wrist_rgb.png",
+      "side": "captures/20261206T033631_341180Z_3bd627a9/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 288,
+    "pose": "20261206T033633_621962Z_3fe9f632",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 57,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033633_621962Z_3fe9f632/wrist_rgb.png",
+      "side": "captures/20261206T033633_621962Z_3fe9f632/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 289,
+    "pose": "20261206T033635_033162Z_8bb99761",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 57,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033635_033162Z_8bb99761/wrist_rgb.png",
+      "side": "captures/20261206T033635_033162Z_8bb99761/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 290,
+    "pose": "20261206T033636_303244Z_78234a2c",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 57,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033636_303244Z_78234a2c/wrist_rgb.png",
+      "side": "captures/20261206T033636_303244Z_78234a2c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 291,
+    "pose": "20261206T033637_931595Z_4c3353b3",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 58,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033637_931595Z_4c3353b3/wrist_rgb.png",
+      "side": "captures/20261206T033637_931595Z_4c3353b3/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 292,
+    "pose": "20261206T033646_459068Z_7906d161",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 58,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033646_459068Z_7906d161/wrist_rgb.png",
+      "side": "captures/20261206T033646_459068Z_7906d161/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 293,
+    "pose": "20261206T033648_084164Z_51d0bbf6",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 58,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033648_084164Z_51d0bbf6/wrist_rgb.png",
+      "side": "captures/20261206T033648_084164Z_51d0bbf6/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 294,
+    "pose": "20261206T033649_502249Z_a7a70750",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 58,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033649_502249Z_a7a70750/wrist_rgb.png",
+      "side": "captures/20261206T033649_502249Z_a7a70750/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 295,
+    "pose": "20261206T033650_426180Z_69eb4f2e",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 58,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033650_426180Z_69eb4f2e/wrist_rgb.png",
+      "side": "captures/20261206T033650_426180Z_69eb4f2e/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 296,
+    "pose": "20261206T033651_464715Z_af580c61",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 59,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033651_464715Z_af580c61/wrist_rgb.png",
+      "side": "captures/20261206T033651_464715Z_af580c61/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 297,
+    "pose": "20261206T033652_515192Z_40ede662",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 59,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033652_515192Z_40ede662/wrist_rgb.png",
+      "side": "captures/20261206T033652_515192Z_40ede662/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 298,
+    "pose": "20261206T033653_859463Z_adf1c942",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 59,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033653_859463Z_adf1c942/wrist_rgb.png",
+      "side": "captures/20261206T033653_859463Z_adf1c942/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 299,
+    "pose": "20261206T033654_962379Z_22458e26",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 59,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033654_962379Z_22458e26/wrist_rgb.png",
+      "side": "captures/20261206T033654_962379Z_22458e26/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 300,
+    "pose": "20261206T033655_999824Z_e37d7cdf",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 59,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033655_999824Z_e37d7cdf/wrist_rgb.png",
+      "side": "captures/20261206T033655_999824Z_e37d7cdf/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 301,
+    "pose": "20261206T033657_342391Z_ab3cc36a",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 60,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033657_342391Z_ab3cc36a/wrist_rgb.png",
+      "side": "captures/20261206T033657_342391Z_ab3cc36a/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 302,
+    "pose": "20261206T033658_230826Z_de3bc104",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 60,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033658_230826Z_de3bc104/wrist_rgb.png",
+      "side": "captures/20261206T033658_230826Z_de3bc104/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 303,
+    "pose": "20261206T033659_813904Z_4fc42d13",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 60,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033659_813904Z_4fc42d13/wrist_rgb.png",
+      "side": "captures/20261206T033659_813904Z_4fc42d13/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 304,
+    "pose": "20261206T033702_783995Z_df0edff7",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 60,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033702_783995Z_df0edff7/wrist_rgb.png",
+      "side": "captures/20261206T033702_783995Z_df0edff7/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 305,
+    "pose": "20261206T033704_118534Z_57e6a72d",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 60,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033704_118534Z_57e6a72d/wrist_rgb.png",
+      "side": "captures/20261206T033704_118534Z_57e6a72d/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 306,
+    "pose": "20261206T033705_826638Z_8a21600b",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 61,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033705_826638Z_8a21600b/wrist_rgb.png",
+      "side": "captures/20261206T033705_826638Z_8a21600b/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 307,
+    "pose": "20261206T033707_693047Z_948db81c",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 61,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033707_693047Z_948db81c/wrist_rgb.png",
+      "side": "captures/20261206T033707_693047Z_948db81c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 308,
+    "pose": "20261206T033708_795083Z_5f62bb96",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 61,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033708_795083Z_5f62bb96/wrist_rgb.png",
+      "side": "captures/20261206T033708_795083Z_5f62bb96/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 309,
+    "pose": "20261206T033709_930199Z_de2c88a1",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 61,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033709_930199Z_de2c88a1/wrist_rgb.png",
+      "side": "captures/20261206T033709_930199Z_de2c88a1/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 310,
+    "pose": "20261206T033710_961285Z_5b4b61c7",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 61,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033710_961285Z_5b4b61c7/wrist_rgb.png",
+      "side": "captures/20261206T033710_961285Z_5b4b61c7/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 311,
+    "pose": "20261206T033712_985202Z_cb12b8d4",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 62,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033712_985202Z_cb12b8d4/wrist_rgb.png",
+      "side": "captures/20261206T033712_985202Z_cb12b8d4/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 312,
+    "pose": "20261206T033714_245253Z_41a0f7e2",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 62,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033714_245253Z_41a0f7e2/wrist_rgb.png",
+      "side": "captures/20261206T033714_245253Z_41a0f7e2/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 313,
+    "pose": "20261206T033715_366806Z_0f52303c",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 62,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033715_366806Z_0f52303c/wrist_rgb.png",
+      "side": "captures/20261206T033715_366806Z_0f52303c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 314,
+    "pose": "20261206T033717_219824Z_749bc623",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 62,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033717_219824Z_749bc623/wrist_rgb.png",
+      "side": "captures/20261206T033717_219824Z_749bc623/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 315,
+    "pose": "20261206T033718_698359Z_90d4de3e",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Healthy",
+    "group": 62,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033718_698359Z_90d4de3e/wrist_rgb.png",
+      "side": "captures/20261206T033718_698359Z_90d4de3e/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 331,
+    "pose": "20261206T033753_515176Z_9261b1b5",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 66,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033753_515176Z_9261b1b5/wrist_rgb.png",
+      "side": "captures/20261206T033753_515176Z_9261b1b5/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 332,
+    "pose": "20261206T033754_845071Z_910d895a",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 66,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033754_845071Z_910d895a/wrist_rgb.png",
+      "side": "captures/20261206T033754_845071Z_910d895a/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 333,
+    "pose": "20261206T033756_403517Z_fcbab0c5",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 66,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033756_403517Z_fcbab0c5/wrist_rgb.png",
+      "side": "captures/20261206T033756_403517Z_fcbab0c5/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 334,
+    "pose": "20261206T033757_581458Z_c6672ede",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 66,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033757_581458Z_c6672ede/wrist_rgb.png",
+      "side": "captures/20261206T033757_581458Z_c6672ede/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 335,
+    "pose": "20261206T033804_134251Z_5f500097",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 66,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033804_134251Z_5f500097/wrist_rgb.png",
+      "side": "captures/20261206T033804_134251Z_5f500097/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 336,
+    "pose": "20261206T033805_335241Z_cc2d26b9",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 67,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033805_335241Z_cc2d26b9/wrist_rgb.png",
+      "side": "captures/20261206T033805_335241Z_cc2d26b9/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 337,
+    "pose": "20261206T033806_806574Z_988bfe61",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 67,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033806_806574Z_988bfe61/wrist_rgb.png",
+      "side": "captures/20261206T033806_806574Z_988bfe61/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 338,
+    "pose": "20261206T033808_506025Z_3950f957",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 67,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033808_506025Z_3950f957/wrist_rgb.png",
+      "side": "captures/20261206T033808_506025Z_3950f957/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 339,
+    "pose": "20261206T033809_674165Z_53d9cad2",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 67,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033809_674165Z_53d9cad2/wrist_rgb.png",
+      "side": "captures/20261206T033809_674165Z_53d9cad2/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 340,
+    "pose": "20261206T033822_794724Z_c70472c2",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 67,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033822_794724Z_c70472c2/wrist_rgb.png",
+      "side": "captures/20261206T033822_794724Z_c70472c2/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 341,
+    "pose": "20261206T033826_152490Z_ddf0b332",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 68,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033826_152490Z_ddf0b332/wrist_rgb.png",
+      "side": "captures/20261206T033826_152490Z_ddf0b332/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 342,
+    "pose": "20261206T033834_307657Z_431032c4",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 68,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033834_307657Z_431032c4/wrist_rgb.png",
+      "side": "captures/20261206T033834_307657Z_431032c4/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 343,
+    "pose": "20261206T033836_151954Z_ae0ae9a8",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 68,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033836_151954Z_ae0ae9a8/wrist_rgb.png",
+      "side": "captures/20261206T033836_151954Z_ae0ae9a8/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 344,
+    "pose": "20261206T033837_566232Z_64baa729",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 68,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033837_566232Z_64baa729/wrist_rgb.png",
+      "side": "captures/20261206T033837_566232Z_64baa729/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 345,
+    "pose": "20261206T033838_824971Z_e007b7f4",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 68,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033838_824971Z_e007b7f4/wrist_rgb.png",
+      "side": "captures/20261206T033838_824971Z_e007b7f4/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 356,
+    "pose": "20261206T033907_563058Z_51097fce",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 71,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033907_563058Z_51097fce/wrist_rgb.png",
+      "side": "captures/20261206T033907_563058Z_51097fce/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 357,
+    "pose": "20261206T033908_735929Z_74f25523",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 71,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033908_735929Z_74f25523/wrist_rgb.png",
+      "side": "captures/20261206T033908_735929Z_74f25523/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 358,
+    "pose": "20261206T033910_805966Z_22450c18",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 71,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033910_805966Z_22450c18/wrist_rgb.png",
+      "side": "captures/20261206T033910_805966Z_22450c18/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 359,
+    "pose": "20261206T033921_185235Z_a45e9ee9",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 71,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033921_185235Z_a45e9ee9/wrist_rgb.png",
+      "side": "captures/20261206T033921_185235Z_a45e9ee9/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 360,
+    "pose": "20261206T033922_958434Z_a50bf31a",
+    "session": "20261206T031322_533548Z",
+    "color": "White",
+    "condition": "Defective",
+    "group": 71,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033922_958434Z_a50bf31a/wrist_rgb.png",
+      "side": "captures/20261206T033922_958434Z_a50bf31a/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 361,
+    "pose": "20261206T033937_965640Z_15e32613",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 72,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033937_965640Z_15e32613/wrist_rgb.png",
+      "side": "captures/20261206T033937_965640Z_15e32613/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 362,
+    "pose": "20261206T033939_883583Z_f69a62b7",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 72,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033939_883583Z_f69a62b7/wrist_rgb.png",
+      "side": "captures/20261206T033939_883583Z_f69a62b7/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 363,
+    "pose": "20261206T033941_051013Z_209f417f",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 72,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033941_051013Z_209f417f/wrist_rgb.png",
+      "side": "captures/20261206T033941_051013Z_209f417f/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 364,
+    "pose": "20261206T033942_535287Z_69fb854c",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 72,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033942_535287Z_69fb854c/wrist_rgb.png",
+      "side": "captures/20261206T033942_535287Z_69fb854c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 365,
+    "pose": "20261206T033943_863287Z_ea10895d",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 72,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033943_863287Z_ea10895d/wrist_rgb.png",
+      "side": "captures/20261206T033943_863287Z_ea10895d/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 366,
+    "pose": "20261206T033945_860827Z_0cc98444",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 73,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033945_860827Z_0cc98444/wrist_rgb.png",
+      "side": "captures/20261206T033945_860827Z_0cc98444/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 367,
+    "pose": "20261206T033947_189258Z_3fa7ea5c",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 73,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033947_189258Z_3fa7ea5c/wrist_rgb.png",
+      "side": "captures/20261206T033947_189258Z_3fa7ea5c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 368,
+    "pose": "20261206T033948_754468Z_5518f661",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 73,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033948_754468Z_5518f661/wrist_rgb.png",
+      "side": "captures/20261206T033948_754468Z_5518f661/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 369,
+    "pose": "20261206T033950_011773Z_8e05a7f1",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 73,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033950_011773Z_8e05a7f1/wrist_rgb.png",
+      "side": "captures/20261206T033950_011773Z_8e05a7f1/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 370,
+    "pose": "20261206T033951_035463Z_c8de0d7e",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 73,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033951_035463Z_c8de0d7e/wrist_rgb.png",
+      "side": "captures/20261206T033951_035463Z_c8de0d7e/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 371,
+    "pose": "20261206T033952_595400Z_1728c690",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 74,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033952_595400Z_1728c690/wrist_rgb.png",
+      "side": "captures/20261206T033952_595400Z_1728c690/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 372,
+    "pose": "20261206T033953_996757Z_fe819b1d",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 74,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033953_996757Z_fe819b1d/wrist_rgb.png",
+      "side": "captures/20261206T033953_996757Z_fe819b1d/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 373,
+    "pose": "20261206T033955_263320Z_b29624c9",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 74,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033955_263320Z_b29624c9/wrist_rgb.png",
+      "side": "captures/20261206T033955_263320Z_b29624c9/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 374,
+    "pose": "20261206T033956_440093Z_ca42c8f4",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 74,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033956_440093Z_ca42c8f4/wrist_rgb.png",
+      "side": "captures/20261206T033956_440093Z_ca42c8f4/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 375,
+    "pose": "20261206T033957_850810Z_6a6254ef",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 74,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033957_850810Z_6a6254ef/wrist_rgb.png",
+      "side": "captures/20261206T033957_850810Z_6a6254ef/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 376,
+    "pose": "20261206T033959_484734Z_4ba0bdbc",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 75,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T033959_484734Z_4ba0bdbc/wrist_rgb.png",
+      "side": "captures/20261206T033959_484734Z_4ba0bdbc/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 377,
+    "pose": "20261206T034000_914900Z_c94dd325",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 75,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034000_914900Z_c94dd325/wrist_rgb.png",
+      "side": "captures/20261206T034000_914900Z_c94dd325/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 378,
+    "pose": "20261206T034004_614216Z_16dac281",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 75,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034004_614216Z_16dac281/wrist_rgb.png",
+      "side": "captures/20261206T034004_614216Z_16dac281/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 379,
+    "pose": "20261206T034005_951986Z_4efed5c6",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 75,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034005_951986Z_4efed5c6/wrist_rgb.png",
+      "side": "captures/20261206T034005_951986Z_4efed5c6/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 380,
+    "pose": "20261206T034007_866677Z_0a6cd874",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 75,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034007_866677Z_0a6cd874/wrist_rgb.png",
+      "side": "captures/20261206T034007_866677Z_0a6cd874/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 381,
+    "pose": "20261206T034014_488755Z_557f3a9f",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 76,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034014_488755Z_557f3a9f/wrist_rgb.png",
+      "side": "captures/20261206T034014_488755Z_557f3a9f/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 382,
+    "pose": "20261206T034015_737612Z_625b8be7",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 76,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034015_737612Z_625b8be7/wrist_rgb.png",
+      "side": "captures/20261206T034015_737612Z_625b8be7/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 383,
+    "pose": "20261206T034017_098211Z_bb5c751f",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 76,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034017_098211Z_bb5c751f/wrist_rgb.png",
+      "side": "captures/20261206T034017_098211Z_bb5c751f/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 384,
+    "pose": "20261206T034018_353823Z_a0c29209",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 76,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034018_353823Z_a0c29209/wrist_rgb.png",
+      "side": "captures/20261206T034018_353823Z_a0c29209/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 385,
+    "pose": "20261206T034020_358470Z_4e8ffcd8",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 76,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034020_358470Z_4e8ffcd8/wrist_rgb.png",
+      "side": "captures/20261206T034020_358470Z_4e8ffcd8/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 386,
+    "pose": "20261206T034021_469121Z_17b23617",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 77,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034021_469121Z_17b23617/wrist_rgb.png",
+      "side": "captures/20261206T034021_469121Z_17b23617/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 387,
+    "pose": "20261206T034022_585513Z_6fbfbcf7",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 77,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034022_585513Z_6fbfbcf7/wrist_rgb.png",
+      "side": "captures/20261206T034022_585513Z_6fbfbcf7/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 388,
+    "pose": "20261206T034024_224359Z_146d80c5",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 77,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034024_224359Z_146d80c5/wrist_rgb.png",
+      "side": "captures/20261206T034024_224359Z_146d80c5/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 389,
+    "pose": "20261206T034025_265156Z_e9efd8ea",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 77,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034025_265156Z_e9efd8ea/wrist_rgb.png",
+      "side": "captures/20261206T034025_265156Z_e9efd8ea/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 390,
+    "pose": "20261206T034026_454725Z_0e31ca93",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 77,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034026_454725Z_0e31ca93/wrist_rgb.png",
+      "side": "captures/20261206T034026_454725Z_0e31ca93/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 391,
+    "pose": "20261206T034028_085719Z_fcd0bf18",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 78,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034028_085719Z_fcd0bf18/wrist_rgb.png",
+      "side": "captures/20261206T034028_085719Z_fcd0bf18/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 392,
+    "pose": "20261206T034029_135159Z_71647318",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 78,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034029_135159Z_71647318/wrist_rgb.png",
+      "side": "captures/20261206T034029_135159Z_71647318/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 393,
+    "pose": "20261206T034030_542761Z_cb7d9a12",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 78,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034030_542761Z_cb7d9a12/wrist_rgb.png",
+      "side": "captures/20261206T034030_542761Z_cb7d9a12/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 394,
+    "pose": "20261206T034031_717125Z_96dd30c3",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 78,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034031_717125Z_96dd30c3/wrist_rgb.png",
+      "side": "captures/20261206T034031_717125Z_96dd30c3/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 395,
+    "pose": "20261206T034032_909180Z_f5531784",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 78,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034032_909180Z_f5531784/wrist_rgb.png",
+      "side": "captures/20261206T034032_909180Z_f5531784/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 396,
+    "pose": "20261206T034035_356823Z_50277a9f",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 79,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034035_356823Z_50277a9f/wrist_rgb.png",
+      "side": "captures/20261206T034035_356823Z_50277a9f/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 397,
+    "pose": "20261206T034036_790203Z_ae093d88",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 79,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034036_790203Z_ae093d88/wrist_rgb.png",
+      "side": "captures/20261206T034036_790203Z_ae093d88/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 398,
+    "pose": "20261206T034038_416889Z_ebc1194c",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 79,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034038_416889Z_ebc1194c/wrist_rgb.png",
+      "side": "captures/20261206T034038_416889Z_ebc1194c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 399,
+    "pose": "20261206T034039_837282Z_cd17b3dd",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 79,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034039_837282Z_cd17b3dd/wrist_rgb.png",
+      "side": "captures/20261206T034039_837282Z_cd17b3dd/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 400,
+    "pose": "20261206T034041_244688Z_20e478cc",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 79,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034041_244688Z_20e478cc/wrist_rgb.png",
+      "side": "captures/20261206T034041_244688Z_20e478cc/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 421,
+    "pose": "20261206T034114_719831Z_8482ee68",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 84,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034114_719831Z_8482ee68/wrist_rgb.png",
+      "side": "captures/20261206T034114_719831Z_8482ee68/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 422,
+    "pose": "20261206T034117_176804Z_f8c8e64e",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 84,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034117_176804Z_f8c8e64e/wrist_rgb.png",
+      "side": "captures/20261206T034117_176804Z_f8c8e64e/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 423,
+    "pose": "20261206T034118_208309Z_d18ae67d",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 84,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034118_208309Z_d18ae67d/wrist_rgb.png",
+      "side": "captures/20261206T034118_208309Z_d18ae67d/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 424,
+    "pose": "20261206T034119_602953Z_ba4eba78",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 84,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034119_602953Z_ba4eba78/wrist_rgb.png",
+      "side": "captures/20261206T034119_602953Z_ba4eba78/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 425,
+    "pose": "20261206T034120_643837Z_54b42a59",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 84,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034120_643837Z_54b42a59/wrist_rgb.png",
+      "side": "captures/20261206T034120_643837Z_54b42a59/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 426,
+    "pose": "20261206T034121_817019Z_5be6bd4e",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 85,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034121_817019Z_5be6bd4e/wrist_rgb.png",
+      "side": "captures/20261206T034121_817019Z_5be6bd4e/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 427,
+    "pose": "20261206T034123_026956Z_a0d9476c",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 85,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034123_026956Z_a0d9476c/wrist_rgb.png",
+      "side": "captures/20261206T034123_026956Z_a0d9476c/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 428,
+    "pose": "20261206T034124_727662Z_da423bdb",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 85,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034124_727662Z_da423bdb/wrist_rgb.png",
+      "side": "captures/20261206T034124_727662Z_da423bdb/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 429,
+    "pose": "20261206T034125_848977Z_db62591b",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 85,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034125_848977Z_db62591b/wrist_rgb.png",
+      "side": "captures/20261206T034125_848977Z_db62591b/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 430,
+    "pose": "20261206T034127_100222Z_c000ee72",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 85,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034127_100222Z_c000ee72/wrist_rgb.png",
+      "side": "captures/20261206T034127_100222Z_c000ee72/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 431,
+    "pose": "20261206T034128_377791Z_8d4105c6",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 86,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034128_377791Z_8d4105c6/wrist_rgb.png",
+      "side": "captures/20261206T034128_377791Z_8d4105c6/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 432,
+    "pose": "20261206T034130_098620Z_bc767af1",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 86,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034130_098620Z_bc767af1/wrist_rgb.png",
+      "side": "captures/20261206T034130_098620Z_bc767af1/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 433,
+    "pose": "20261206T034134_283872Z_e3ebb0f2",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 86,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034134_283872Z_e3ebb0f2/wrist_rgb.png",
+      "side": "captures/20261206T034134_283872Z_e3ebb0f2/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 434,
+    "pose": "20261206T034135_699417Z_53b86508",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 86,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034135_699417Z_53b86508/wrist_rgb.png",
+      "side": "captures/20261206T034135_699417Z_53b86508/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 435,
+    "pose": "20261206T034139_647967Z_840ffec0",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 86,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034139_647967Z_840ffec0/wrist_rgb.png",
+      "side": "captures/20261206T034139_647967Z_840ffec0/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 436,
+    "pose": "20261206T034140_980616Z_6e884204",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 87,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034140_980616Z_6e884204/wrist_rgb.png",
+      "side": "captures/20261206T034140_980616Z_6e884204/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 437,
+    "pose": "20261206T034142_141275Z_242664d2",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 87,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034142_141275Z_242664d2/wrist_rgb.png",
+      "side": "captures/20261206T034142_141275Z_242664d2/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 438,
+    "pose": "20261206T034143_621820Z_6df72db9",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 87,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034143_621820Z_6df72db9/wrist_rgb.png",
+      "side": "captures/20261206T034143_621820Z_6df72db9/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 439,
+    "pose": "20261206T034144_732831Z_5e7dd178",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 87,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034144_732831Z_5e7dd178/wrist_rgb.png",
+      "side": "captures/20261206T034144_732831Z_5e7dd178/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 440,
+    "pose": "20261206T034146_350494Z_35e96347",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 87,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034146_350494Z_35e96347/wrist_rgb.png",
+      "side": "captures/20261206T034146_350494Z_35e96347/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 441,
+    "pose": "20261206T034149_208429Z_3fa08030",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 88,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034149_208429Z_3fa08030/wrist_rgb.png",
+      "side": "captures/20261206T034149_208429Z_3fa08030/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 442,
+    "pose": "20261206T034150_188321Z_a2e4361d",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 88,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034150_188321Z_a2e4361d/wrist_rgb.png",
+      "side": "captures/20261206T034150_188321Z_a2e4361d/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 443,
+    "pose": "20261206T034151_604435Z_0654a483",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 88,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034151_604435Z_0654a483/wrist_rgb.png",
+      "side": "captures/20261206T034151_604435Z_0654a483/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 444,
+    "pose": "20261206T034153_285695Z_0e146f70",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 88,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034153_285695Z_0e146f70/wrist_rgb.png",
+      "side": "captures/20261206T034153_285695Z_0e146f70/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 445,
+    "pose": "20261206T034154_540964Z_78de5e29",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 88,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034154_540964Z_78de5e29/wrist_rgb.png",
+      "side": "captures/20261206T034154_540964Z_78de5e29/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 446,
+    "pose": "20261206T034155_785374Z_2682d28c",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 89,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034155_785374Z_2682d28c/wrist_rgb.png",
+      "side": "captures/20261206T034155_785374Z_2682d28c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 447,
+    "pose": "20261206T034157_122882Z_5b6e6c99",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 89,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034157_122882Z_5b6e6c99/wrist_rgb.png",
+      "side": "captures/20261206T034157_122882Z_5b6e6c99/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 448,
+    "pose": "20261206T034159_337357Z_b92ca325",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 89,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034159_337357Z_b92ca325/wrist_rgb.png",
+      "side": "captures/20261206T034159_337357Z_b92ca325/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 449,
+    "pose": "20261206T034200_962148Z_c6586a60",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 89,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034200_962148Z_c6586a60/wrist_rgb.png",
+      "side": "captures/20261206T034200_962148Z_c6586a60/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 450,
+    "pose": "20261206T034202_375034Z_963dd06b",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Healthy",
+    "group": 89,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "no_visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034202_375034Z_963dd06b/wrist_rgb.png",
+      "side": "captures/20261206T034202_375034Z_963dd06b/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 461,
+    "pose": "20261206T034234_604556Z_b1accd66",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 92,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034234_604556Z_b1accd66/wrist_rgb.png",
+      "side": "captures/20261206T034234_604556Z_b1accd66/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 462,
+    "pose": "20261206T034243_827183Z_12f0385a",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 92,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034243_827183Z_12f0385a/wrist_rgb.png",
+      "side": "captures/20261206T034243_827183Z_12f0385a/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 463,
+    "pose": "20261206T034244_946239Z_7e9e4327",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 92,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034244_946239Z_7e9e4327/wrist_rgb.png",
+      "side": "captures/20261206T034244_946239Z_7e9e4327/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 464,
+    "pose": "20261206T034246_575329Z_79868785",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 92,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034246_575329Z_79868785/wrist_rgb.png",
+      "side": "captures/20261206T034246_575329Z_79868785/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 465,
+    "pose": "20261206T034252_504234Z_d676416f",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 92,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034252_504234Z_d676416f/wrist_rgb.png",
+      "side": "captures/20261206T034252_504234Z_d676416f/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 466,
+    "pose": "20261206T034253_982632Z_1c65a6d3",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 93,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034253_982632Z_1c65a6d3/wrist_rgb.png",
+      "side": "captures/20261206T034253_982632Z_1c65a6d3/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 467,
+    "pose": "20261206T034300_684000Z_02b4517e",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 93,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034300_684000Z_02b4517e/wrist_rgb.png",
+      "side": "captures/20261206T034300_684000Z_02b4517e/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 468,
+    "pose": "20261206T034301_889397Z_a0508c52",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 93,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034301_889397Z_a0508c52/wrist_rgb.png",
+      "side": "captures/20261206T034301_889397Z_a0508c52/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 469,
+    "pose": "20261206T034303_446358Z_20c1c807",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 93,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034303_446358Z_20c1c807/wrist_rgb.png",
+      "side": "captures/20261206T034303_446358Z_20c1c807/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 470,
+    "pose": "20261206T034304_926597Z_81265ec6",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 93,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034304_926597Z_81265ec6/wrist_rgb.png",
+      "side": "captures/20261206T034304_926597Z_81265ec6/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 471,
+    "pose": "20261206T034307_467197Z_0677f600",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 94,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034307_467197Z_0677f600/wrist_rgb.png",
+      "side": "captures/20261206T034307_467197Z_0677f600/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 472,
+    "pose": "20261206T034309_095874Z_57eaaa0f",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 94,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034309_095874Z_57eaaa0f/wrist_rgb.png",
+      "side": "captures/20261206T034309_095874Z_57eaaa0f/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 473,
+    "pose": "20261206T034311_547216Z_54eac2d8",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 94,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034311_547216Z_54eac2d8/wrist_rgb.png",
+      "side": "captures/20261206T034311_547216Z_54eac2d8/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 474,
+    "pose": "20261206T034317_836069Z_7958859f",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 94,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034317_836069Z_7958859f/wrist_rgb.png",
+      "side": "captures/20261206T034317_836069Z_7958859f/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 475,
+    "pose": "20261206T034319_090635Z_4bfadeca",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 94,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034319_090635Z_4bfadeca/wrist_rgb.png",
+      "side": "captures/20261206T034319_090635Z_4bfadeca/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 476,
+    "pose": "20261206T034320_436203Z_1a65490b",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 95,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034320_436203Z_1a65490b/wrist_rgb.png",
+      "side": "captures/20261206T034320_436203Z_1a65490b/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 477,
+    "pose": "20261206T034322_131183Z_ea388394",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 95,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034322_131183Z_ea388394/wrist_rgb.png",
+      "side": "captures/20261206T034322_131183Z_ea388394/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 478,
+    "pose": "20261206T034333_952087Z_afa6fac9",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 95,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034333_952087Z_afa6fac9/wrist_rgb.png",
+      "side": "captures/20261206T034333_952087Z_afa6fac9/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 479,
+    "pose": "20261206T034335_888315Z_5ba9a65c",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 95,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034335_888315Z_5ba9a65c/wrist_rgb.png",
+      "side": "captures/20261206T034335_888315Z_5ba9a65c/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 480,
+    "pose": "20261206T034337_154519Z_a6dafed5",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Defective",
+    "group": 95,
+    "labels": {
+      "wrist": "visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034337_154519Z_a6dafed5/wrist_rgb.png",
+      "side": "captures/20261206T034337_154519Z_a6dafed5/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 481,
+    "pose": "20261206T034338_550453Z_c14dc2f2",
+    "session": "20261206T031322_533548Z",
+    "color": null,
+    "condition": "Empty scene",
+    "group": 96,
+    "labels": {
+      "wrist": "no_visible_defect",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034338_550453Z_c14dc2f2/wrist_rgb.png",
+      "side": "captures/20261206T034338_550453Z_c14dc2f2/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 482,
+    "pose": "20261206T034340_169138Z_b31bce80",
+    "session": "20261206T031322_533548Z",
+    "color": null,
+    "condition": "Empty scene",
+    "group": 96,
+    "labels": {
+      "wrist": "uncertain",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034340_169138Z_b31bce80/wrist_rgb.png",
+      "side": "captures/20261206T034340_169138Z_b31bce80/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 483,
+    "pose": "20261206T034419_276224Z_e34f6fb5",
+    "session": "20261206T031322_533548Z",
+    "color": null,
+    "condition": "Empty scene",
+    "group": 96,
+    "labels": {
+      "wrist": "uncertain",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034419_276224Z_e34f6fb5/wrist_rgb.png",
+      "side": "captures/20261206T034419_276224Z_e34f6fb5/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 484,
+    "pose": "20261206T034440_372570Z_58a0a3fd",
+    "session": "20261206T031322_533548Z",
+    "color": null,
+    "condition": "Empty scene",
+    "group": 96,
+    "labels": {
+      "wrist": "uncertain",
+      "side": "visible_defect"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034440_372570Z_58a0a3fd/wrist_rgb.png",
+      "side": "captures/20261206T034440_372570Z_58a0a3fd/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 485,
+    "pose": "20261206T034510_039133Z_9737d9d2",
+    "session": "20261206T031322_533548Z",
+    "color": null,
+    "condition": "Empty scene",
+    "group": 96,
+    "labels": {
+      "wrist": "no_target",
+      "side": "uncertain"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034510_039133Z_9737d9d2/wrist_rgb.png",
+      "side": "captures/20261206T034510_039133Z_9737d9d2/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 491,
+    "pose": "20261206T034534_212019Z_c18acfcd",
+    "session": "20261206T031322_533548Z",
+    "color": "Red",
+    "condition": "Brick on plate",
+    "group": 98,
+    "labels": {
+      "wrist": "no_target",
+      "side": "no_target"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034534_212019Z_c18acfcd/wrist_rgb.png",
+      "side": "captures/20261206T034534_212019Z_c18acfcd/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 492,
+    "pose": "20261206T034547_898389Z_fd456be7",
+    "session": "20261206T031322_533548Z",
+    "color": "Red",
+    "condition": "Brick on plate",
+    "group": 98,
+    "labels": {
+      "wrist": "no_target",
+      "side": "no_target"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034547_898389Z_fd456be7/wrist_rgb.png",
+      "side": "captures/20261206T034547_898389Z_fd456be7/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 497,
+    "pose": "20261206T034555_528579Z_3d2787d8",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Brick on plate",
+    "group": 101,
+    "labels": {
+      "wrist": "no_target",
+      "side": "no_target"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034555_528579Z_3d2787d8/wrist_rgb.png",
+      "side": "captures/20261206T034555_528579Z_3d2787d8/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 498,
+    "pose": "20261206T034557_214755Z_0a33b41b",
+    "session": "20261206T031322_533548Z",
+    "color": "Yellow",
+    "condition": "Brick on plate",
+    "group": 101,
+    "labels": {
+      "wrist": "no_target",
+      "side": "no_target"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034557_214755Z_0a33b41b/wrist_rgb.png",
+      "side": "captures/20261206T034557_214755Z_0a33b41b/side_rgb.png"
+    },
+    "split": "validation"
+  },
+  {
+    "number": 499,
+    "pose": "20261206T034600_875158Z_88f0f3dd",
+    "session": "20261206T031322_533548Z",
+    "color": "Red",
+    "condition": "Brick on plate",
+    "group": 102,
+    "labels": {
+      "wrist": "no_target",
+      "side": "no_target"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034600_875158Z_88f0f3dd/wrist_rgb.png",
+      "side": "captures/20261206T034600_875158Z_88f0f3dd/side_rgb.png"
+    },
+    "split": "train"
+  },
+  {
+    "number": 500,
+    "pose": "20261206T034603_295552Z_cceaaa4e",
+    "session": "20261206T031322_533548Z",
+    "color": "Red",
+    "condition": "Brick on plate",
+    "group": 102,
+    "labels": {
+      "wrist": "no_target",
+      "side": "no_target"
+    },
+    "paths": {
+      "wrist": "captures/20261206T034603_295552Z_cceaaa4e/wrist_rgb.png",
+      "side": "captures/20261206T034603_295552Z_cceaaa4e/side_rgb.png"
+    },
+    "split": "train"
+  }
+]

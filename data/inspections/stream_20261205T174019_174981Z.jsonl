@@ -1,0 +1,15 @@
+{"source": "C:\\Users\\tomra\\Downloads\\data\\20261205_180609\\409522061795_color.mp4", "model": "PatchCore", "live": false, "threshold": 51.81391906738281, "declared_frames": 619}
+{"frame": 0, "time_s": 1796490370.323282, "box": null, "score": null, "state": "Select the brick in the scene"}
+{"frame": 1, "time_s": 1796490370.333915, "box": [358, 332, 80, 45], "score": null, "state": "Hold the brick still"}
+{"frame": 2, "time_s": 1796490370.368502, "box": [358, 332, 80, 45], "score": 70.085693359375, "state": "Collecting stable frames"}
+{"frame": 3, "time_s": 1796490370.399523, "box": [358, 332, 80, 45], "score": 70.28067779541016, "state": "Collecting stable frames"}
+{"frame": 4, "time_s": 1796490370.437348, "box": [358, 332, 80, 45], "score": 70.33160400390625, "state": "Collecting stable frames"}
+{"frame": 5, "time_s": 1796490371.310524, "box": [358, 332, 80, 45], "score": 71.60881042480469, "state": "Collecting stable frames"}
+{"frame": 6, "time_s": 1796490371.335861, "box": [360, 333, 77, 43], "score": null, "state": "Hold the brick still"}
+{"frame": 7, "time_s": 1796490371.352954, "box": [360, 333, 77, 43], "score": 72.53226470947266, "state": "Collecting stable frames"}
+{"frame": 8, "time_s": 1796490371.377346, "box": [360, 333, 77, 43], "score": 73.02256774902344, "state": "Collecting stable frames"}
+{"frame": 9, "time_s": 1796490371.410777, "box": [360, 333, 77, 43], "score": 72.32022094726562, "state": "Collecting stable frames"}
+{"frame": 10, "time_s": 1796490371.445627, "box": [360, 333, 76, 43], "score": 72.35150909423828, "state": "Collecting stable frames"}
+{"frame": 11, "time_s": 1796490371.479257, "box": [360, 333, 76, 43], "score": 71.96904754638672, "state": "Collecting stable frames"}
+{"frame": 12, "time_s": 1796490371.51371, "box": [360, 333, 76, 43], "score": 72.8814468383789, "state": "Collecting stable frames"}
+{"frame": 13, "time_s": 1796490371.546412, "box": [360, 333, 77, 43], "score": 73.99217987060547, "state": "Held view ready"}

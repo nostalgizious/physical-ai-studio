@@ -1,0 +1,158 @@
+{
+  "status": "complete",
+  "duration_s": 21.60592794418335,
+  "analysis_hz": 10,
+  "video": "inspection.mp4",
+  "samples": 217,
+  "samples_by_state": {
+    "sync_gap": 9,
+    "no_target": 47,
+    "alert": 67,
+    "incomplete": 49,
+    "clear": 45
+  },
+  "sync": "Rig timestamps",
+  "overlap_s": 21.434046983718872,
+  "sources": [
+    "C:\\Users\\tomra\\Downloads\\data\\20261205_180609\\Innomaker_Innomaker-U20CAM-1080p-S1_SN0001.mp4",
+    "C:\\Users\\tomra\\Downloads\\data\\20261205_180609\\409522061795_color.mp4"
+  ],
+  "model": "C:\\Users\\tomra\\Documents\\Tom\\Hackathon\\Git\\physical-ai-studio\\data\\teleop_capture\\held_inspection_v1\\deployment.json / surface_v2/releases/37c7eac3725bf306",
+  "alerts": [
+    {
+      "start_s": 0.9,
+      "image": "alert_0001.jpg",
+      "peak_score": 0.31728429241964284,
+      "end_s": 0.9,
+      "peak_s": 0.9,
+      "camera": "wrist",
+      "color": "Yellow"
+    },
+    {
+      "start_s": 9.4,
+      "image": "alert_0002.jpg",
+      "peak_score": 0.40936749316515253,
+      "end_s": 9.5,
+      "peak_s": 9.5,
+      "camera": "side",
+      "color": "Red"
+    },
+    {
+      "start_s": 9.7,
+      "image": "alert_0003.jpg",
+      "peak_score": 0.2834323063692939,
+      "end_s": 9.9,
+      "peak_s": 9.8,
+      "camera": "side",
+      "color": "Red"
+    },
+    {
+      "start_s": 10.1,
+      "image": "alert_0004.jpg",
+      "peak_score": 0.23879669474542606,
+      "end_s": 10.2,
+      "peak_s": 10.1,
+      "camera": "side",
+      "color": "Red"
+    },
+    {
+      "start_s": 10.7,
+      "image": "alert_0005.jpg",
+      "peak_score": 0.16649590849435414,
+      "end_s": 10.8,
+      "peak_s": 10.8,
+      "camera": "side",
+      "color": "Red"
+    },
+    {
+      "start_s": 11.0,
+      "image": "alert_0006.jpg",
+      "peak_score": 0.14792375220660586,
+      "end_s": 11.1,
+      "peak_s": 11.0,
+      "camera": "side",
+      "color": "Red"
+    },
+    {
+      "start_s": 13.1,
+      "image": "alert_0007.jpg",
+      "peak_score": 0.07595104104621417,
+      "end_s": 13.1,
+      "peak_s": 13.1,
+      "camera": "side",
+      "color": "Red"
+    },
+    {
+      "start_s": 14.5,
+      "image": "alert_0008.jpg",
+      "peak_score": 0.1616037139812066,
+      "end_s": 14.7,
+      "peak_s": 14.6,
+      "camera": "side",
+      "color": "Red"
+    },
+    {
+      "start_s": 15.3,
+      "image": "alert_0009.jpg",
+      "peak_score": 0.10769894130736829,
+      "end_s": 15.5,
+      "peak_s": 15.3,
+      "camera": "side",
+      "color": "Red"
+    },
+    {
+      "start_s": 16.2,
+      "image": "alert_0010.jpg",
+      "peak_score": 0.21268607732215203,
+      "end_s": 17.2,
+      "peak_s": 17.0,
+      "camera": "wrist",
+      "color": "Red"
+    },
+    {
+      "start_s": 17.4,
+      "image": "alert_0011.jpg",
+      "peak_score": 0.0031071397329052062,
+      "end_s": 17.4,
+      "peak_s": 17.4,
+      "camera": "side",
+      "color": "Red"
+    },
+    {
+      "start_s": 17.7,
+      "image": "alert_0012.jpg",
+      "peak_score": 0.03626480451655065,
+      "end_s": 17.8,
+      "peak_s": 17.7,
+      "camera": "side",
+      "color": "Red"
+    },
+    {
+      "start_s": 18.0,
+      "image": "alert_0013.jpg",
+      "peak_score": 0.19211463713978796,
+      "end_s": 19.7,
+      "peak_s": 19.1,
+      "camera": "side",
+      "color": "Red"
+    },
+    {
+      "start_s": 19.9,
+      "image": "alert_0014.jpg",
+      "peak_score": 0.01583685106419571,
+      "end_s": 19.9,
+      "peak_s": 19.9,
+      "camera": "side",
+      "color": "Red"
+    },
+    {
+      "start_s": 20.1,
+      "image": "alert_0015.jpg",
+      "peak_score": 0.16706271150636837,
+      "end_s": 21.5,
+      "peak_s": 21.2,
+      "camera": "side",
+      "color": "Red"
+    }
+  ]
+}

@@ -85,6 +85,8 @@ export const ConnectionField = ({ robotType, payload, options, isRequired, onCha
     const connectionKey = options.bind.connection;
     const serialNumberKey = options.bind.serial_number;
     const value = String(payload[connectionKey] ?? '');
+    const serialNumber = serialNumberKey === undefined ? '' : String(payload[serialNumberKey] ?? '').trim();
+    const hasConnection = value.trim() !== '' || normalizedSerialNumber(serialNumber) !== '';
     const setManualValue = (next: string) => {
         // Selecting a serial-capable device emits its serial number as an input change after selection.
         if (devices.some((device) => device.serial_number !== null && deviceTextValue(device) === next)) {
@@ -122,7 +124,11 @@ export const ConnectionField = ({ robotType, payload, options, isRequired, onCha
                     }}
                 />
                 <View>
-                    <ActionButton onPress={() => discover.refetch()} isDisabled={discover.isFetching}>
+                    <ActionButton
+                        aria-label='Refresh robot ports'
+                        onPress={() => discover.refetch()}
+                        isDisabled={discover.isFetching}
+                    >
                         <Icon>
                             <Refresh />
                         </Icon>
@@ -134,13 +140,16 @@ export const ConnectionField = ({ robotType, payload, options, isRequired, onCha
                             onPress={() =>
                                 identify.mutate({ params: { path: { robot_type: robotType } }, body: payload })
                             }
-                            isDisabled={identify.isPending}
+                            isDisabled={!hasConnection || identify.isPending}
                         >
                             Identify
                         </ActionButton>
                     </View>
                 )}
             </Flex>
+            {options.device_discovery && discover.isSuccess && devices.length === 0 && !hasConnection && (
+                <Text>No robot ports found. Connect the controller to the system running Studio, then refresh.</Text>
+            )}
             {identify.isError && <IdentifyError error={identify.error} />}
         </Flex>
     );

@@ -1,0 +1,92 @@
+{
+  "target_location": {
+    "wrist": {
+      "labeled_targets": 24,
+      "iou_at_least_half": 24,
+      "median_iou": 0.8946736826086361,
+      "absent": 3,
+      "false_targets": 0
+    },
+    "side": {
+      "labeled_targets": 23,
+      "iou_at_least_half": 23,
+      "median_iou": 0.7601770800699049,
+      "absent": 4,
+      "false_targets": 0
+    }
+  },
+  "nearest_neighbor": {
+    "exact_test_frame_matches_with_train": 0,
+    "exact_test_frame_matches_with_validation": 0,
+    "median_nearest_training_pixel_distance_0_to_255": 14.443033854166666,
+    "farther_half": {
+      "n": 60,
+      "tn": 36,
+      "fp": 4,
+      "fn": 2,
+      "tp": 18,
+      "recall": 0.9,
+      "specificity": 0.9,
+      "auroc": 0.9675,
+      "total_poses": 60,
+      "unscored_positive": 0,
+      "unscored_negative": 0,
+      "no_visible_target_or_uncertain": 0,
+      "no_evidence_but_scored": 0
+    }
+  },
+  "group_counts": {
+    "train": 59,
+    "validation": 17,
+    "test": 27
+  },
+  "sessions": {
+    "20261206T030317_848238Z": 120,
+    "20261206T031322_533548Z": 380
+  },
+  "original_png": {
+    "n": 120,
+    "tn": 72,
+    "fp": 8,
+    "fn": 2,
+    "tp": 38,
+    "recall": 0.95,
+    "specificity": 0.9,
+    "auroc": 0.984375,
+    "total_poses": 129,
+    "unscored_positive": 0,
+    "unscored_negative": 0,
+    "no_visible_target_or_uncertain": 9,
+    "no_evidence_but_scored": 0
+  },
+  "darker": {
+    "n": 120,
+    "tn": 71,
+    "fp": 9,
+    "fn": 0,
+    "tp": 40,
+    "recall": 1.0,
+    "specificity": 0.8875,
+    "auroc": 0.9856250000000001,
+    "total_poses": 129,
+    "unscored_positive": 0,
+    "unscored_negative": 0,
+    "no_visible_target_or_uncertain": 9,
+    "no_evidence_but_scored": 0
+  },
+  "motion_blur": {
+    "n": 120,
+    "tn": 66,
+    "fp": 14,
+    "fn": 0,
+    "tp": 40,
+    "recall": 1.0,
+    "specificity": 0.825,
+    "auroc": 0.9884375,
+    "total_poses": 129,
+    "unscored_positive": 0,
+    "unscored_negative": 0,
+    "no_visible_target_or_uncertain": 9,
+    "no_evidence_but_scored": 0
+  }
+}

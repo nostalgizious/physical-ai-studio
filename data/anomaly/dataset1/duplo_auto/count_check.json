@@ -1,0 +1,395 @@
+{
+  "rig_frames": 10,
+  "rig_correct_counts": 9,
+  "rig_box_matches": 7,
+  "rig_visible": 9,
+  "rig_extra_detections": 1,
+  "rig_examples": [
+    {
+      "source": "243722064948_color.mp4",
+      "frame": 92,
+      "expected": 1,
+      "detected": 0,
+      "best_box_iou": 0,
+      "matched": false,
+      "boxes": []
+    },
+    {
+      "source": "243722064948_color.mp4",
+      "frame": 276,
+      "expected": 1,
+      "detected": 1,
+      "best_box_iou": 0.6730769230769231,
+      "matched": true,
+      "boxes": [
+        [
+          263,
+          121,
+          303,
+          177
+        ]
+      ]
+    },
+    {
+      "source": "243722064948_color.mp4",
+      "frame": 460,
+      "expected": 1,
+      "detected": 1,
+      "best_box_iou": 0.3557692307692308,
+      "matched": false,
+      "boxes": [
+        [
+          192,
+          305,
+          210,
+          342
+        ]
+      ]
+    },
+    {
+      "source": "409522061795_color.mp4",
+      "frame": 93,
+      "expected": 1,
+      "detected": 1,
+      "best_box_iou": 0.5958333333333333,
+      "matched": true,
+      "boxes": [
+        [
+          359,
+          332,
+          437,
+          376
+        ]
+      ]
+    },
+    {
+      "source": "409522061795_color.mp4",
+      "frame": 278,
+      "expected": 1,
+      "detected": 1,
+      "best_box_iou": 0.7057783018867925,
+      "matched": true,
+      "boxes": [
+        [
+          296,
+          111,
+          391,
+          174
+        ]
+      ]
+    },
+    {
+      "source": "409522061795_color.mp4",
+      "frame": 464,
+      "expected": 1,
+      "detected": 1,
+      "best_box_iou": 0.7072368421052632,
+      "matched": true,
+      "boxes": [
+        [
+          300,
+          420,
+          429,
+          480
+        ]
+      ]
+    },
+    {
+      "source": "Innomaker_Innomaker-U20CAM-1080p-S1_SN0001.mp4",
+      "frame": 47,
+      "expected": 1,
+      "detected": 1,
+      "best_box_iou": 0.7339417339417339,
+      "matched": true,
+      "boxes": [
+        [
+          331,
+          140,
+          454,
+          276
+        ]
+      ]
+    },
+    {
+      "source": "Innomaker_Innomaker-U20CAM-1080p-S1_SN0001.mp4",
+      "frame": 142,
+      "expected": 1,
+      "detected": 1,
+      "best_box_iou": 0.8709137709137709,
+      "matched": true,
+      "boxes": [
+        [
+          254,
+          173,
+          456,
+          374
+        ]
+      ]
+    },
+    {
+      "source": "Innomaker_Innomaker-U20CAM-1080p-S1_SN0001.mp4",
+      "frame": 237,
+      "expected": 1,
+      "detected": 1,
+      "best_box_iou": 0.8266813858695652,
+      "matched": true,
+      "boxes": [
+        [
+          284,
+          149,
+          449,
+          326
+        ]
+      ]
+    },
+    {
+      "source": "Innomaker_Innomaker-U20CAM-1080p-S1_SN0001.mp4",
+      "frame": 313,
+      "expected": 0,
+      "detected": 0,
+      "best_box_iou": null,
+      "matched": false,
+      "boxes": []
+    }
+  ],
+  "additional_frames": [
+    {
+      "source": "243722064948_color.mp4",
+      "frame": 39,
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "source": "243722064948_color.mp4",
+      "frame": 220,
+      "expected": 0,
+      "detected": 0
+    },
+    {
+      "source": "243722064948_color.mp4",
+      "frame": 417,
+      "expected": 1,
+      "detected": 0
+    },
+    {
+      "source": "243722064948_color.mp4",
+      "frame": 505,
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "source": "409522061795_color.mp4",
+      "frame": 58,
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "source": "409522061795_color.mp4",
+      "frame": 244,
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "source": "409522061795_color.mp4",
+      "frame": 335,
+      "expected": 1,
+      "detected": 2
+    },
+    {
+      "source": "409522061795_color.mp4",
+      "frame": 520,
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "source": "Innomaker_Innomaker-U20CAM-1080p-S1_SN0001.mp4",
+      "frame": 12,
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "source": "Innomaker_Innomaker-U20CAM-1080p-S1_SN0001.mp4",
+      "frame": 75,
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "source": "Innomaker_Innomaker-U20CAM-1080p-S1_SN0001.mp4",
+      "frame": 163,
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "source": "Innomaker_Innomaker-U20CAM-1080p-S1_SN0001.mp4",
+      "frame": 261,
+      "expected": 0,
+      "detected": 0
+    }
+  ],
+  "additional_correct_counts": 10,
+  "composites": [
+    {
+      "file": "composite_000.jpg",
+      "expected": 2,
+      "detected": 2
+    },
+    {
+      "file": "composite_001.jpg",
+      "expected": 2,
+      "detected": 2
+    },
+    {
+      "file": "composite_002.jpg",
+      "expected": 2,
+      "detected": 3
+    },
+    {
+      "file": "composite_003.jpg",
+      "expected": 2,
+      "detected": 2
+    },
+    {
+      "file": "composite_004.jpg",
+      "expected": 2,
+      "detected": 2
+    },
+    {
+      "file": "composite_005.jpg",
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "file": "composite_006.jpg",
+      "expected": 0,
+      "detected": 0
+    },
+    {
+      "file": "composite_007.jpg",
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "file": "composite_008.jpg",
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "file": "composite_009.jpg",
+      "expected": 0,
+      "detected": 0
+    },
+    {
+      "file": "composite_010.jpg",
+      "expected": 3,
+      "detected": 3
+    },
+    {
+      "file": "composite_011.jpg",
+      "expected": 2,
+      "detected": 2
+    },
+    {
+      "file": "composite_012.jpg",
+      "expected": 2,
+      "detected": 2
+    },
+    {
+      "file": "composite_013.jpg",
+      "expected": 2,
+      "detected": 2
+    },
+    {
+      "file": "composite_014.jpg",
+      "expected": 3,
+      "detected": 3
+    },
+    {
+      "file": "composite_015.jpg",
+      "expected": 2,
+      "detected": 2
+    },
+    {
+      "file": "composite_016.jpg",
+      "expected": 3,
+      "detected": 2
+    },
+    {
+      "file": "composite_017.jpg",
+      "expected": 2,
+      "detected": 2
+    },
+    {
+      "file": "composite_018.jpg",
+      "expected": 4,
+      "detected": 4
+    },
+    {
+      "file": "composite_019.jpg",
+      "expected": 0,
+      "detected": 0
+    },
+    {
+      "file": "composite_020.jpg",
+      "expected": 3,
+      "detected": 3
+    },
+    {
+      "file": "composite_021.jpg",
+      "expected": 4,
+      "detected": 4
+    },
+    {
+      "file": "composite_022.jpg",
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "file": "composite_023.jpg",
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "file": "composite_024.jpg",
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "file": "composite_025.jpg",
+      "expected": 2,
+      "detected": 2
+    },
+    {
+      "file": "composite_026.jpg",
+      "expected": 3,
+      "detected": 3
+    },
+    {
+      "file": "composite_027.jpg",
+      "expected": 0,
+      "detected": 1
+    },
+    {
+      "file": "composite_028.jpg",
+      "expected": 1,
+      "detected": 1
+    },
+    {
+      "file": "composite_029.jpg",
+      "expected": 0,
+      "detected": 0
+    },
+    {
+      "file": "composite_030.jpg",
+      "expected": 2,
+      "detected": 2
+    },
+    {
+      "file": "composite_031.jpg",
+      "expected": 2,
+      "detected": 2
+    }
+  ],
+  "composite_exact_counts": 29,
+  "composite_mean_absolute_error": 0.09375,
+  "blank_count": 0
+}

@@ -1,0 +1,1123 @@
+{
+  "views": [
+    {
+      "camera": "wrist",
+      "crop": "wrist",
+      "kind": "patchcore",
+      "index": 1,
+      "n": 60,
+      "tn": 39,
+      "fp": 6,
+      "fn": 0,
+      "tp": 15,
+      "recall": 1.0,
+      "specificity": 0.8666666666666667,
+      "auroc": 0.9525925925925927
+    },
+    {
+      "camera": "wrist",
+      "crop": "wrist",
+      "kind": "patchcore",
+      "index": 4,
+      "n": 60,
+      "tn": 44,
+      "fp": 1,
+      "fn": 0,
+      "tp": 15,
+      "recall": 1.0,
+      "specificity": 0.9777777777777777,
+      "auroc": 0.994074074074074
+    },
+    {
+      "camera": "wrist",
+      "crop": "wrist",
+      "kind": "surface",
+      "index": null,
+      "n": 60,
+      "tn": 40,
+      "fp": 5,
+      "fn": 2,
+      "tp": 13,
+      "recall": 0.8666666666666667,
+      "specificity": 0.8888888888888888,
+      "auroc": 0.9362962962962963
+    },
+    {
+      "camera": "wrist",
+      "crop": "wrist",
+      "kind": "hybrid",
+      "index": null,
+      "n": 60,
+      "tn": 42,
+      "fp": 3,
+      "fn": 0,
+      "tp": 15,
+      "recall": 1.0,
+      "specificity": 0.9333333333333333,
+      "auroc": 0.9674074074074074
+    },
+    {
+      "camera": "wrist",
+      "crop": "fixed",
+      "kind": "patchcore",
+      "index": 1,
+      "n": 60,
+      "tn": 42,
+      "fp": 3,
+      "fn": 5,
+      "tp": 10,
+      "recall": 0.6666666666666666,
+      "specificity": 0.9333333333333333,
+      "auroc": 0.8281481481481482
+    },
+    {
+      "camera": "wrist",
+      "crop": "fixed",
+      "kind": "patchcore",
+      "index": 4,
+      "n": 60,
+      "tn": 42,
+      "fp": 3,
+      "fn": 4,
+      "tp": 11,
+      "recall": 0.7333333333333333,
+      "specificity": 0.9333333333333333,
+      "auroc": 0.8266666666666667
+    },
+    {
+      "camera": "wrist",
+      "crop": "fixed",
+      "kind": "surface",
+      "index": null,
+      "n": 60,
+      "tn": 40,
+      "fp": 5,
+      "fn": 0,
+      "tp": 15,
+      "recall": 1.0,
+      "specificity": 0.8888888888888888,
+      "auroc": 0.951111111111111
+    },
+    {
+      "camera": "wrist",
+      "crop": "fixed",
+      "kind": "hybrid",
+      "index": null,
+      "n": 60,
+      "tn": 39,
+      "fp": 6,
+      "fn": 1,
+      "tp": 14,
+      "recall": 0.9333333333333333,
+      "specificity": 0.8666666666666667,
+      "auroc": 0.9362962962962964
+    },
+    {
+      "camera": "side",
+      "crop": "side",
+      "kind": "patchcore",
+      "index": 1,
+      "n": 59,
+      "tn": 40,
+      "fp": 4,
+      "fn": 0,
+      "tp": 15,
+      "recall": 1.0,
+      "specificity": 0.9090909090909091,
+      "auroc": 0.9606060606060606
+    },
+    {
+      "camera": "side",
+      "crop": "side",
+      "kind": "patchcore",
+      "index": 4,
+      "n": 59,
+      "tn": 39,
+      "fp": 5,
+      "fn": 1,
+      "tp": 14,
+      "recall": 0.9333333333333333,
+      "specificity": 0.8863636363636364,
+      "auroc": 0.9242424242424243
+    },
+    {
+      "camera": "side",
+      "crop": "side",
+      "kind": "surface",
+      "index": null,
+      "n": 59,
+      "tn": 32,
+      "fp": 12,
+      "fn": 5,
+      "tp": 10,
+      "recall": 0.6666666666666666,
+      "specificity": 0.7272727272727273,
+      "auroc": 0.7242424242424242
+    },
+    {
+      "camera": "side",
+      "crop": "side",
+      "kind": "hybrid",
+      "index": null,
+      "n": 59,
+      "tn": 42,
+      "fp": 2,
+      "fn": 1,
+      "tp": 14,
+      "recall": 0.9333333333333333,
+      "specificity": 0.9545454545454546,
+      "auroc": 0.9651515151515151
+    }
+  ],
+  "fusions": [
+    {
+      "fusion": {
+        "mode": "wrist"
+      },
+      "cut": 0.0,
+      "metrics": {
+        "n": 60,
+        "tn": 44,
+        "fp": 1,
+        "fn": 0,
+        "tp": 15,
+        "recall": 1.0,
+        "specificity": 0.9777777777777777,
+        "auroc": 0.994074074074074,
+        "total_poses": 62,
+        "unscored_positive": 0,
+        "unscored_negative": 0,
+        "no_visible_target_or_uncertain": 2,
+        "no_evidence_but_scored": 0
+      }
+    },
+    {
+      "fusion": {
+        "mode": "either"
+      },
+      "cut": 0.07460588676325192,
+      "metrics": {
+        "n": 60,
+        "tn": 40,
+        "fp": 5,
+        "fn": 0,
+        "tp": 15,
+        "recall": 1.0,
+        "specificity": 0.8888888888888888,
+        "auroc": 0.9718518518518517,
+        "total_poses": 62,
+        "unscored_positive": 0,
+        "unscored_negative": 0,
+        "no_visible_target_or_uncertain": 2,
+        "no_evidence_but_scored": 0
+      }
+    },
+    {
+      "fusion": {
+        "mode": "weighted",
+        "weight": 0.2
+      },
+      "cut": 0.05899951233358558,
+      "metrics": {
+        "n": 60,
+        "tn": 44,
+        "fp": 1,
+        "fn": 0,
+        "tp": 15,
+        "recall": 1.0,
+        "specificity": 0.9777777777777777,
+        "auroc": 0.9955555555555555,
+        "total_poses": 62,
+        "unscored_positive": 0,
+        "unscored_negative": 0,
+        "no_visible_target_or_uncertain": 2,
+        "no_evidence_but_scored": 0
+      }
+    },
+    {
+      "fusion": {
+        "mode": "weighted",
+        "weight": 0.4
+      },
+      "cut": 0.044763532057951146,
+      "metrics": {
+        "n": 60,
+        "tn": 43,
+        "fp": 2,
+        "fn": 0,
+        "tp": 15,
+        "recall": 1.0,
+        "specificity": 0.9555555555555556,
+        "auroc": 0.9955555555555556,
+        "total_poses": 62,
+        "unscored_positive": 0,
+        "unscored_negative": 0,
+        "no_visible_target_or_uncertain": 2,
+        "no_evidence_but_scored": 0
+      }
+    }
+  ],
+  "poses": [
+    {
+      "number": 186,
+      "color": "Blue",
+      "group": 37,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.20549154680003495,
+        "side": -0.33749084317566413
+      }
+    },
+    {
+      "number": 187,
+      "color": "Blue",
+      "group": 37,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.41006971163188366,
+        "side": -0.6362333105734608
+      }
+    },
+    {
+      "number": 188,
+      "color": "Blue",
+      "group": 37,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.10377184827770464
+      }
+    },
+    {
+      "number": 189,
+      "color": "Blue",
+      "group": 37,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.5659391808379449,
+        "side": -0.6245379142573382
+      }
+    },
+    {
+      "number": 190,
+      "color": "Blue",
+      "group": 37,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.5680726847686233,
+        "side": -0.6533314948284487
+      }
+    },
+    {
+      "number": 191,
+      "color": "Blue",
+      "group": 38,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.2513416835994378,
+        "side": -0.44222940624136337
+      }
+    },
+    {
+      "number": 192,
+      "color": "Blue",
+      "group": 38,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.6538197298725481,
+        "side": -0.004066798729989728
+      }
+    },
+    {
+      "number": 193,
+      "color": "Blue",
+      "group": 38,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.28619218469645946,
+        "side": -0.4178330558071442
+      }
+    },
+    {
+      "number": 194,
+      "color": "Blue",
+      "group": 38,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.6580003005476479,
+        "side": -0.6249901043320253
+      }
+    },
+    {
+      "number": 195,
+      "color": "Blue",
+      "group": 38,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.2519870396567389,
+        "side": -0.4132259190573246
+      }
+    },
+    {
+      "number": 196,
+      "color": "Blue",
+      "group": 39,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.022296504045249885,
+        "side": 0.2481312339500172
+      }
+    },
+    {
+      "number": 197,
+      "color": "Blue",
+      "group": 39,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.13354523176771724,
+        "side": -0.07616633945649186
+      }
+    },
+    {
+      "number": 198,
+      "color": "Blue",
+      "group": 39,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.5598692164248499,
+        "side": -0.7222925047713392
+      }
+    },
+    {
+      "number": 199,
+      "color": "Blue",
+      "group": 39,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.1727316668746201,
+        "side": -0.397356771829171
+      }
+    },
+    {
+      "number": 200,
+      "color": "Blue",
+      "group": 39,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.42799003358052407,
+        "side": -0.2174590064674321
+      }
+    },
+    {
+      "number": 211,
+      "color": "Blue",
+      "group": 42,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.08970621663527854,
+        "side": 0.3151784069003122
+      }
+    },
+    {
+      "number": 212,
+      "color": "Blue",
+      "group": 42,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.07217081684941508,
+        "side": 0.11365108038583359
+      }
+    },
+    {
+      "number": 213,
+      "color": "Blue",
+      "group": 42,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.0,
+        "side": 0.2949975616679279
+      }
+    },
+    {
+      "number": 214,
+      "color": "Blue",
+      "group": 42,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.10816373440815377,
+        "side": 0.37136048190017745
+      }
+    },
+    {
+      "number": 215,
+      "color": "Blue",
+      "group": 42,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.07460588676325192,
+        "side": 0.0
+      }
+    },
+    {
+      "number": 246,
+      "color": "White",
+      "group": 49,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.7495944419177567,
+        "side": -0.3847875954342153
+      }
+    },
+    {
+      "number": 247,
+      "color": "White",
+      "group": 49,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.772428774455271,
+        "side": -0.5600090284027479
+      }
+    },
+    {
+      "number": 248,
+      "color": "White",
+      "group": 49,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.5583546004944384,
+        "side": -0.676111667988523
+      }
+    },
+    {
+      "number": 249,
+      "color": "White",
+      "group": 49,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.6058369818110566,
+        "side": -0.2594117031805787
+      }
+    },
+    {
+      "number": 250,
+      "color": "White",
+      "group": 49,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.6441546900459979,
+        "side": -0.6775191231685993
+      }
+    },
+    {
+      "number": 251,
+      "color": "White",
+      "group": 50,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.7740887393655519,
+        "side": -0.5169956937606529
+      }
+    },
+    {
+      "number": 252,
+      "color": "White",
+      "group": 50,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.735901616412,
+        "side": -0.5223438457671151
+      }
+    },
+    {
+      "number": 253,
+      "color": "White",
+      "group": 50,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.7891141977429107,
+        "side": -0.3622984684289583
+      }
+    },
+    {
+      "number": 254,
+      "color": "White",
+      "group": 50,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.8825210846858508,
+        "side": -0.23756947153757074
+      }
+    },
+    {
+      "number": 255,
+      "color": "White",
+      "group": 50,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.7834190848042248,
+        "side": -0.20451320243004786
+      }
+    },
+    {
+      "number": 256,
+      "color": "White",
+      "group": 51,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.8584776932096828,
+        "side": -0.5376010902943315
+      }
+    },
+    {
+      "number": 257,
+      "color": "White",
+      "group": 51,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.7913705649383393,
+        "side": -0.6674611267561908
+      }
+    },
+    {
+      "number": 258,
+      "color": "White",
+      "group": 51,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.617742424798635,
+        "side": -0.35429087416267807
+      }
+    },
+    {
+      "number": 259,
+      "color": "White",
+      "group": 51,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.8166333590421169,
+        "side": -0.21877742531322228
+      }
+    },
+    {
+      "number": 260,
+      "color": "White",
+      "group": 51,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.7855208209997825,
+        "side": -0.3523189957459577
+      }
+    },
+    {
+      "number": 356,
+      "color": "White",
+      "group": 71,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.18656661735329935,
+        "side": 0.1430711727238164
+      }
+    },
+    {
+      "number": 357,
+      "color": "White",
+      "group": 71,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9710700258273944,
+        "side": 0.2400560727537809
+      }
+    },
+    {
+      "number": 358,
+      "color": "White",
+      "group": 71,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9106584016504135,
+        "side": 0.22935256291779257
+      }
+    },
+    {
+      "number": 359,
+      "color": "White",
+      "group": 71,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 1.2605083781854711,
+        "side": 1.1012617929217006
+      }
+    },
+    {
+      "number": 360,
+      "color": "White",
+      "group": 71,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 1.1599410888130572,
+        "side": 1.0507387074190648
+      }
+    },
+    {
+      "number": 421,
+      "color": "Yellow",
+      "group": 84,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.5539307949618749,
+        "side": 0.5736977725399237
+      }
+    },
+    {
+      "number": 422,
+      "color": "Yellow",
+      "group": 84,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.4062791374638277,
+        "side": -0.4342728943509064
+      }
+    },
+    {
+      "number": 423,
+      "color": "Yellow",
+      "group": 84,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.46750970273882414,
+        "side": -0.5801751658592906
+      }
+    },
+    {
+      "number": 424,
+      "color": "Yellow",
+      "group": 84,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.846909163281429,
+        "side": -0.6288318444786745
+      }
+    },
+    {
+      "number": 425,
+      "color": "Yellow",
+      "group": 84,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.8853436724347238,
+        "side": -0.3467771749059356
+      }
+    },
+    {
+      "number": 426,
+      "color": "Yellow",
+      "group": 85,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.5291857443070817,
+        "side": -0.5960650915224411
+      }
+    },
+    {
+      "number": 427,
+      "color": "Yellow",
+      "group": 85,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.6757806988614427,
+        "side": -0.4236492408280427
+      }
+    },
+    {
+      "number": 428,
+      "color": "Yellow",
+      "group": 85,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.4929471868856961,
+        "side": -0.27680172326962355
+      }
+    },
+    {
+      "number": 429,
+      "color": "Yellow",
+      "group": 85,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.34446006958737285,
+        "side": -0.5330391133260375
+      }
+    },
+    {
+      "number": 430,
+      "color": "Yellow",
+      "group": 85,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.395682129962376,
+        "side": -0.5824167197364011
+      }
+    },
+    {
+      "number": 431,
+      "color": "Yellow",
+      "group": 86,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.3372691647588384,
+        "side": -0.19787436906109288
+      }
+    },
+    {
+      "number": 432,
+      "color": "Yellow",
+      "group": 86,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.5641535663235764,
+        "side": 0.24381415625596337
+      }
+    },
+    {
+      "number": 433,
+      "color": "Yellow",
+      "group": 86,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.6109575455116842,
+        "side": 0.384580304633771
+      }
+    },
+    {
+      "number": 434,
+      "color": "Yellow",
+      "group": 86,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.44679551876987694,
+        "side": -0.2493371235041348
+      }
+    },
+    {
+      "number": 435,
+      "color": "Yellow",
+      "group": 86,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": -0.29393626671699885,
+        "side": -0.6744473696357024
+      }
+    },
+    {
+      "number": 461,
+      "color": "Yellow",
+      "group": 92,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.43953389378895263,
+        "side": 0.6689650215134283
+      }
+    },
+    {
+      "number": 462,
+      "color": "Yellow",
+      "group": 92,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.7580990169103653,
+        "side": 0.7152484672424673
+      }
+    },
+    {
+      "number": 463,
+      "color": "Yellow",
+      "group": 92,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8043673299442021,
+        "side": 0.8088353281486423
+      }
+    },
+    {
+      "number": 464,
+      "color": "Yellow",
+      "group": 92,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8170333699040738,
+        "side": 0.9875503020740244
+      }
+    },
+    {
+      "number": 465,
+      "color": "Yellow",
+      "group": 92,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8131022307664576,
+        "side": 0.8087211701435392
+      }
+    },
+    {
+      "number": 497,
+      "color": "Yellow",
+      "group": 101,
+      "truth": null,
+      "labels": {
+        "wrist": "no_target",
+        "side": "no_target"
+      },
+      "scores": {}
+    },
+    {
+      "number": 498,
+      "color": "Yellow",
+      "group": 101,
+      "truth": null,
+      "labels": {
+        "wrist": "no_target",
+        "side": "no_target"
+      },
+      "scores": {}
+    }
+  ]
+}

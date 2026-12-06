@@ -1,0 +1,90 @@
+{
+  "session": "C:\\Users\\tomra\\Downloads\\data\\20261205_180609",
+  "streams": [
+    {
+      "file": "243722064948_color.mp4",
+      "kind": "color",
+      "fps": 30.0,
+      "declared_frames": 614,
+      "timestamp_rows": 614,
+      "decoded_size": [
+        640,
+        480
+      ],
+      "decoded_frames": 614,
+      "frames_with_color_proposals": 614,
+      "duration_host_s": 20.579450845718384,
+      "max_host_gap_s": 0.037750959396362305,
+      "nonincreasing_timestamps": 0,
+      "status": "decoded"
+    },
+    {
+      "file": "243722064948_depth.mkv",
+      "kind": "depth",
+      "fps": 30.0,
+      "declared_frames": 614,
+      "timestamp_rows": 614,
+      "decoded_size": [
+        640,
+        480
+      ],
+      "decoded_frames": 614,
+      "frames_with_color_proposals": null,
+      "duration_host_s": 20.572875022888184,
+      "max_host_gap_s": 0.04024815559387207,
+      "nonincreasing_timestamps": 0,
+      "status": "decoded"
+    },
+    {
+      "file": "409522061795_color.mp4",
+      "kind": "color",
+      "fps": 30.0,
+      "declared_frames": 619,
+      "timestamp_rows": 619,
+      "decoded_size": [
+        640,
+        480
+      ],
+      "decoded_frames": 619,
+      "frames_with_color_proposals": 574,
+      "duration_host_s": 21.551219940185547,
+      "max_host_gap_s": 0.873176097869873,
+      "nonincreasing_timestamps": 0,
+      "status": "decoded"
+    },
+    {
+      "file": "409522061795_depth.mkv",
+      "kind": "depth",
+      "fps": 30.0,
+      "declared_frames": 619,
+      "timestamp_rows": 619,
+      "decoded_size": [
+        640,
+        480
+      ],
+      "decoded_frames": 619,
+      "frames_with_color_proposals": null,
+      "duration_host_s": 21.55719494819641,
+      "max_host_gap_s": 0.8770709037780762,
+      "nonincreasing_timestamps": 0,
+      "status": "decoded"
+    },
+    {
+      "file": "Innomaker_Innomaker-U20CAM-1080p-S1_SN0001.mp4",
+      "kind": "color",
+      "fps": 30.0,
+      "declared_frames": 317,
+      "timestamp_rows": 317,
+      "decoded_size": [
+        640,
+        480
+      ],
+      "decoded_frames": 317,
+      "frames_with_color_proposals": 292,
+      "duration_host_s": 21.488754987716675,
+      "max_host_gap_s": 0.8720860481262207,
+      "nonincreasing_timestamps": 0,
+      "status": "decoded"
+    }
+  ]
+}

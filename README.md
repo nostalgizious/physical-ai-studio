@@ -12,6 +12,8 @@
 
 ---
 
+For this checkout’s SO-101 hackathon project, see the [DUPLO anomaly tester, dataset and main files](Tom/README.md).
+
 ## Studio UI
 
 Collect demonstrations, train policies, and run inference through a visual interface.

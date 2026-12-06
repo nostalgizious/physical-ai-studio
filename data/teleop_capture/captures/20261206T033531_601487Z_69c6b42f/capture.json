@@ -1,0 +1,54 @@
+{
+  "pose_id": "20261206T033531_601487Z_69c6b42f",
+  "session": "20261206T031322_533548Z",
+  "condition": "Healthy",
+  "color": "White",
+  "trigger_utc": "2026-12-06T03:35:31.523151+00:00",
+  "host_receipt_span_ms": 79.0,
+  "cameras": {
+    "wrist": {
+      "device": "Innomaker-U20CAM-1080p-S1",
+      "frame_number": 6521,
+      "rgb": "wrist_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": -16.0,
+      "device_timestamp_ms": null
+    },
+    "side": {
+      "device": "409522061795",
+      "frame_number": 17791,
+      "rgb": "side_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 63.0,
+      "device_timestamp_ms": 1796528131565.253,
+      "depth": "side_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    },
+    "top": {
+      "device": "243722064948",
+      "frame_number": 19388,
+      "rgb": "top_rgb.png",
+      "width": 1920,
+      "height": 1080,
+      "host_receipt_offset_ms": 47.0,
+      "device_timestamp_ms": 1796528131558.1907,
+      "depth": "top_depth.png",
+      "depth_unit_m": 0.0010000000474974513,
+      "depth_aligned_to": "rgb",
+      "depth_invalid": 0
+    }
+  },
+  "teleop": null,
+  "guided_shot": {
+    "key": "duplo-v1-192",
+    "number": 252,
+    "sequence": "color-first",
+    "block": "White \u00b7 Healthy",
+    "setup": "Set 3 of 18 \u00b7 View 2 of 5 \u00b7 Front",
+    "pose": "Grip the same brick and lift it 12 cm above the yellow plate center. Show its front face to Side."
+  }
+}

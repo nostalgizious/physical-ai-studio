@@ -1,0 +1,2948 @@
+{
+  "overall": {
+    "n": 120,
+    "tn": 0,
+    "fp": 90,
+    "fn": 0,
+    "tp": 30,
+    "recall": 1.0,
+    "specificity": 0.0,
+    "auroc": 0.7840740740740741,
+    "total_poses": 120,
+    "unscored_positive": 0,
+    "unscored_negative": 0,
+    "no_visible_target_or_uncertain": 0,
+    "no_evidence_but_scored": 0
+  },
+  "by_camera": {
+    "wrist": {
+      "n": 120,
+      "tn": 0,
+      "fp": 90,
+      "fn": 0,
+      "tp": 30,
+      "recall": 1.0,
+      "specificity": 0.0,
+      "auroc": 0.7685185185185185,
+      "reviewed_scorable": 120
+    },
+    "side": {
+      "n": 81,
+      "tn": 0,
+      "fp": 65,
+      "fn": 0,
+      "tp": 16,
+      "recall": 1.0,
+      "specificity": 0.0,
+      "auroc": 0.7807692307692308,
+      "reviewed_scorable": 117
+    }
+  },
+  "by_color": {
+    "Red": {
+      "n": 120,
+      "tn": 0,
+      "fp": 90,
+      "fn": 0,
+      "tp": 30,
+      "recall": 1.0,
+      "specificity": 0.0,
+      "auroc": 0.7840740740740741,
+      "total_poses": 120,
+      "unscored_positive": 0,
+      "unscored_negative": 0,
+      "no_visible_target_or_uncertain": 0,
+      "no_evidence_but_scored": 0
+    }
+  },
+  "poses": [
+    {
+      "number": 1,
+      "color": "Red",
+      "group": 0,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9733843168143058,
+        "side": 1.1292096763819461
+      }
+    },
+    {
+      "number": 2,
+      "color": "Red",
+      "group": 0,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.0736127734565917,
+        "side": 1.1636630854844754
+      }
+    },
+    {
+      "number": 3,
+      "color": "Red",
+      "group": 0,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9683046165350653,
+        "side": 1.4376975259230964
+      }
+    },
+    {
+      "number": 4,
+      "color": "Red",
+      "group": 0,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9042122337599959,
+        "side": 1.2384372204412104
+      }
+    },
+    {
+      "number": 5,
+      "color": "Red",
+      "group": 0,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9252711264717332,
+        "side": 1.591858509696017
+      }
+    },
+    {
+      "number": 6,
+      "color": "Red",
+      "group": 1,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8876198820062429
+      }
+    },
+    {
+      "number": 7,
+      "color": "Red",
+      "group": 1,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.0492553403037161,
+        "side": 1.4139921941786509
+      }
+    },
+    {
+      "number": 8,
+      "color": "Red",
+      "group": 1,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8126644244897245,
+        "side": 1.2948657740737959
+      }
+    },
+    {
+      "number": 9,
+      "color": "Red",
+      "group": 1,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.7208476446398667,
+        "side": 1.368437523678039
+      }
+    },
+    {
+      "number": 10,
+      "color": "Red",
+      "group": 1,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.1561652306767123
+      }
+    },
+    {
+      "number": 11,
+      "color": "Red",
+      "group": 2,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8472381289902949
+      }
+    },
+    {
+      "number": 12,
+      "color": "Red",
+      "group": 2,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9138637578907548
+      }
+    },
+    {
+      "number": 13,
+      "color": "Red",
+      "group": 2,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.2970059914984116,
+        "side": 1.562900231648457
+      }
+    },
+    {
+      "number": 14,
+      "color": "Red",
+      "group": 2,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.242631190329777,
+        "side": 1.4520024666420737
+      }
+    },
+    {
+      "number": 15,
+      "color": "Red",
+      "group": 2,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.0042653720244998,
+        "side": 1.5383943625746688
+      }
+    },
+    {
+      "number": 16,
+      "color": "Red",
+      "group": 3,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.29512675944898,
+        "side": 1.41526555195282
+      }
+    },
+    {
+      "number": 17,
+      "color": "Red",
+      "group": 3,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.1400202965537363,
+        "side": 1.5710104348609584
+      }
+    },
+    {
+      "number": 18,
+      "color": "Red",
+      "group": 3,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.215984036242935,
+        "side": 1.490840569723564
+      }
+    },
+    {
+      "number": 19,
+      "color": "Red",
+      "group": 3,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.067760342845579,
+        "side": 1.9318670970629104
+      }
+    },
+    {
+      "number": 20,
+      "color": "Red",
+      "group": 3,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.111573869256427,
+        "side": 1.388268935846814
+      }
+    },
+    {
+      "number": 21,
+      "color": "Red",
+      "group": 4,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.7515208207354489,
+        "side": 1.299293209441611
+      }
+    },
+    {
+      "number": 22,
+      "color": "Red",
+      "group": 4,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8352456291484568,
+        "side": 1.362758545425055
+      }
+    },
+    {
+      "number": 23,
+      "color": "Red",
+      "group": 4,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.848798132351843,
+        "side": 1.2929746897142977
+      }
+    },
+    {
+      "number": 24,
+      "color": "Red",
+      "group": 4,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.5168207936626741,
+        "side": 1.3234908074821636
+      }
+    },
+    {
+      "number": 25,
+      "color": "Red",
+      "group": 4,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.7798593304668809
+      }
+    },
+    {
+      "number": 26,
+      "color": "Red",
+      "group": 5,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.6833397124831909,
+        "side": 1.1769500309534524
+      }
+    },
+    {
+      "number": 27,
+      "color": "Red",
+      "group": 5,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.002446425438306,
+        "side": 1.2289232143151152
+      }
+    },
+    {
+      "number": 28,
+      "color": "Red",
+      "group": 5,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8498245452302579
+      }
+    },
+    {
+      "number": 29,
+      "color": "Red",
+      "group": 5,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.5655070512401116
+      }
+    },
+    {
+      "number": 30,
+      "color": "Red",
+      "group": 5,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.5594420961711444
+      }
+    },
+    {
+      "number": 31,
+      "color": "Red",
+      "group": 6,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.42851634404796896
+      }
+    },
+    {
+      "number": 32,
+      "color": "Red",
+      "group": 6,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9488657353141822,
+        "side": 1.1992386781417068
+      }
+    },
+    {
+      "number": 33,
+      "color": "Red",
+      "group": 6,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.6180034696944774,
+        "side": 1.0568735773681726
+      }
+    },
+    {
+      "number": 34,
+      "color": "Red",
+      "group": 6,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.6339886854732861
+      }
+    },
+    {
+      "number": 35,
+      "color": "Red",
+      "group": 6,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.7962498784524467
+      }
+    },
+    {
+      "number": 36,
+      "color": "Red",
+      "group": 7,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8739792212795595,
+        "side": 1.4981377488037446
+      }
+    },
+    {
+      "number": 37,
+      "color": "Red",
+      "group": 7,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9535932388344983,
+        "side": 1.5369435737463084
+      }
+    },
+    {
+      "number": 38,
+      "color": "Red",
+      "group": 7,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9764933688471285,
+        "side": 1.403475246063064
+      }
+    },
+    {
+      "number": 39,
+      "color": "Red",
+      "group": 7,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8285083299640332,
+        "side": 1.5833269138991797
+      }
+    },
+    {
+      "number": 40,
+      "color": "Red",
+      "group": 7,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.1234470115077364,
+        "side": 1.3822516787494827
+      }
+    },
+    {
+      "number": 41,
+      "color": "Red",
+      "group": 8,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9346969961162441,
+        "side": 1.3408108916035346
+      }
+    },
+    {
+      "number": 42,
+      "color": "Red",
+      "group": 8,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8853790498442903,
+        "side": 1.6397584288289144
+      }
+    },
+    {
+      "number": 43,
+      "color": "Red",
+      "group": 8,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.0008513653345514,
+        "side": 1.4076226907854188
+      }
+    },
+    {
+      "number": 44,
+      "color": "Red",
+      "group": 8,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8441047842384596,
+        "side": 1.3851982187679193
+      }
+    },
+    {
+      "number": 45,
+      "color": "Red",
+      "group": 8,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8746340153571978,
+        "side": 1.3533508498666174
+      }
+    },
+    {
+      "number": 46,
+      "color": "Red",
+      "group": 9,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.1491712329391457,
+        "side": 1.2867792612384885
+      }
+    },
+    {
+      "number": 47,
+      "color": "Red",
+      "group": 9,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8393910260810968,
+        "side": 1.4823715066515277
+      }
+    },
+    {
+      "number": 48,
+      "color": "Red",
+      "group": 9,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.840123022991761
+      }
+    },
+    {
+      "number": 49,
+      "color": "Red",
+      "group": 9,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.1943986510633606
+      }
+    },
+    {
+      "number": 50,
+      "color": "Red",
+      "group": 9,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.858714432386483
+      }
+    },
+    {
+      "number": 51,
+      "color": "Red",
+      "group": 10,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.0759061170650317,
+        "side": 0.8931673457842322
+      }
+    },
+    {
+      "number": 52,
+      "color": "Red",
+      "group": 10,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.4446817510483942,
+        "side": 1.6754580504817456
+      }
+    },
+    {
+      "number": 53,
+      "color": "Red",
+      "group": 10,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.3733561180202087
+      }
+    },
+    {
+      "number": 54,
+      "color": "Red",
+      "group": 10,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.7197482842709282
+      }
+    },
+    {
+      "number": 55,
+      "color": "Red",
+      "group": 10,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.7516896650992806
+      }
+    },
+    {
+      "number": 56,
+      "color": "Red",
+      "group": 11,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.0217972618028
+      }
+    },
+    {
+      "number": 57,
+      "color": "Red",
+      "group": 11,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.5248848757060931,
+        "side": 1.786042658314598
+      }
+    },
+    {
+      "number": 58,
+      "color": "Red",
+      "group": 11,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.7744463268027604,
+        "side": 1.1940765943061211
+      }
+    },
+    {
+      "number": 59,
+      "color": "Red",
+      "group": 11,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9720398192504711,
+        "side": 1.5673824016585787
+      }
+    },
+    {
+      "number": 60,
+      "color": "Red",
+      "group": 11,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8953019018930484
+      }
+    },
+    {
+      "number": 61,
+      "color": "Red",
+      "group": 12,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.0506806807084206
+      }
+    },
+    {
+      "number": 62,
+      "color": "Red",
+      "group": 12,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8519583004948111,
+        "side": 1.3798041173006916
+      }
+    },
+    {
+      "number": 63,
+      "color": "Red",
+      "group": 12,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9286962785190315,
+        "side": 1.3666095149478188
+      }
+    },
+    {
+      "number": 64,
+      "color": "Red",
+      "group": 12,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8697058000710488,
+        "side": 1.19690631115202
+      }
+    },
+    {
+      "number": 65,
+      "color": "Red",
+      "group": 12,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.40305688118706956
+      }
+    },
+    {
+      "number": 66,
+      "color": "Red",
+      "group": 13,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.5549334784558244
+      }
+    },
+    {
+      "number": 67,
+      "color": "Red",
+      "group": 13,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.810974819515574
+      }
+    },
+    {
+      "number": 68,
+      "color": "Red",
+      "group": 13,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.484075699102453
+      }
+    },
+    {
+      "number": 69,
+      "color": "Red",
+      "group": 13,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_target"
+      },
+      "scores": {
+        "wrist": 0.4789795667878034
+      }
+    },
+    {
+      "number": 70,
+      "color": "Red",
+      "group": 13,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.401777366429929
+      }
+    },
+    {
+      "number": 71,
+      "color": "Red",
+      "group": 14,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.43614563582115434
+      }
+    },
+    {
+      "number": 72,
+      "color": "Red",
+      "group": 14,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.606598813786011,
+        "side": 0.4699223220170594
+      }
+    },
+    {
+      "number": 73,
+      "color": "Red",
+      "group": 14,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.5017293124763808
+      }
+    },
+    {
+      "number": 74,
+      "color": "Red",
+      "group": 14,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_target"
+      },
+      "scores": {
+        "wrist": 0.458882901482839
+      }
+    },
+    {
+      "number": 75,
+      "color": "Red",
+      "group": 14,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_target"
+      },
+      "scores": {
+        "wrist": 0.44731023321233443
+      }
+    },
+    {
+      "number": 76,
+      "color": "Red",
+      "group": 15,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.7696001590267434,
+        "side": 1.4526197983877827
+      }
+    },
+    {
+      "number": 77,
+      "color": "Red",
+      "group": 15,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8543206309185734,
+        "side": 1.4995854776250512
+      }
+    },
+    {
+      "number": 78,
+      "color": "Red",
+      "group": 15,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.4580017249173843
+      }
+    },
+    {
+      "number": 79,
+      "color": "Red",
+      "group": 15,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.6722931726797383,
+        "side": 1.4407840365867872
+      }
+    },
+    {
+      "number": 80,
+      "color": "Red",
+      "group": 15,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.6076041232856185,
+        "side": 1.2939391348408493
+      }
+    },
+    {
+      "number": 81,
+      "color": "Red",
+      "group": 16,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.3659290351827498
+      }
+    },
+    {
+      "number": 82,
+      "color": "Red",
+      "group": 16,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.7961689056112973,
+        "side": 1.1412609219055012
+      }
+    },
+    {
+      "number": 83,
+      "color": "Red",
+      "group": 16,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.6307957312596686,
+        "side": 0.9689625853529746
+      }
+    },
+    {
+      "number": 84,
+      "color": "Red",
+      "group": 16,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.48325778933999364,
+        "side": 0.9324787135051222
+      }
+    },
+    {
+      "number": 85,
+      "color": "Red",
+      "group": 16,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.6021023294301697,
+        "side": 1.189994051346287
+      }
+    },
+    {
+      "number": 86,
+      "color": "Red",
+      "group": 17,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.43966026272792297,
+        "side": 0.9079230946392274
+      }
+    },
+    {
+      "number": 87,
+      "color": "Red",
+      "group": 17,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.5577739325765292,
+        "side": 0.9779772180698042
+      }
+    },
+    {
+      "number": 88,
+      "color": "Red",
+      "group": 17,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.47197297635643565,
+        "side": 1.307607544737599
+      }
+    },
+    {
+      "number": 89,
+      "color": "Red",
+      "group": 17,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.5870389196376994,
+        "side": 1.1317048160049332
+      }
+    },
+    {
+      "number": 90,
+      "color": "Red",
+      "group": 17,
+      "truth": false,
+      "labels": {
+        "wrist": "no_visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.6932128610915143,
+        "side": 1.803901895936938
+      }
+    },
+    {
+      "number": 91,
+      "color": "Red",
+      "group": 18,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 1.0351179225066045,
+        "side": 1.3822849933424115
+      }
+    },
+    {
+      "number": 92,
+      "color": "Red",
+      "group": 18,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9172792552505825,
+        "side": 1.668492388617421
+      }
+    },
+    {
+      "number": 93,
+      "color": "Red",
+      "group": 18,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8454847285453431,
+        "side": 1.7654472314813205
+      }
+    },
+    {
+      "number": 94,
+      "color": "Red",
+      "group": 18,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8624017516653756,
+        "side": 1.7926866739535632
+      }
+    },
+    {
+      "number": 95,
+      "color": "Red",
+      "group": 18,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8980663925167316,
+        "side": 1.5479679401284157
+      }
+    },
+    {
+      "number": 96,
+      "color": "Red",
+      "group": 19,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8165170347914573,
+        "side": 1.5711674329648198
+      }
+    },
+    {
+      "number": 97,
+      "color": "Red",
+      "group": 19,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.5635018749192906,
+        "side": 1.2120300998877116
+      }
+    },
+    {
+      "number": 98,
+      "color": "Red",
+      "group": 19,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.5299039611880526,
+        "side": 1.1775718539998374
+      }
+    },
+    {
+      "number": 99,
+      "color": "Red",
+      "group": 19,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 1.3730163492880636,
+        "side": 1.5436324530370846
+      }
+    },
+    {
+      "number": 100,
+      "color": "Red",
+      "group": 19,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 1.3798738727315512,
+        "side": 1.390923738741099
+      }
+    },
+    {
+      "number": 101,
+      "color": "Red",
+      "group": 20,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 1.283511373086425,
+        "side": 1.5123585886836837
+      }
+    },
+    {
+      "number": 102,
+      "color": "Red",
+      "group": 20,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 1.2732125168941058,
+        "side": 1.3557247243713457
+      }
+    },
+    {
+      "number": 103,
+      "color": "Red",
+      "group": 20,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.207913887519776
+      }
+    },
+    {
+      "number": 104,
+      "color": "Red",
+      "group": 20,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.2317914203052132,
+        "side": 0.9890041509094386
+      }
+    },
+    {
+      "number": 105,
+      "color": "Red",
+      "group": 20,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.218258061809747,
+        "side": 1.8124817115223557
+      }
+    },
+    {
+      "number": 106,
+      "color": "Red",
+      "group": 21,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.1425612820291369,
+        "side": 0.6723578290122552
+      }
+    },
+    {
+      "number": 107,
+      "color": "Red",
+      "group": 21,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.235661467977854
+      }
+    },
+    {
+      "number": 108,
+      "color": "Red",
+      "group": 21,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.2635986061777305
+      }
+    },
+    {
+      "number": 109,
+      "color": "Red",
+      "group": 21,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.739482422128039
+      }
+    },
+    {
+      "number": 110,
+      "color": "Red",
+      "group": 21,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.0655838261555488
+      }
+    },
+    {
+      "number": 111,
+      "color": "Red",
+      "group": 22,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 1.1357515640219957
+      }
+    },
+    {
+      "number": 112,
+      "color": "Red",
+      "group": 22,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9310781003181271,
+        "side": 1.1493495076488136
+      }
+    },
+    {
+      "number": 113,
+      "color": "Red",
+      "group": 22,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "no_visible_defect"
+      },
+      "scores": {
+        "wrist": 0.9866673554370401,
+        "side": 1.050520607884024
+      }
+    },
+    {
+      "number": 114,
+      "color": "Red",
+      "group": 22,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8387585400515282,
+        "side": 1.474295062226527
+      }
+    },
+    {
+      "number": 115,
+      "color": "Red",
+      "group": 22,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 0.8951677676040117,
+        "side": 1.6637567315713246
+      }
+    },
+    {
+      "number": 116,
+      "color": "Red",
+      "group": 23,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 1.4106890611331464,
+        "side": 1.5123120963184402
+      }
+    },
+    {
+      "number": 117,
+      "color": "Red",
+      "group": 23,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 1.3258276429376,
+        "side": 1.3701429347062801
+      }
+    },
+    {
+      "number": 118,
+      "color": "Red",
+      "group": 23,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 1.2611450935574866,
+        "side": 1.4356998348662258
+      }
+    },
+    {
+      "number": 119,
+      "color": "Red",
+      "group": 23,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 1.3043842787307238
+      }
+    },
+    {
+      "number": 120,
+      "color": "Red",
+      "group": 23,
+      "truth": true,
+      "labels": {
+        "wrist": "visible_defect",
+        "side": "visible_defect"
+      },
+      "scores": {
+        "wrist": 1.2868621476401185,
+        "side": 1.7539090800438228
+      }
+    }
+  ],
+  "boxes": {
+    "1_wrist": [
+      0.42855462431907654,
+      0.5291875004768372,
+      0.6536568999290466,
+      0.9493896961212158
+    ],
+    "1_side": [
+      0.6624485850334167,
+      0.6530266404151917,
+      0.7920897603034973,
+      0.8640486598014832
+    ],
+    "2_wrist": [
+      0.4284500777721405,
+      0.5283556580543518,
+      0.6531220078468323,
+      0.9441781044006348
+    ],
+    "2_side": [
+      0.5814881920814514,
+      0.3618832230567932,
+      0.6876919865608215,
+      0.4878883957862854
+    ],
+    "3_wrist": [
+      0.4282064437866211,
+      0.5289433598518372,
+      0.6525511145591736,
+      0.943594753742218
+    ],
+    "3_side": [
+      0.5613340735435486,
+      0.2216193526983261,
+      0.6689183115959167,
+      0.39217546582221985
+    ],
+    "4_wrist": [
+      0.42831721901893616,
+      0.5282712578773499,
+      0.6562822461128235,
+      0.9809378385543823
+    ],
+    "4_side": [
+      0.5115736126899719,
+      0.0014254251727834344,
+      0.652675449848175,
+      0.24993762373924255
+    ],
+    "5_wrist": [
+      0.4264432489871979,
+      0.5254020094871521,
+      0.6550755500793457,
+      0.9648394584655762
+    ],
+    "5_side": [
+      0.5159868001937866,
+      0.0,
+      0.6580547094345093,
+      0.2144799530506134
+    ],
+    "6_wrist": [
+      0.42800596356391907,
+      0.5238149166107178,
+      0.6541841626167297,
+      0.9467152953147888
+    ],
+    "6_side": null,
+    "7_wrist": [
+      0.42792367935180664,
+      0.5206503868103027,
+      0.6541928648948669,
+      0.9893619418144226
+    ],
+    "7_side": [
+      0.4518173635005951,
+      0.28575432300567627,
+      0.5514006614685059,
+      0.42098915576934814
+    ],
+    "8_wrist": [
+      0.4221019744873047,
+      0.5172172784805298,
+      0.6583824157714844,
+      0.9891906976699829
+    ],
+    "8_side": [
+      0.4822465479373932,
+      0.2760363817214966,
+      0.5933935046195984,
+      0.4285961389541626
+    ],
+    "9_wrist": [
+      0.42916592955589294,
+      0.5327143669128418,
+      0.6529936194419861,
+      0.9462346434593201
+    ],
+    "9_side": [
+      0.5947024822235107,
+      0.46398741006851196,
+      0.7068683505058289,
+      0.6104355454444885
+    ],
+    "10_wrist": [
+      0.427408367395401,
+      0.5250824689865112,
+      0.6557194590568542,
+      0.9460338950157166
+    ],
+    "10_side": null,
+    "11_wrist": [
+      0.42910075187683105,
+      0.5279313325881958,
+      0.6528830528259277,
+      0.9497910737991333
+    ],
+    "11_side": null,
+    "12_wrist": [
+      0.4289364814758301,
+      0.5278408527374268,
+      0.6504761576652527,
+      0.9485344290733337
+    ],
+    "12_side": null,
+    "13_wrist": [
+      0.4293108880519867,
+      0.5295661091804504,
+      0.6528896689414978,
+      0.9464705586433411
+    ],
+    "13_side": [
+      0.467753142118454,
+      0.4661266803741455,
+      0.6135977506637573,
+      0.685179591178894
+    ],
+    "14_wrist": [
+      0.4288334846496582,
+      0.5293827652931213,
+      0.65460604429245,
+      0.9489749073982239
+    ],
+    "14_side": [
+      0.5436646342277527,
+      0.5578614473342896,
+      0.6854760050773621,
+      0.7775599360466003
+    ],
+    "15_wrist": [
+      0.4299077093601227,
+      0.5273067355155945,
+      0.6541057229042053,
+      0.9517682194709778
+    ],
+    "15_side": [
+      0.4213694632053375,
+      0.18782629072666168,
+      0.5890017151832581,
+      0.46167147159576416
+    ],
+    "16_wrist": [
+      0.429369181394577,
+      0.5305629968643188,
+      0.6528013348579407,
+      0.9478360414505005
+    ],
+    "16_side": [
+      0.46515214443206787,
+      0.34971314668655396,
+      0.6058307886123657,
+      0.6007270812988281
+    ],
+    "17_wrist": [
+      0.42943382263183594,
+      0.53012615442276,
+      0.6541975140571594,
+      0.9534722566604614
+    ],
+    "17_side": [
+      0.4712616503238678,
+      0.28179341554641724,
+      0.6335442662239075,
+      0.5249266028404236
+    ],
+    "18_wrist": [
+      0.42884913086891174,
+      0.5300143361091614,
+      0.6522288918495178,
+      0.9474634528160095
+    ],
+    "18_side": [
+      0.4858984053134918,
+      0.3529486358165741,
+      0.6403141617774963,
+      0.6001315712928772
+    ],
+    "19_wrist": [
+      0.4296386241912842,
+      0.5301327109336853,
+      0.6539222598075867,
+      0.9535831809043884
+    ],
+    "19_side": [
+      0.49750208854675293,
+      0.20469433069229126,
+      0.6641725897789001,
+      0.47065502405166626
+    ],
+    "20_wrist": [
+      0.42805299162864685,
+      0.5096717476844788,
+      0.6523413062095642,
+      0.935996949672699
+    ],
+    "20_side": [
+      0.49898219108581543,
+      0.08686056733131409,
+      0.5980620980262756,
+      0.24103204905986786
+    ],
+    "21_wrist": [
+      0.4175542891025543,
+      0.4591868221759796,
+      0.6450383067131042,
+      0.8740498423576355
+    ],
+    "21_side": [
+      0.4933117926120758,
+      0.3337348997592926,
+      0.5534290671348572,
+      0.4204005002975464
+    ],
+    "22_wrist": [
+      0.41574397683143616,
+      0.46012088656425476,
+      0.6446266174316406,
+      0.8720592856407166
+    ],
+    "22_side": [
+      0.47656258940696716,
+      0.43267619609832764,
+      0.5412953495979309,
+      0.5295878648757935
+    ],
+    "23_wrist": [
+      0.4159277379512787,
+      0.4625890254974365,
+      0.6447129249572754,
+      0.8724403381347656
+    ],
+    "23_side": [
+      0.49304327368736267,
+      0.42577242851257324,
+      0.5546366572380066,
+      0.5162999033927917
+    ],
+    "24_wrist": [
+      0.4242793619632721,
+      0.4939517378807068,
+      0.651698887348175,
+      0.9132879972457886
+    ],
+    "24_side": [
+      0.4469105303287506,
+      0.3657456040382385,
+      0.5346900820732117,
+      0.4779677987098694
+    ],
+    "25_wrist": [
+      0.42622503638267517,
+      0.48862579464912415,
+      0.6508020758628845,
+      0.9039039611816406
+    ],
+    "25_side": null,
+    "26_wrist": [
+      0.42595458030700684,
+      0.49692150950431824,
+      0.6508853435516357,
+      0.9211483597755432
+    ],
+    "26_side": [
+      0.5984875559806824,
+      0.37841442227363586,
+      0.6705713272094727,
+      0.4758365750312805
+    ],
+    "27_wrist": [
+      0.4290352761745453,
+      0.5185695886611938,
+      0.6524022221565247,
+      0.9383072257041931
+    ],
+    "27_side": [
+      0.6500284075737,
+      0.610599160194397,
+      0.7833911776542664,
+      0.772854208946228
+    ],
+    "28_wrist": [
+      0.43009433150291443,
+      0.5287867188453674,
+      0.652584969997406,
+      0.9436808228492737
+    ],
+    "28_side": null,
+    "29_wrist": [
+      0.42758774757385254,
+      0.5155258774757385,
+      0.6516609191894531,
+      0.9313877820968628
+    ],
+    "29_side": null,
+    "30_wrist": [
+      0.42682215571403503,
+      0.5274073481559753,
+      0.6539715528488159,
+      0.9461960792541504
+    ],
+    "30_side": null,
+    "31_wrist": [
+      0.4265018403530121,
+      0.5275475978851318,
+      0.6558482646942139,
+      0.9518225193023682
+    ],
+    "31_side": null,
+    "32_wrist": [
+      0.42949339747428894,
+      0.5288729667663574,
+      0.6511457562446594,
+      0.9421864748001099
+    ],
+    "32_side": [
+      0.5277218222618103,
+      0.2845195531845093,
+      0.6329279541969299,
+      0.4207179546356201
+    ],
+    "33_wrist": [
+      0.4246602952480316,
+      0.4991280138492584,
+      0.6507917046546936,
+      0.9266953468322754
+    ],
+    "33_side": [
+      0.5155501961708069,
+      0.3794536590576172,
+      0.5880717635154724,
+      0.4766835868358612
+    ],
+    "34_wrist": [
+      0.4274868071079254,
+      0.513944685459137,
+      0.6519322991371155,
+      0.9384008049964905
+    ],
+    "34_side": null,
+    "35_wrist": [
+      0.42662477493286133,
+      0.5189221501350403,
+      0.6537887454032898,
+      0.9689270257949829
+    ],
+    "35_side": null,
+    "36_wrist": [
+      0.428835391998291,
+      0.5246723890304565,
+      0.6551757454872131,
+      0.9922702312469482
+    ],
+    "36_side": [
+      0.5148712992668152,
+      0.14021332561969757,
+      0.6250689625740051,
+      0.32374992966651917
+    ],
+    "37_wrist": [
+      0.42950543761253357,
+      0.5227317214012146,
+      0.6522700786590576,
+      0.9481642842292786
+    ],
+    "37_side": [
+      0.4920679032802582,
+      0.29545530676841736,
+      0.5930745601654053,
+      0.4580022394657135
+    ],
+    "38_wrist": [
+      0.4253802001476288,
+      0.5240414142608643,
+      0.6537688970565796,
+      0.9714205265045166
+    ],
+    "38_side": [
+      0.46854352951049805,
+      0.3666797876358032,
+      0.5757036209106445,
+      0.5254383683204651
+    ],
+    "39_wrist": [
+      0.42734575271606445,
+      0.5245471596717834,
+      0.6560287475585938,
+      0.9845497608184814
+    ],
+    "39_side": [
+      0.4676828384399414,
+      0.36485064029693604,
+      0.5718037486076355,
+      0.5133509635925293
+    ],
+    "40_wrist": [
+      0.42866840958595276,
+      0.5216377973556519,
+      0.6532022356987,
+      0.9452035427093506
+    ],
+    "40_side": [
+      0.4621303379535675,
+      0.40644532442092896,
+      0.5568894743919373,
+      0.5501356720924377
+    ],
+    "41_wrist": [
+      0.423896461725235,
+      0.49275755882263184,
+      0.6501755714416504,
+      0.9221107959747314
+    ],
+    "41_side": [
+      0.5083420872688293,
+      0.45606160163879395,
+      0.5755768418312073,
+      0.5498813986778259
+    ],
+    "42_wrist": [
+      0.4292674958705902,
+      0.5200671553611755,
+      0.654775857925415,
+      0.9506228566169739
+    ],
+    "42_side": [
+      0.4765911102294922,
+      0.2791575789451599,
+      0.5869624018669128,
+      0.4548943042755127
+    ],
+    "43_wrist": [
+      0.4286629259586334,
+      0.5300149321556091,
+      0.6525658965110779,
+      0.9458411931991577
+    ],
+    "43_side": [
+      0.5211610198020935,
+      0.27013450860977173,
+      0.671076238155365,
+      0.4955829977989197
+    ],
+    "44_wrist": [
+      0.42564377188682556,
+      0.5217427611351013,
+      0.6559073328971863,
+      0.9934103488922119
+    ],
+    "44_side": [
+      0.46718260645866394,
+      0.2639675736427307,
+      0.5826483964920044,
+      0.4216189980506897
+    ],
+    "45_wrist": [
+      0.4273887574672699,
+      0.5171664953231812,
+      0.6536892056465149,
+      0.9432194232940674
+    ],
+    "45_side": [
+      0.5156026482582092,
+      0.11019367724657059,
+      0.6230077147483826,
+      0.28530558943748474
+    ],
+    "46_wrist": [
+      0.4291490614414215,
+      0.5278645157814026,
+      0.6544862389564514,
+      0.9570476412773132
+    ],
+    "46_side": [
+      0.47213712334632874,
+      0.3734457194805145,
+      0.5851702690124512,
+      0.5128432512283325
+    ],
+    "47_wrist": [
+      0.43017926812171936,
+      0.5291708111763,
+      0.652897834777832,
+      0.943167507648468
+    ],
+    "47_side": [
+      0.6149255633354187,
+      0.3477446138858795,
+      0.7541313171386719,
+      0.554645836353302
+    ],
+    "48_wrist": [
+      0.429126113653183,
+      0.525902271270752,
+      0.6550769805908203,
+      0.9580567479133606
+    ],
+    "48_side": null,
+    "49_wrist": [
+      0.42884063720703125,
+      0.5317212343215942,
+      0.6531961560249329,
+      0.94630366563797
+    ],
+    "49_side": null,
+    "50_wrist": [
+      0.43126311898231506,
+      0.5813126564025879,
+      0.6470985412597656,
+      0.9802554249763489
+    ],
+    "50_side": null,
+    "51_wrist": [
+      0.43248406052589417,
+      0.5799126625061035,
+      0.6481980681419373,
+      0.9805693626403809
+    ],
+    "51_side": [
+      0.5291897654533386,
+      0.248526468873024,
+      0.6567900776863098,
+      0.4092952013015747
+    ],
+    "52_wrist": [
+      0.4318353235721588,
+      0.5835254788398743,
+      0.648984432220459,
+      0.9917382001876831
+    ],
+    "52_side": [
+      0.42197737097740173,
+      0.09522194415330887,
+      0.56085604429245,
+      0.31552451848983765
+    ],
+    "53_wrist": [
+      0.4321633279323578,
+      0.58861243724823,
+      0.6479784846305847,
+      0.9915744662284851
+    ],
+    "53_side": null,
+    "54_wrist": [
+      0.43046751618385315,
+      0.579007089138031,
+      0.6472949385643005,
+      0.9809309840202332
+    ],
+    "54_side": null,
+    "55_wrist": [
+      0.43244481086730957,
+      0.5895631313323975,
+      0.6466860175132751,
+      0.9843806624412537
+    ],
+    "55_side": null,
+    "56_wrist": [
+      0.43259501457214355,
+      0.5893978476524353,
+      0.6475018858909607,
+      0.984802782535553
+    ],
+    "56_side": null,
+    "57_wrist": [
+      0.431120365858078,
+      0.5683457851409912,
+      0.6482425928115845,
+      0.99326491355896
+    ],
+    "57_side": [
+      0.47330936789512634,
+      0.2361246794462204,
+      0.6635869145393372,
+      0.5425663590431213
+    ],
+    "58_wrist": [
+      0.4318648874759674,
+      0.5791842341423035,
+      0.6486902236938477,
+      0.9848470091819763
+    ],
+    "58_side": [
+      0.4198007583618164,
+      0.3019371032714844,
+      0.5291640162467957,
+      0.46320003271102905
+    ],
+    "59_wrist": [
+      0.43370404839515686,
+      0.5880957245826721,
+      0.6470751762390137,
+      0.9824831485748291
+    ],
+    "59_side": [
+      0.515470027923584,
+      0.0,
+      0.657597005367279,
+      0.23337113857269287
+    ],
+    "60_wrist": [
+      0.4315621554851532,
+      0.5844459533691406,
+      0.6475239992141724,
+      0.984778106212616
+    ],
+    "60_side": null,
+    "61_wrist": [
+      0.4324665069580078,
+      0.5897284746170044,
+      0.6469886898994446,
+      0.9844945073127747
+    ],
+    "61_side": null,
+    "62_wrist": [
+      0.4312489926815033,
+      0.588806688785553,
+      0.6472652554512024,
+      0.9858847856521606
+    ],
+    "62_side": [
+      0.44826817512512207,
+      0.0,
+      0.6289514899253845,
+      0.18746989965438843
+    ],
+    "63_wrist": [
+      0.43167558312416077,
+      0.5808761119842529,
+      0.6465749740600586,
+      0.981650173664093
+    ],
+    "63_side": [
+      0.488681823015213,
+      0.0,
+      0.5990866422653198,
+      0.19208116829395294
+    ],
+    "64_wrist": [
+      0.4296005666255951,
+      0.5615115165710449,
+      0.6480466723442078,
+      0.9593341946601868
+    ],
+    "64_side": [
+      0.47138091921806335,
+      0.09081872552633286,
+      0.5565502047538757,
+      0.2247498780488968
+    ],
+    "65_wrist": [
+      0.4327053129673004,
+      0.5757569074630737,
+      0.6461341381072998,
+      0.9798468351364136
+    ],
+    "65_side": null,
+    "66_wrist": [
+      0.4310217797756195,
+      0.5671176314353943,
+      0.647682249546051,
+      0.9627369046211243
+    ],
+    "66_side": null,
+    "67_wrist": [
+      0.4318650960922241,
+      0.5578885674476624,
+      0.6475957036018372,
+      0.9743519425392151
+    ],
+    "67_side": null,
+    "68_wrist": [
+      0.4312390387058258,
+      0.570715069770813,
+      0.6484717726707458,
+      0.9737715125083923
+    ],
+    "68_side": null,
+    "69_wrist": [
+      0.43160247802734375,
+      0.5730871558189392,
+      0.6465165019035339,
+      0.9755963087081909
+    ],
+    "69_side": null,
+    "70_wrist": [
+      0.43144717812538147,
+      0.5661610960960388,
+      0.6475629210472107,
+      0.9670900702476501
+    ],
+    "70_side": null,
+    "71_wrist": [
+      0.4312622547149658,
+      0.5718317627906799,
+      0.6468143463134766,
+      0.9731325507164001
+    ],
+    "71_side": null,
+    "72_wrist": [
+      0.4312199652194977,
+      0.5822998285293579,
+      0.6470608115196228,
+      0.979472279548645
+    ],
+    "72_side": [
+      0.9499528408050537,
+      0.2625618278980255,
+      1.0,
+      0.38100236654281616
+    ],
+    "73_wrist": [
+      0.43115052580833435,
+      0.5630192756652832,
+      0.648651659488678,
+      0.965695858001709
+    ],
+    "73_side": null,
+    "74_wrist": [
+      0.4320903718471527,
+      0.573602557182312,
+      0.6472699642181396,
+      0.9798404574394226
+    ],
+    "74_side": null,
+    "75_wrist": [
+      0.4307568371295929,
+      0.5660350322723389,
+      0.647476077079773,
+      0.9669100642204285
+    ],
+    "75_side": null,
+    "76_wrist": [
+      0.43241533637046814,
+      0.5915619134902954,
+      0.6458212733268738,
+      0.981390655040741
+    ],
+    "76_side": [
+      0.6205811500549316,
+      0.0,
+      0.7315341830253601,
+      0.20081603527069092
+    ],
+    "77_wrist": [
+      0.4314797818660736,
+      0.5795388221740723,
+      0.6460641026496887,
+      0.9793074131011963
+    ],
+    "77_side": [
+      0.5159894824028015,
+      0.07744146138429642,
+      0.6074668765068054,
+      0.2347785383462906
+    ],
+    "78_wrist": [
+      0.4297254979610443,
+      0.5627065300941467,
+      0.6489421725273132,
+      0.967743456363678
+    ],
+    "78_side": null,
+    "79_wrist": [
+      0.43633922934532166,
+      0.5606104731559753,
+      0.639380693435669,
+      0.9429041743278503
+    ],
+    "79_side": [
+      0.5010037422180176,
+      0.18972590565681458,
+      0.5882372260093689,
+      0.3319854438304901
+    ],
+    "80_wrist": [
+      0.4363642632961273,
+      0.5591821074485779,
+      0.6403489708900452,
+      0.9302632808685303
+    ],
+    "80_side": [
+      0.4546641409397125,
+      0.026518521830439568,
+      0.5442891716957092,
+      0.199245423078537
+    ],
+    "81_wrist": [
+      0.4370911121368408,
+      0.5663866996765137,
+      0.6423683762550354,
+      0.9486372470855713
+    ],
+    "81_side": null,
+    "82_wrist": [
+      0.43573713302612305,
+      0.5647108554840088,
+      0.6398723721504211,
+      0.958895206451416
+    ],
+    "82_side": [
+      0.36799025535583496,
+      0.2934010922908783,
+      0.4735445976257324,
+      0.43595752120018005
+    ],
+    "83_wrist": [
+      0.4372122287750244,
+      0.5422274470329285,
+      0.6379548907279968,
+      0.920124888420105
+    ],
+    "83_side": [
+      0.4163374900817871,
+      0.3698093593120575,
+      0.49043670296669006,
+      0.4648617208003998
+    ],
+    "84_wrist": [
+      0.43285927176475525,
+      0.5148963332176208,
+      0.6337825655937195,
+      0.8912186026573181
+    ],
+    "84_side": [
+      0.4463229179382324,
+      0.3269575536251068,
+      0.5101848244667053,
+      0.42287713289260864
+    ],
+    "85_wrist": [
+      0.43286117911338806,
+      0.5287709832191467,
+      0.6375889778137207,
+      0.9043217301368713
+    ],
+    "85_side": [
+      0.4516634941101074,
+      0.1405707150697708,
+      0.5232875943183899,
+      0.2620946764945984
+    ],
+    "86_wrist": [
+      0.4321078062057495,
+      0.501057505607605,
+      0.6337422728538513,
+      0.8719554543495178
+    ],
+    "86_side": [
+      0.4713573455810547,
+      0.2644343078136444,
+      0.5324171185493469,
+      0.3563138544559479
+    ],
+    "87_wrist": [
+      0.435023695230484,
+      0.5349014401435852,
+      0.6383585333824158,
+      0.9065173864364624
+    ],
+    "87_side": [
+      0.4567202627658844,
+      0.18255986273288727,
+      0.5304877161979675,
+      0.29838308691978455
+    ],
+    "88_wrist": [
+      0.4382340908050537,
+      0.549527645111084,
+      0.6400923728942871,
+      0.9311143159866333
+    ],
+    "88_side": [
+      0.4403696060180664,
+      0.029547346755862236,
+      0.5402023196220398,
+      0.2492896467447281
+    ],
+    "89_wrist": [
+      0.4334176778793335,
+      0.5278355479240417,
+      0.6380805373191833,
+      0.9055659174919128
+    ],
+    "89_side": [
+      0.43824395537376404,
+      0.27339985966682434,
+      0.5105348229408264,
+      0.38705089688301086
+    ],
+    "90_wrist": [
+      0.4370441436767578,
+      0.5675774812698364,
+      0.6404058337211609,
+      0.946479082107544
+    ],
+    "90_side": [
+      0.5299984812736511,
+      0.12141923606395721,
+      0.6420989632606506,
+      0.3076108396053314
+    ],
+    "91_wrist": [
+      0.4347574710845947,
+      0.5710645318031311,
+      0.6438021063804626,
+      0.9540508389472961
+    ],
+    "91_side": [
+      0.5408498644828796,
+      0.5982846617698669,
+      0.6256683468818665,
+      0.7212567925453186
+    ],
+    "92_wrist": [
+      0.43521714210510254,
+      0.5698627233505249,
+      0.6405351161956787,
+      0.9443972110748291
+    ],
+    "92_side": [
+      0.5647101998329163,
+      0.32120662927627563,
+      0.6533955931663513,
+      0.44549328088760376
+    ],
+    "93_wrist": [
+      0.4349079132080078,
+      0.5746561884880066,
+      0.6402445435523987,
+      0.9471908807754517
+    ],
+    "93_side": [
+      0.5979816913604736,
+      0.1967787891626358,
+      0.6863083243370056,
+      0.3341688811779022
+    ],
+    "94_wrist": [
+      0.4365938603878021,
+      0.5722931027412415,
+      0.6399836540222168,
+      0.9504749774932861
+    ],
+    "94_side": [
+      0.5038753151893616,
+      0.2603878080844879,
+      0.5797223448753357,
+      0.3866417706012726
+    ],
+    "95_wrist": [
+      0.43748512864112854,
+      0.5666084885597229,
+      0.6421258449554443,
+      0.957193911075592
+    ],
+    "95_side": [
+      0.4161961078643799,
+      0.1733202338218689,
+      0.5066218972206116,
+      0.2997033894062042
+    ],
+    "96_wrist": [
+      0.43682512640953064,
+      0.5618426203727722,
+      0.6423788666725159,
+      0.9516656398773193
+    ],
+    "96_side": [
+      0.40841934084892273,
+      0.41278788447380066,
+      0.503297746181488,
+      0.5386093258857727
+    ],
+    "97_wrist": [
+      0.43798041343688965,
+      0.5274045467376709,
+      0.6373339295387268,
+      0.8895089030265808
+    ],
+    "97_side": [
+      0.4576113224029541,
+      0.17707298696041107,
+      0.5407934188842773,
+      0.30991795659065247
+    ],
+    "98_wrist": [
+      0.436368465423584,
+      0.526064932346344,
+      0.6398553848266602,
+      0.8893073201179504
+    ],
+    "98_side": [
+      0.43601179122924805,
+      0.3777526915073395,
+      0.5147822499275208,
+      0.49479368329048157
+    ],
+    "99_wrist": [
+      0.43442273139953613,
+      0.5620400309562683,
+      0.6398745179176331,
+      0.9355438351631165
+    ],
+    "99_side": [
+      0.38973698019981384,
+      0.31316113471984863,
+      0.5141151547431946,
+      0.502416729927063
+    ],
+    "100_wrist": [
+      0.4354495108127594,
+      0.5624422430992126,
+      0.6391095519065857,
+      0.9293525218963623
+    ],
+    "100_side": [
+      0.3856790363788605,
+      0.3117871582508087,
+      0.5066874623298645,
+      0.5077521204948425
+    ],
+    "101_wrist": [
+      0.4340759217739105,
+      0.5381133556365967,
+      0.6429876685142517,
+      0.9967371821403503
+    ],
+    "101_side": [
+      0.3469063341617584,
+      0.33283883333206177,
+      0.44835519790649414,
+      0.48145943880081177
+    ],
+    "102_wrist": [
+      0.4331842362880707,
+      0.49138328433036804,
+      0.6374701857566833,
+      0.8565162420272827
+    ],
+    "102_side": [
+      0.4639033377170563,
+      0.14997054636478424,
+      0.5352649092674255,
+      0.2681380808353424
+    ],
+    "103_wrist": [
+      0.4361015260219574,
+      0.5214995741844177,
+      0.6388645768165588,
+      0.885074257850647
+    ],
+    "103_side": null,
+    "104_wrist": [
+      0.4353886544704437,
+      0.5356953740119934,
+      0.6401342749595642,
+      0.8920231461524963
+    ],
+    "104_side": [
+      0.9581716060638428,
+      0.2487661987543106,
+      1.0,
+      0.4168051481246948
+    ],
+    "105_wrist": [
+      0.437246710062027,
+      0.5398277044296265,
+      0.6417786478996277,
+      0.9004132151603699
+    ],
+    "105_side": [
+      0.45589885115623474,
+      0.14743632078170776,
+      0.5952373147010803,
+      0.36909088492393494
+    ],
+    "106_wrist": [
+      0.43613436818122864,
+      0.5247840285301208,
+      0.6409562230110168,
+      0.8877346515655518
+    ],
+    "106_side": [
+      0.8866866230964661,
+      0.24402284622192383,
+      0.9574346542358398,
+      0.3644055128097534
+    ],
+    "107_wrist": [
+      0.4364135265350342,
+      0.5326498746871948,
+      0.6406564116477966,
+      0.8954046964645386
+    ],
+    "107_side": null,
+    "108_wrist": [
+      0.43539634346961975,
+      0.5371882319450378,
+      0.6411392092704773,
+      0.899158775806427
+    ],
+    "108_side": null,
+    "109_wrist": [
+      0.43591222167015076,
+      0.5266489386558533,
+      0.6392843127250671,
+      0.8844212889671326
+    ],
+    "109_side": null,
+    "110_wrist": [
+      0.4343852996826172,
+      0.5284611582756042,
+      0.6391878128051758,
+      0.8929995894432068
+    ],
+    "110_side": null,
+    "111_wrist": [
+      0.4365474283695221,
+      0.5517404079437256,
+      0.6443333625793457,
+      0.9189280867576599
+    ],
+    "111_side": null,
+    "112_wrist": [
+      0.4371241629123688,
+      0.5606704950332642,
+      0.6447816491127014,
+      0.931914746761322
+    ],
+    "112_side": [
+      0.9583311080932617,
+      0.25960132479667664,
+      1.0,
+      0.37889212369918823
+    ],
+    "113_wrist": [
+      0.43598198890686035,
+      0.5500117540359497,
+      0.6437075138092041,
+      0.9291718602180481
+    ],
+    "113_side": [
+      0.9582125544548035,
+      0.25816163420677185,
+      1.0,
+      0.40058404207229614
+    ],
+    "114_wrist": [
+      0.43637609481811523,
+      0.5559340119361877,
+      0.6423551440238953,
+      0.9297398924827576
+    ],
+    "114_side": [
+      0.42728814482688904,
+      0.6449007987976074,
+      0.566828727722168,
+      0.8524819016456604
+    ],
+    "115_wrist": [
+      0.43563809990882874,
+      0.5564549565315247,
+      0.6415192484855652,
+      0.930585503578186
+    ],
+    "115_side": [
+      0.4788675308227539,
+      0.5291920900344849,
+      0.6828442215919495,
+      0.7984932661056519
+    ],
+    "116_wrist": [
+      0.43658193945884705,
+      0.5514951348304749,
+      0.6406194567680359,
+      0.9278136491775513
+    ],
+    "116_side": [
+      0.5454407334327698,
+      0.3117021918296814,
+      0.6786749958992004,
+      0.4920891225337982
+    ],
+    "117_wrist": [
+      0.4361623525619507,
+      0.5536770224571228,
+      0.6443360447883606,
+      0.9304060935974121
+    ],
+    "117_side": [
+      0.6108134388923645,
+      0.47301164269447327,
+      0.717255175113678,
+      0.6227633953094482
+    ],
+    "118_wrist": [
+      0.4372654855251312,
+      0.5562435984611511,
+      0.6407437920570374,
+      0.9311947226524353
+    ],
+    "118_side": [
+      0.5338649153709412,
+      0.5514007806777954,
+      0.6620187759399414,
+      0.7094604969024658
+    ],
+    "119_wrist": [
+      0.4373985826969147,
+      0.5575770139694214,
+      0.6414697170257568,
+      0.9218716621398926
+    ],
+    "119_side": null,
+    "120_wrist": [
+      0.43687549233436584,
+      0.5545055866241455,
+      0.6416583061218262,
+      0.9187813997268677
+    ],
+    "120_side": [
+      0.47033676505088806,
+      0.11987467110157013,
+      0.5987274050712585,
+      0.3131060004234314
+    ]
+  }
+}

@@ -12,7 +12,7 @@
 
 ---
 
-For this checkout’s SO-101 hackathon project, see the [DUPLO anomaly tester, dataset and main files](Tom/README.md).
+For this checkout’s SO-101 hackathon project, see the [DUPLO anomaly tester, dataset and main files](Tom/README.md). The [SO-101 student videos and anomaly pictures](examples/duplo_inspection/presentation/) and [robot training and deployment code](examples/duplo_inspection/) are available on this branch.
 
 ## Studio UI
 

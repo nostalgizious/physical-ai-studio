@@ -1,0 +1,13 @@
+# Install on Python 3.12 with "uv pip install --torch-backend cpu -r ...".
+# Physical AI Runtime provides InferenceModel, camera drivers and the SO-101 plugin.
+physicalai[realsense,so101]==0.4.0
+physicalai-so101-plugin==0.3.0
+openvino==2026.5.0
+torch==2.11.0
+pyarrow==26.0.1
+
+# Native student loading/sequence parity and W&B lookup during checkpoint preparation.
+rsl-rl-lib==5.4.0
+tensordict==0.15.3
+tensorboard==2.22.0
+wandb==0.31.3

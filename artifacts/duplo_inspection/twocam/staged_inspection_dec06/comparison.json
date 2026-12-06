@@ -1,0 +1,467 @@
+{
+  "recommended_sim_controller": {
+    "grasp": "camera XY and estimated square orientation",
+    "presentation": "two learned wrist-branch targets per grip",
+    "setdown": "trained RGB and joints support detector, descending 0/3/6 mm, fingertip-centred opening",
+    "pickup_residual_enabled": false,
+    "reference_inputs_at_inference": []
+  },
+  "wide_distillation": {
+    "checkpoint": 300,
+    "student_cases": 96,
+    "completed": 0,
+    "timeouts": 96,
+    "max_scheduled_views": 1,
+    "status": "Modal cancellation after update 321",
+    "cancel_signal_oslo": "2026-12-06T10:50:46+01:00",
+    "cancellation_source": "not identified in app logs",
+    "last_persisted_iteration": 300,
+    "modal": "https://modal.com/apps/nostalgizious/main/ap-vECyHuUTtph99vtpxZzTvE"
+  },
+  "matched_post_pickup": {
+    "cases": 48,
+    "initial_camera_and_lift_matched": true,
+    "xy_offset_mm_min_median_max": [
+      4.52028897222292,
+      15.894354445736933,
+      25.732194663853022
+    ],
+    "held_at_pickup": 29,
+    "physical_seconds_at_comparison": 13.76,
+    "checkpoint_200": {
+      "correct_airborne_now": 6,
+      "two_sides": 0,
+      "setdowns": 0,
+      "second_grasps": 0,
+      "complete": 0,
+      "drops": 25,
+      "wrong_grips": 1
+    },
+    "checkpoint_275": {
+      "correct_airborne_now": 7,
+      "two_sides": 0,
+      "setdowns": 0,
+      "second_grasps": 0,
+      "complete": 0,
+      "drops": 21,
+      "wrong_grips": 1
+    },
+    "staged": {
+      "correct_airborne_now": 28,
+      "two_sides": 28,
+      "setdowns": 0,
+      "second_grasps": 0,
+      "complete": 0,
+      "drops": 1,
+      "wrong_grips": 1
+    }
+  },
+  "setdown_train": {
+    "fixed": {
+      "seed": 671843,
+      "cases": 96,
+      "lifts_held_at_pickup": 71,
+      "after_two_presentations": {
+        "correct_airborne_now": 71,
+        "two_sides": 72,
+        "setdowns": 0,
+        "second_grasps": 0,
+        "complete": 0,
+        "drops": 1,
+        "wrong_grips": 3
+      },
+      "end": {
+        "correct_airborne_now": 13,
+        "two_sides": 69,
+        "setdowns": 7,
+        "second_grasps": 5,
+        "complete": 4,
+        "drops": 15,
+        "wrong_grips": 8
+      },
+      "supported_at_release": 56,
+      "opening_commands": 21,
+      "supported_opening_commands": 16,
+      "unsupported_opening_commands": 5,
+      "supported_held_closed": 40
+    },
+    "centered": {
+      "seed": 671843,
+      "cases": 96,
+      "lifts_held_at_pickup": 71,
+      "after_two_presentations": {
+        "correct_airborne_now": 71,
+        "two_sides": 72,
+        "setdowns": 0,
+        "second_grasps": 0,
+        "complete": 0,
+        "drops": 1,
+        "wrong_grips": 3
+      },
+      "end": {
+        "correct_airborne_now": 13,
+        "two_sides": 69,
+        "setdowns": 14,
+        "second_grasps": 11,
+        "complete": 11,
+        "drops": 9,
+        "wrong_grips": 8
+      },
+      "supported_at_release": 54,
+      "opening_commands": 24,
+      "supported_opening_commands": 16,
+      "unsupported_opening_commands": 8,
+      "supported_held_closed": 38
+    },
+    "threshold_0.99": {
+      "seed": 671843,
+      "cases": 96,
+      "lifts_held_at_pickup": 71,
+      "after_two_presentations": {
+        "correct_airborne_now": 71,
+        "two_sides": 72,
+        "setdowns": 0,
+        "second_grasps": 0,
+        "complete": 0,
+        "drops": 1,
+        "wrong_grips": 3
+      },
+      "end": {
+        "correct_airborne_now": 25,
+        "two_sides": 69,
+        "setdowns": 20,
+        "second_grasps": 16,
+        "complete": 16,
+        "drops": 19,
+        "wrong_grips": 7
+      },
+      "supported_at_release": 52,
+      "opening_commands": 39,
+      "supported_opening_commands": 26,
+      "unsupported_opening_commands": 13,
+      "supported_held_closed": 26
+    },
+    "threshold_selection": "Keep the calibrated detector. Threshold 0.99 raised full handoffs from 11 to 16 and drops from 9 to 19."
+  },
+  "setdown_final": {
+    "split": "eval",
+    "layout_indices": "setdown_holdout_indices.json",
+    "disjoint_from_earlier_paired_evaluations": true,
+    "fixed": {
+      "seed": 224891,
+      "cases": 48,
+      "lifts_held_at_pickup": 38,
+      "after_two_presentations": {
+        "correct_airborne_now": 37,
+        "two_sides": 38,
+        "setdowns": 0,
+        "second_grasps": 0,
+        "complete": 0,
+        "drops": 1,
+        "wrong_grips": 0
+      },
+      "end": {
+        "correct_airborne_now": 5,
+        "two_sides": 37,
+        "setdowns": 0,
+        "second_grasps": 0,
+        "complete": 0,
+        "drops": 10,
+        "wrong_grips": 1
+      },
+      "supported_at_release": 28,
+      "opening_commands": 8,
+      "supported_opening_commands": 5,
+      "unsupported_opening_commands": 3,
+      "supported_held_closed": 23
+    },
+    "centered": {
+      "seed": 224891,
+      "cases": 48,
+      "lifts_held_at_pickup": 38,
+      "after_two_presentations": {
+        "correct_airborne_now": 37,
+        "two_sides": 38,
+        "setdowns": 0,
+        "second_grasps": 0,
+        "complete": 0,
+        "drops": 1,
+        "wrong_grips": 0
+      },
+      "end": {
+        "correct_airborne_now": 5,
+        "two_sides": 37,
+        "setdowns": 3,
+        "second_grasps": 3,
+        "complete": 3,
+        "drops": 6,
+        "wrong_grips": 1
+      },
+      "supported_at_release": 28,
+      "opening_commands": 7,
+      "supported_opening_commands": 5,
+      "unsupported_opening_commands": 2,
+      "supported_held_closed": 23
+    }
+  },
+  "corrective_distillation": {
+    "source_iteration": 200,
+    "successful_teacher_recoveries": 283,
+    "starts": 384,
+    "recovery_decisions": 16359,
+    "validation_cases": 48,
+    "candidate_clean_lifts": 2,
+    "candidate_wrong_grips": 11,
+    "selected": "original",
+    "modal": "https://modal.com/apps/nostalgizious/main/ap-psT65jTlGiUt9fFbEsfwIx"
+  },
+  "pickup_ppo": {
+    "runner": "mjlab.rl.runner.MjlabOnPolicyRunner",
+    "algorithm": "rsl_rl.algorithms.ppo.PPO",
+    "physical_training_trials": 768,
+    "selection_on_validation": "residual",
+    "pickup_pairs": {
+      "validation": {
+        "baseline": {
+          "clean_lifts": 37,
+          "wrong_grips": 1
+        },
+        "candidate": {
+          "clean_lifts": 38,
+          "wrong_grips": 1
+        }
+      },
+      "test": {
+        "baseline": {
+          "clean_lifts": 31,
+          "wrong_grips": 1
+        },
+        "candidate": {
+          "clean_lifts": 31,
+          "wrong_grips": 1
+        }
+      }
+    },
+    "fresh_full_comparison": {
+      "baseline": {
+        "seed": 913627,
+        "cases": 48,
+        "lifts_held_at_pickup": 39,
+        "after_two_presentations": {
+          "correct_airborne_now": 39,
+          "two_sides": 39,
+          "setdowns": 0,
+          "second_grasps": 0,
+          "complete": 0,
+          "drops": 0,
+          "wrong_grips": 1
+        },
+        "end": {
+          "correct_airborne_now": 8,
+          "two_sides": 38,
+          "setdowns": 2,
+          "second_grasps": 2,
+          "complete": 2,
+          "drops": 9,
+          "wrong_grips": 4
+        },
+        "supported_at_release": 32,
+        "opening_commands": 12,
+        "supported_opening_commands": 8,
+        "unsupported_opening_commands": 4,
+        "supported_held_closed": 24
+      },
+      "candidate": {
+        "seed": 913627,
+        "cases": 48,
+        "lifts_held_at_pickup": 40,
+        "after_two_presentations": {
+          "correct_airborne_now": 40,
+          "two_sides": 40,
+          "setdowns": 0,
+          "second_grasps": 0,
+          "complete": 0,
+          "drops": 0,
+          "wrong_grips": 1
+        },
+        "end": {
+          "correct_airborne_now": 8,
+          "two_sides": 38,
+          "setdowns": 2,
+          "second_grasps": 2,
+          "complete": 2,
+          "drops": 10,
+          "wrong_grips": 4
+        },
+        "supported_at_release": 30,
+        "opening_commands": 11,
+        "supported_opening_commands": 8,
+        "unsupported_opening_commands": 3,
+        "supported_held_closed": 22
+      }
+    },
+    "modal": "https://modal.com/apps/nostalgizious/main/ap-xPfpCbUG53iVEWgdnSsXz2"
+  },
+  "recurrent_student_ppo": {
+    "source_iteration": 275,
+    "runner": "mjlab.rl.distill_ppo_runner.MjlabDistillPpoRunner",
+    "output_directory": "vision_student_wide_r2_ppo_from275_dec06",
+    "result": {
+      "status": "completed",
+      "recovery_gain_supported": false,
+      "validation_selected_ppo_candidate": "model_0.pt",
+      "selected": "artifacts/duplo_inspection/twocam/vision_student_rgb_noref_clock_wide_h100_r2/model_275.pt",
+      "report": "artifacts/duplo_inspection/twocam/vision_student_wide_r2_ppo_from275_dec06/test/recovery_eval_final_seed982451.json",
+      "test_profiles": {
+        "nominal": {
+          "baseline": {
+            "cases": 16,
+            "early_acquisition_rate": 0.0,
+            "full_task_success_rate": 0.0,
+            "wrong_grip_rate": 0.0,
+            "mean_inspected_faces": 1.0
+          },
+          "candidate": {
+            "cases": 16,
+            "early_acquisition_rate": 0.0,
+            "full_task_success_rate": 0.0,
+            "wrong_grip_rate": 0.0,
+            "mean_inspected_faces": 1.0
+          }
+        },
+        "offset": {
+          "baseline": {
+            "cases": 16,
+            "early_acquisition_rate": 0.0,
+            "full_task_success_rate": 0.0,
+            "wrong_grip_rate": 0.0625,
+            "mean_inspected_faces": 1.0
+          },
+          "candidate": {
+            "cases": 16,
+            "early_acquisition_rate": 0.0,
+            "full_task_success_rate": 0.0,
+            "wrong_grip_rate": 0.0625,
+            "mean_inspected_faces": 1.0
+          }
+        }
+      },
+      "offset_recovery": {
+        "cases": 16,
+        "wins": 0,
+        "losses": 0,
+        "rate_delta": 0.0,
+        "one_sided_p": 1.0,
+        "metric": "recovered"
+      }
+    },
+    "modal": "https://modal.com/apps/nostalgizious/main/ap-xpNyaZFDDg17vYXP6osedy"
+  },
+  "recorded_camera": [
+    {
+      "assumed_height_mm": 19.2,
+      "marked_regions": 7,
+      "episodes": [
+        10,
+        13,
+        15,
+        19
+      ],
+      "simulated_prior_offsets": 56,
+      "offset_mm": 20.0,
+      "inside_before": 13,
+      "inside_after": 31,
+      "closer_to_center": 40
+    },
+    {
+      "assumed_height_mm": 32.0,
+      "marked_regions": 7,
+      "episodes": [
+        10,
+        13,
+        15,
+        19
+      ],
+      "simulated_prior_offsets": 56,
+      "offset_mm": 20.0,
+      "inside_before": 9,
+      "inside_after": 23,
+      "closer_to_center": 29
+    }
+  ],
+  "recorded_handoffs": {
+    "recorded_episodes": 20,
+    "handoff_assumption": "The last recorded frame of each hover is treated as the inspection handoff.",
+    "inside_map": 20,
+    "pickup_plans": 15,
+    "direct_plans_in_configured_limits": 0,
+    "rig_calibration_verified": false,
+    "bounded_static_ik": {
+      "criterion": "Both fingertip centres within 2 mm at all four pickup waypoints. Static feasibility only.",
+      "matching_pickups": 1,
+      "minimum_hover_mm": 35.0,
+      "matching_pickups_at_minimum_hover": 7
+    },
+    "planned_joint_violations": {
+      "shoulder_lift": 15,
+      "wrist_flex": 6,
+      "wrist_roll": 5
+    },
+    "median_bounded_worst_tip_error_mm": 35.248287417332605
+  },
+  "inspection_replay": {
+    "file": "inspection_replay.mp4",
+    "success_clip": "10250",
+    "held_closed_clip": "80",
+    "seconds": 39.6,
+    "replay_cases_with_different_pickup_outcome": 1
+  },
+  "controller_artifacts_sha256": {
+    "visual_pickup_probe_dec06/handoff_localizer.ts": "df399bbc4eafcfc3f74314053397f5cd444dd53fcecff9acb979f0fb373db11a",
+    "staged_inspection_dec06/jaw_orientation.ts": "d44b55bd66bfcc0581fd9f7e83b156612690872d184489c9f482e13857a15f27",
+    "staged_inspection_dec06/view_goals.npy": "5349636549491d2163a987bf66a1c6d4072feef8f20b585580a8bde3fed92d6e",
+    "staged_inspection_dec06/placement_goals.npy": "10407915b53093f05e04deee7b0a387335c89ca512e8d881065bdcd4b136dd9f",
+    "staged_inspection_dec06/placement_gate.ts": "cc6a8f30924f9a8ee1c564afb96cb2332165de6949744e9a7f6eb8b868250f01"
+  },
+  "studio_runtime": {
+    "packages": "studio_openvino",
+    "versions": {
+      "physicalai": "0.4.0",
+      "openvino": "2026.5.0",
+      "torch": "2.11.0+cpu"
+    },
+    "device": "Intel Core Ultra 5 225H CPU",
+    "matched_placement_decisions": 116,
+    "recorded_handoffs": 20,
+    "maximum_recorded_target_difference_mm": 3.839941346661803e-05,
+    "head_max_absolute_error": {
+      "xy": 2.421438694000244e-08,
+      "yaw": 1.519918441772461e-06,
+      "support": 0.0
+    },
+    "studio_runtime_only_ms": {
+      "xy": {
+        "count": 20,
+        "mean_ms": 2.562505348760169,
+        "p50_ms": 2.564504509791732,
+        "p95_ms": 5.632317758863792,
+        "max_ms": 5.646107019856572
+      },
+      "yaw": {
+        "count": 20,
+        "mean_ms": 1.7237909531104378,
+        "p50_ms": 1.1015490017598495,
+        "p95_ms": 5.200823248014785,
+        "max_ms": 5.624281009659171
+      },
+      "support": {
+        "count": 20,
+        "mean_ms": 0.8609941462054849,
+        "p50_ms": 0.2026799920713529,
+        "p95_ms": 4.041870649962222,
+        "max_ms": 6.214513996383175
+      }
+    }
+  },
+  "modal_volume_weights": "duplo-artifacts/duplo_inspection/twocam/staged_inspection_dec06"
+}

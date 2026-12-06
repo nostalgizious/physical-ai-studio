@@ -1,0 +1,44 @@
+{
+  "versions": {
+    "physicalai": "0.4.0",
+    "openvino": "2026.5.0",
+    "torch": "2.11.0+cpu"
+  },
+  "device": "CPU",
+  "recording": "cad4bf20-4cae-440b-bf9c-4e9f39db9d5c.zip",
+  "records": 20,
+  "support_true_false": [
+    49,
+    67
+  ],
+  "head_max_absolute_error": {
+    "xy": 2.421438694000244e-08,
+    "yaw": 1.519918441772461e-06,
+    "support": 0.0
+  },
+  "studio_runtime_only_ms": {
+    "xy": {
+      "count": 20,
+      "mean_ms": 2.562505348760169,
+      "p50_ms": 2.564504509791732,
+      "p95_ms": 5.632317758863792,
+      "max_ms": 5.646107019856572
+    },
+    "yaw": {
+      "count": 20,
+      "mean_ms": 1.7237909531104378,
+      "p50_ms": 1.1015490017598495,
+      "p95_ms": 5.200823248014785,
+      "max_ms": 5.624281009659171
+    },
+    "support": {
+      "count": 20,
+      "mean_ms": 0.8609941462054849,
+      "p50_ms": 0.2026799920713529,
+      "p95_ms": 4.041870649962222,
+      "max_ms": 6.214513996383175
+    }
+  },
+  "support_capture_sha256": "ecf6b11a5b24e4ef4fa9c4a1f5f0b379bc51853e0fac2f62964807f2847a271b",
+  "recorded_gate_velocity_assumption": "Zero velocity at hover endpoint. Simulated placement samples use measured velocities."
+}

@@ -1,0 +1,40 @@
+{
+  "policy": {
+    "name": "duplo_xy"
+  },
+  "model": {
+    "runner": {
+      "type": "single_pass"
+    },
+    "artifacts": {
+      "model": "model.xml"
+    }
+  },
+  "metadata": {
+    "created_by": "twocam_staged_openvino.py"
+  },
+  "duplo_perception": {
+    "source_sha256": "df399bbc4eafcfc3f74314053397f5cd444dd53fcecff9acb979f0fb373db11a",
+    "inputs": {
+      "heightmap": {
+        "shape": [
+          1,
+          6,
+          64,
+          64
+        ],
+        "dtype": "torch.uint8"
+      },
+      "tip_xy_relative_to_plate_m": {
+        "shape": [
+          1,
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "output": "offset_xy_m"
+  },
+  "format": "policy_package",
+  "version": "1.0"
+}

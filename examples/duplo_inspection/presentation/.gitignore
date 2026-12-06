@@ -1,0 +1,5 @@
+# The presentation media in this folder are intended for publication.
+!*.mp4
+!*.png
+!*.jpg
+!*.jpeg

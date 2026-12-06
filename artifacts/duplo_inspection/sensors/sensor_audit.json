@@ -1,0 +1,374 @@
+{
+  "source_scene_sha256": "7ab104f00c87209ccc73598ca275caa99cf8fd5756f02156c5b3b97004c1d445",
+  "depth_shape": [
+    6,
+    2,
+    48,
+    64
+  ],
+  "wrist_shape": [
+    6,
+    64,
+    64,
+    3
+  ],
+  "feature_dim": 272,
+  "capture_seconds_per_pose": 0.007833982667458864,
+  "profiles": {
+    "clean": {
+      "phases": [
+        "pregrasp",
+        "lift_0",
+        "view_top",
+        "view_underside",
+        "view_positive_x",
+        "handoff"
+      ],
+      "wrist_confidence": [
+        0.5184113383293152,
+        0.5458304286003113,
+        0.7078103423118591,
+        0.8088011145591736,
+        0.49693894386291504,
+        0.6111506223678589
+      ],
+      "wrist_mask_pixels": [
+        262,
+        626,
+        546,
+        491,
+        632,
+        627
+      ],
+      "valid_depth_fraction": [
+        [
+          0.73046875,
+          0.7496744990348816
+        ],
+        [
+          0.7418619990348816,
+          0.7529296875
+        ],
+        [
+          0.7506510615348816,
+          0.7395833134651184
+        ],
+        [
+          0.7255859375,
+          0.7662760615348816
+        ],
+        [
+          0.693359375,
+          0.7223307490348816
+        ],
+        [
+          0.7486979365348816,
+          0.7386067509651184
+        ]
+      ],
+      "usable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "features_finite": true
+    },
+    "reflection": {
+      "phases": [
+        "pregrasp",
+        "lift_0",
+        "view_top",
+        "view_underside",
+        "view_positive_x",
+        "handoff"
+      ],
+      "wrist_confidence": [
+        0.42389199137687683,
+        0.5506150126457214,
+        0.5727697610855103,
+        0.7800542712211609,
+        0.48706719279289246,
+        0.6987354159355164
+      ],
+      "wrist_mask_pixels": [
+        253,
+        625,
+        606,
+        484,
+        632,
+        568
+      ],
+      "valid_depth_fraction": [
+        [
+          0.6617838740348816,
+          0.6767578125
+        ],
+        [
+          0.66796875,
+          0.6764323115348816
+        ],
+        [
+          0.6751301884651184,
+          0.6627604365348816
+        ],
+        [
+          0.654296875,
+          0.6875
+        ],
+        [
+          0.6266276240348816,
+          0.642578125
+        ],
+        [
+          0.6575520634651184,
+          0.6569010615348816
+        ]
+      ],
+      "usable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "features_finite": true
+    },
+    "severe": {
+      "phases": [
+        "pregrasp",
+        "lift_0",
+        "view_top",
+        "view_underside",
+        "view_positive_x",
+        "handoff"
+      ],
+      "wrist_confidence": [
+        0.4231226444244385,
+        0.5855480432510376,
+        0.47683435678482056,
+        0.0,
+        0.4556749761104584,
+        0.0
+      ],
+      "wrist_mask_pixels": [
+        228,
+        655,
+        601,
+        0,
+        643,
+        0
+      ],
+      "valid_depth_fraction": [
+        [
+          0.4967447817325592,
+          0.5179036259651184
+        ],
+        [
+          0.5179036259651184,
+          0.4964192807674408
+        ],
+        [
+          0.5130208134651184,
+          0.5113932490348816
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.4664713442325592,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "usable": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "features_finite": true
+    },
+    "blackout": {
+      "phases": [
+        "pregrasp",
+        "lift_0",
+        "view_top",
+        "view_underside",
+        "view_positive_x",
+        "handoff"
+      ],
+      "wrist_confidence": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wrist_mask_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "valid_depth_fraction": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "usable": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "features_finite": true
+    }
+  },
+  "calibration_at_handoff": {
+    "inspection": {
+      "position_world_m": [
+        0.34,
+        -0.24,
+        0.215
+      ],
+      "rotation_world_from_camera": [
+        [
+          0.9161573349021892,
+          -0.13023334074714293,
+          0.3790712527517178
+        ],
+        [
+          0.4008188340197079,
+          0.2976762074220409,
+          -0.8664485777182118
+        ],
+        [
+          2.7755575615628914e-17,
+          0.9457421173304428,
+          0.32491821664432935
+        ]
+      ],
+      "intrinsics_fx_fy_cx_cy": [
+        57.941125496954285,
+        57.941125496954285,
+        31.5,
+        23.5
+      ],
+      "optical_axes": "MuJoCo +X right, +Y up, -Z forward; image +Y down"
+    },
+    "depth_aux": {
+      "position_world_m": [
+        0.11,
+        -0.26,
+        0.23
+      ],
+      "rotation_world_from_camera": [
+        [
+          0.9012524245079135,
+          0.1722680696866694,
+          -0.3975773880454424
+        ],
+        [
+          -0.4332944349038047,
+          0.35831758491169496,
+          -0.8269609670501036
+        ],
+        [
+          -2.7755575615628914e-17,
+          0.9175686462109954,
+          0.39757738805234
+        ]
+      ],
+      "intrinsics_fx_fy_cx_cy": [
+        57.941125496954285,
+        57.941125496954285,
+        31.5,
+        23.5
+      ],
+      "optical_axes": "MuJoCo +X right, +Y up, -Z forward; image +Y down"
+    },
+    "wrist_rgb": {
+      "position_world_m": [
+        0.2683481800084493,
+        -0.006943544759505391,
+        0.2039825003612115
+      ],
+      "rotation_world_from_camera": [
+        [
+          -0.0668533067171263,
+          0.9117092588928812,
+          0.4053601640886518
+        ],
+        [
+          -0.9976155558230642,
+          -0.05409866599766133,
+          -0.04285483773288387
+        ],
+        [
+          -0.017141708223633034,
+          -0.4072585930170981,
+          0.9131520137703848
+        ]
+      ],
+      "intrinsics_fx_fy_cx_cy": [
+        50.22993846775969,
+        50.22993846775969,
+        31.5,
+        31.5
+      ],
+      "optical_axes": "MuJoCo +X right, +Y up, -Z forward; image +Y down"
+    }
+  },
+  "encoder_inputs": [
+    "two raw metric depth images",
+    "one wrist RGB image"
+  ],
+  "depth_cameras_world_right_negative_y": true,
+  "table_plane_depth_check_at_handoff": {
+    "inspection": {
+      "median_error_m": 0.002862450390893223,
+      "max_error_m": 0.0031610766443545546
+    },
+    "depth_aux": {
+      "median_error_m": 0.002488685940623958,
+      "max_error_m": 0.0027218422171711443
+    }
+  },
+  "wrist_color_calibration": "red plastic; yellow/orange arm excluded; other colors require revalidation"
+}

@@ -1,0 +1,23 @@
+{
+  "checkpoint": "artifacts/duplo_inspection/twocam/vision_student_wide_r2_ppo_from275_dec06/selected_student.pt",
+  "checkpoint_sha256": "ced00608020191f1dfbefe8f65bda35eb17d0e41ea92bf771c23a4cdbc216c37",
+  "seed": 982451,
+  "case": 6,
+  "decisions": 150,
+  "simulation_seconds": 12.0,
+  "controller": "vision_student",
+  "scene": "artifacts/duplo_inspection/twocam/plate_scene.xml",
+  "references": "artifacts/duplo_inspection/twocam/bank_wide/references.npz",
+  "cameras": [
+    "cam_high",
+    "cam_low",
+    "wrist_rgb"
+  ],
+  "events": {
+    "first_pinch": null,
+    "first_lift": null,
+    "complete": false,
+    "wrong_grip": false,
+    "truncated": false
+  }
+}

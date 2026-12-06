@@ -1,0 +1,32 @@
+{
+  "calibration_verified": false,
+  "arm": {
+    "port": "/dev/serial/by-id/REPLACE_WITH_THIS_SO101",
+    "baudrate": 1000000,
+    "motor_calibration": "REPLACE_WITH_THIS_ARMS_STUDIO_CALIBRATION.json"
+  },
+  "cameras": {
+    "top": {"type": "realsense", "serial_number": null, "width": 1920, "height": 1080, "fps": 30},
+    "side": {"type": "realsense", "serial_number": null, "width": 1920, "height": 1080, "fps": 30},
+    "wrist": {"type": "uvc", "device": null, "backend": "v4l2", "width": 1920, "height": 1080, "fps": 30}
+  },
+  "joint_calibration": {
+    "shoulder_pan": {"normalized_points": [null, null], "radian_points": [null, null], "safe_rad": [null, null], "max_velocity_rad_s": null},
+    "shoulder_lift": {"normalized_points": [null, null], "radian_points": [null, null], "safe_rad": [null, null], "max_velocity_rad_s": null},
+    "elbow_flex": {"normalized_points": [null, null], "radian_points": [null, null], "safe_rad": [null, null], "max_velocity_rad_s": null},
+    "wrist_flex": {"normalized_points": [null, null], "radian_points": [null, null], "safe_rad": [null, null], "max_velocity_rad_s": null},
+    "wrist_roll": {"normalized_points": [null, null], "radian_points": [null, null], "safe_rad": [null, null], "max_velocity_rad_s": null},
+    "gripper": {"normalized_points": [null, null], "radian_points": [null, null], "safe_rad": [null, null], "max_velocity_rad_s": null}
+  },
+  "timing": {
+    "max_frame_age_s": 0.15,
+    "max_camera_skew_s": 0.05,
+    "max_joint_age_s": 0.05,
+    "max_joint_camera_skew_s": 0.15,
+    "policy_timeout_s": 0.24,
+    "max_servo_gap_s": 0.05,
+    "max_tracking_error_rad": 0.25,
+    "startup_timeout_s": 8.0,
+    "camera_read_timeout_s": 0.15
+  }
+}

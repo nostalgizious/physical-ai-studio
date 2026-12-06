@@ -1,0 +1,297 @@
+<mujoco model="so101_six_duplo_orange_plate">
+  <compiler angle="radian" />
+  <option timestep="0.005" impratio="10" integrator="implicitfast" cone="elliptic" iterations="10" ls_iterations="20" />
+  <visual>
+    <scale forcewidth="0.02" contactwidth="0.1" contactheight="0.05" camera="0.2" framelength="0.75" framewidth="0.025" />
+    <global offwidth="1024" offheight="768" />
+  </visual>
+  <default>
+    <mesh maxhullvert="128" />
+    <default class="so101">
+      <joint armature="0.005" damping="1" frictionloss="0.1" />
+      <position kp="50" kv="0" />
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" />
+      </default>
+      <default class="collision">
+        <geom group="3" />
+      </default>
+      <default class="collision_gripper">
+        <geom condim="6" group="3" priority="1" friction="1 0.005 0.0005" solref="0.01" rgba="1 0 0 1" />
+      </default>
+      <default class="collision_gripper_mesh">
+        <geom condim="6" group="4" priority="1" friction="1 0.005 0.0005" solref="0.01" rgba="1 0 0 1" />
+      </default>
+    </default>
+    <default class="sts3215">
+      <joint armature="0.028" damping="0.6" frictionloss="0.052" />
+      <geom contype="0" conaffinity="0" />
+      <position forcerange="-2.94 2.94" kp="998.22" kv="2.731" />
+    </default>
+    <default class="backlash">
+      <joint range="-0.0087267 0.0087267" armature="0.01" damping="0.01" limited="true" />
+    </default>
+  </default>
+  <asset>
+    <material name="base_motor_holder_so101_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="base_so101_v2_material" rgba="1 0.82 0.12 1" />
+    <material name="sts3215_03a_v1_material" rgba="0.1 0.1 0.1 1" />
+    <material name="waveshare_mounting_plate_so101_v2_material" rgba="1 0.82 0.12 1" />
+    <material name="motor_holder_so101_base_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="rotation_pitch_so101_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="upper_arm_so101_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="under_arm_so101_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="motor_holder_so101_wrist_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="sts3215_03a_no_horn_v1_material" rgba="0.1 0.1 0.1 1" />
+    <material name="wrist_roll_pitch_so101_v2_material" rgba="1 0.82 0.12 1" />
+    <material name="wrist_roll_follower_so101_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="moving_jaw_so101_v1_material" rgba="1 0.82 0.12 1" />
+    <mesh name="waveshare_mounting_plate_so101_v2" file="../rollouts/assets/waveshare_mounting_plate_so101_v2.stl" />
+    <mesh name="sts3215_03a_v1" file="../rollouts/assets/sts3215_03a_v1.stl" />
+    <mesh name="motor_holder_so101_base_v1" file="../rollouts/assets/motor_holder_so101_base_v1.stl" />
+    <mesh name="wrist_roll_follower_so101_v1" file="../rollouts/assets/wrist_roll_follower_so101_v1.stl" />
+    <mesh name="moving_jaw_so101_v1" file="../rollouts/assets/moving_jaw_so101_v1.stl" />
+    <mesh name="base_motor_holder_so101_v1" file="../rollouts/assets/base_motor_holder_so101_v1.stl" />
+    <mesh name="upper_arm_so101_v1" file="../rollouts/assets/upper_arm_so101_v1.stl" />
+    <mesh name="wrist_roll_pitch_so101_v2" file="../rollouts/assets/wrist_roll_pitch_so101_v2.stl" />
+    <mesh name="under_arm_so101_v1" file="../rollouts/assets/under_arm_so101_v1.stl" />
+    <mesh name="rotation_pitch_so101_v1" file="../rollouts/assets/rotation_pitch_so101_v1.stl" />
+    <mesh name="motor_holder_so101_wrist_v1" file="../rollouts/assets/motor_holder_so101_wrist_v1.stl" />
+    <mesh name="sts3215_03a_no_horn_v1" file="../rollouts/assets/sts3215_03a_no_horn_v1.stl" />
+    <mesh name="base_so101_v2" file="../rollouts/assets/base_so101_v2.stl" />
+    <mesh name="duplo_3437" file="../../../examples/duplo_inspection/assets/duplo_3437.obj" />
+    <material name="plate_orange" rgba="1 0.285 0.025 1" specular="1" shininess="0.65" />
+    <mesh name="plate_lip_0" vertex="0.069 0 -0.002 0.075 0 -0.002 0.075 0 0.006 0.069 0 0 0.0637476877 0.0264051568 -0.002 0.0692909649 0.0287012574 -0.002 0.0692909649 0.0287012574 0.006 0.0637476877 0.0264051568 0" />
+    <mesh name="plate_lip_1" vertex="0.0637476877 0.0264051568 -0.002 0.0692909649 0.0287012574 -0.002 0.0692909649 0.0287012574 0.006 0.0637476877 0.0264051568 0 0.0487903679 0.0487903679 -0.002 0.0530330086 0.0530330086 -0.002 0.0530330086 0.0530330086 0.006 0.0487903679 0.0487903679 0" />
+    <mesh name="plate_lip_2" vertex="0.0487903679 0.0487903679 -0.002 0.0530330086 0.0530330086 -0.002 0.0530330086 0.0530330086 0.006 0.0487903679 0.0487903679 0 0.0264051568 0.0637476877 -0.002 0.0287012574 0.0692909649 -0.002 0.0287012574 0.0692909649 0.006 0.0264051568 0.0637476877 0" />
+    <mesh name="plate_lip_3" vertex="0.0264051568 0.0637476877 -0.002 0.0287012574 0.0692909649 -0.002 0.0287012574 0.0692909649 0.006 0.0264051568 0.0637476877 0 4.22503146e-18 0.069 -0.002 4.5924255e-18 0.075 -0.002 4.5924255e-18 0.075 0.006 4.22503146e-18 0.069 0" />
+    <mesh name="plate_lip_4" vertex="4.22503146e-18 0.069 -0.002 4.5924255e-18 0.075 -0.002 4.5924255e-18 0.075 0.006 4.22503146e-18 0.069 0 -0.0264051568 0.0637476877 -0.002 -0.0287012574 0.0692909649 -0.002 -0.0287012574 0.0692909649 0.006 -0.0264051568 0.0637476877 0" />
+    <mesh name="plate_lip_5" vertex="-0.0264051568 0.0637476877 -0.002 -0.0287012574 0.0692909649 -0.002 -0.0287012574 0.0692909649 0.006 -0.0264051568 0.0637476877 0 -0.0487903679 0.0487903679 -0.002 -0.0530330086 0.0530330086 -0.002 -0.0530330086 0.0530330086 0.006 -0.0487903679 0.0487903679 0" />
+    <mesh name="plate_lip_6" vertex="-0.0487903679 0.0487903679 -0.002 -0.0530330086 0.0530330086 -0.002 -0.0530330086 0.0530330086 0.006 -0.0487903679 0.0487903679 0 -0.0637476877 0.0264051568 -0.002 -0.0692909649 0.0287012574 -0.002 -0.0692909649 0.0287012574 0.006 -0.0637476877 0.0264051568 0" />
+    <mesh name="plate_lip_7" vertex="-0.0637476877 0.0264051568 -0.002 -0.0692909649 0.0287012574 -0.002 -0.0692909649 0.0287012574 0.006 -0.0637476877 0.0264051568 0 -0.069 8.45006291e-18 -0.002 -0.075 9.18485099e-18 -0.002 -0.075 9.18485099e-18 0.006 -0.069 8.45006291e-18 0" />
+    <mesh name="plate_lip_8" vertex="-0.069 8.45006291e-18 -0.002 -0.075 9.18485099e-18 -0.002 -0.075 9.18485099e-18 0.006 -0.069 8.45006291e-18 0 -0.0637476877 -0.0264051568 -0.002 -0.0692909649 -0.0287012574 -0.002 -0.0692909649 -0.0287012574 0.006 -0.0637476877 -0.0264051568 0" />
+    <mesh name="plate_lip_9" vertex="-0.0637476877 -0.0264051568 -0.002 -0.0692909649 -0.0287012574 -0.002 -0.0692909649 -0.0287012574 0.006 -0.0637476877 -0.0264051568 0 -0.0487903679 -0.0487903679 -0.002 -0.0530330086 -0.0530330086 -0.002 -0.0530330086 -0.0530330086 0.006 -0.0487903679 -0.0487903679 0" />
+    <mesh name="plate_lip_10" vertex="-0.0487903679 -0.0487903679 -0.002 -0.0530330086 -0.0530330086 -0.002 -0.0530330086 -0.0530330086 0.006 -0.0487903679 -0.0487903679 0 -0.0264051568 -0.0637476877 -0.002 -0.0287012574 -0.0692909649 -0.002 -0.0287012574 -0.0692909649 0.006 -0.0264051568 -0.0637476877 0" />
+    <mesh name="plate_lip_11" vertex="-0.0264051568 -0.0637476877 -0.002 -0.0287012574 -0.0692909649 -0.002 -0.0287012574 -0.0692909649 0.006 -0.0264051568 -0.0637476877 0 -1.26750944e-17 -0.069 -0.002 -1.37772765e-17 -0.075 -0.002 -1.37772765e-17 -0.075 0.006 -1.26750944e-17 -0.069 0" />
+    <mesh name="plate_lip_12" vertex="-1.26750944e-17 -0.069 -0.002 -1.37772765e-17 -0.075 -0.002 -1.37772765e-17 -0.075 0.006 -1.26750944e-17 -0.069 0 0.0264051568 -0.0637476877 -0.002 0.0287012574 -0.0692909649 -0.002 0.0287012574 -0.0692909649 0.006 0.0264051568 -0.0637476877 0" />
+    <mesh name="plate_lip_13" vertex="0.0264051568 -0.0637476877 -0.002 0.0287012574 -0.0692909649 -0.002 0.0287012574 -0.0692909649 0.006 0.0264051568 -0.0637476877 0 0.0487903679 -0.0487903679 -0.002 0.0530330086 -0.0530330086 -0.002 0.0530330086 -0.0530330086 0.006 0.0487903679 -0.0487903679 0" />
+    <mesh name="plate_lip_14" vertex="0.0487903679 -0.0487903679 -0.002 0.0530330086 -0.0530330086 -0.002 0.0530330086 -0.0530330086 0.006 0.0487903679 -0.0487903679 0 0.0637476877 -0.0264051568 -0.002 0.0692909649 -0.0287012574 -0.002 0.0692909649 -0.0287012574 0.006 0.0637476877 -0.0264051568 0" />
+    <mesh name="plate_lip_15" vertex="0.0637476877 -0.0264051568 -0.002 0.0692909649 -0.0287012574 -0.002 0.0692909649 -0.0287012574 0.006 0.0637476877 -0.0264051568 0 0.069 -1.69001258e-17 -0.002 0.075 -1.8369702e-17 -0.002 0.075 -1.8369702e-17 0.006 0.069 -1.69001258e-17 0" />
+    <material name="duplo_plastic_0" rgba="0.3 0.68 0.92 1" specular="0.85" shininess="0.42" />
+    <material name="duplo_plastic_1" rgba="0.82 0.1 0.07 1" specular="0.85" shininess="0.42" />
+    <material name="duplo_plastic_2" rgba="0.82 0.1 0.07 1" specular="0.85" shininess="0.42" />
+    <material name="duplo_plastic_3" rgba="0.94 0.94 0.91 1" specular="0.85" shininess="0.42" />
+    <material name="duplo_plastic_4" rgba="0.82 0.1 0.07 1" specular="0.85" shininess="0.42" />
+    <material name="duplo_plastic_5" rgba="1 0.78 0.04 1" specular="0.85" shininess="0.42" />
+  </asset>
+  <worldbody>
+    <body name="base" childclass="so101">
+      <inertial pos="0.0137179 -5.19711e-05 0.0334843" quat="0.420519 0.558763 0.57198 0.428704" mass="0.147" diaginertia="0.000136127 0.000131807 0.000113233" />
+      <geom class="visual" pos="-0.006365 -9.9e-05 -0.0024" quat="0.5 0.5 0.5 0.5" material="base_motor_holder_so101_v1_material" mesh="base_motor_holder_so101_v1" />
+      <geom class="visual" pos="-0.006365 0 -0.0024" quat="0.5 0.5 0.5 0.5" material="base_so101_v2_material" mesh="base_so101_v2" />
+      <geom class="visual" pos="0.0263353 0 0.0437" quat="1 0 0 0" material="sts3215_03a_v1_material" mesh="sts3215_03a_v1" />
+      <geom class="visual" pos="-0.0309827 -0.000199 0.0474" quat="0.5 0.5 0.5 0.5" material="waveshare_mounting_plate_so101_v2_material" mesh="waveshare_mounting_plate_so101_v2" />
+      <site name="baseframe" group="3" />
+      <body name="shoulder" pos="0.0388353 0 0.0624" quat="0 0 -1 0">
+        <inertial pos="-0.0307604 -1.7e-05 -0.0252713" quat="0.999865 0.00149568 0.0097084 0.0132043" mass="0.100006" diaginertia="8.37836e-05 8.10388e-05 2.39552e-05" />
+        <joint name="shoulder_pan" class="sts3215" range="-1.91986 1.91986" />
+        <geom class="visual" pos="-0.030399 0.000422 -0.0417" quat="0.5 0.5 0.5 -0.5" material="sts3215_03a_v1_material" mesh="sts3215_03a_v1" />
+        <geom class="collision" size="0.023 0.015 0.01" pos="-0.030399 0.000422 -0.0387" quat="0.5 0.5 0.5 -0.5" type="box" />
+        <geom class="visual" pos="-0.067599 -0.0001778 0.01585" quat="0.5 0.5 -0.5 0.5" material="motor_holder_so101_base_v1_material" mesh="motor_holder_so101_base_v1" />
+        <geom class="collision" size="0.038 0.025 0.02" pos="-0.025 0 0" quat="0.5 0.5 -0.5 0.5" type="box" />
+        <geom class="visual" pos="0.012201 2.2e-05 0.0464" quat="0.707107 -0.707107 0 0" material="rotation_pitch_so101_v1_material" mesh="rotation_pitch_so101_v1" />
+        <body name="upper_arm" pos="-0.0303992 -0.0182778 -0.0542" quat="0.5 -0.5 -0.5 -0.5">
+          <inertial pos="-0.089847 -0.008382 0.018409" quat="0.453195 0.454063 0.541891 0.542951" mass="0.103" diaginertia="0.000150873 0.000142487 3.72451e-05" />
+          <joint name="shoulder_lift" class="sts3215" range="-1.74533 1.74533" />
+          <geom class="visual" pos="-0.11257 -0.0155 0.0187" quat="0 -0.707107 0.707107 0" material="sts3215_03a_v1_material" mesh="sts3215_03a_v1" />
+          <geom class="collision" size="0.01 0.07 0.03" pos="-0.06 0 0.02" quat="0 -0.707107 0.707107 0" type="box" />
+          <geom class="visual" pos="-0.065085 0.012 0.0182" quat="0 1 0 0" material="upper_arm_so101_v1_material" mesh="upper_arm_so101_v1" />
+          <geom class="collision" size="0.01 0.02 0.015" pos="-0.12 -0.014 0.0182" quat="0 1 0 0" type="box" />
+          <body name="lower_arm" pos="-0.11257 -0.028 0" quat="0.707107 0 0 0.707107">
+            <inertial pos="-0.09807 0.0032438 0.018283" quat="0.510729 0.517006 0.487966 0.483477" mass="0.104" diaginertia="0.000160262 0.000145304 2.83125e-05" />
+            <joint name="elbow_flex" class="sts3215" range="-1.69 1.69" />
+            <geom class="visual" pos="-0.06485 -0.032 0.0182" quat="0 1 0 0" material="under_arm_so101_v1_material" mesh="under_arm_so101_v1" />
+            <geom class="collision" size="0.07 0.01 0.03" pos="-0.05 0 0.0182" quat="0 1 0 0" type="box" />
+            <geom class="visual" pos="-0.06485 -0.032 0.018" quat="0 -1 0 0" material="motor_holder_so101_wrist_v1_material" mesh="motor_holder_so101_wrist_v1" />
+            <geom class="collision" size="0.023 0.013 0.018" pos="-0.125 0.005 0.018" quat="0 -1 0 0" type="box" />
+            <geom class="visual" pos="-0.1224 0.0052 0.0187" quat="0 0 1 0" material="sts3215_03a_v1_material" mesh="sts3215_03a_v1" />
+            <body name="wrist" pos="-0.1349 0.0052 0" quat="0.707107 0 0 -0.707107">
+              <inertial pos="-0.000103312 -0.0386143 0.0281156" quat="0.967143 0.254226 0.00162226 -0.000146307" mass="0.079" diaginertia="3.68265e-05 2.74474e-05 1.89434e-05" />
+              <joint name="wrist_flex" class="sts3215" range="-1.65806 1.65806" />
+              <geom class="visual" pos="0 -0.0424 0.0306" quat="0.5 0.5 0.5 -0.5" material="sts3215_03a_no_horn_v1_material" mesh="sts3215_03a_no_horn_v1" />
+              <geom class="collision" size="0.029 0.015 0.018" pos="0 -0.0424 0.0256" quat="0.5 0.5 0.5 -0.5" type="box" />
+              <geom class="visual" pos="0 -0.028 0.0181" quat="0.5 -0.5 -0.5 -0.5" material="wrist_roll_pitch_so101_v2_material" mesh="wrist_roll_pitch_so101_v2" />
+              <geom class="collision" size="0.027 0.01 0.03" pos="0 -0.02 0.0191" quat="0.5 -0.5 -0.5 -0.5" type="box" />
+              <body name="gripper" pos="0 -0.0611 0.0181" quat="0.0172091 -0.0172091 0.706897 0.706897">
+                <inertial pos="0.000214 0.000245 -0.025187" quat="0.600717 0.355993 0.35863 0.61951" mass="0.087" diaginertia="4.33735e-05 3.77229e-05 2.42839e-05" />
+                <joint name="wrist_roll" class="sts3215" range="-2.74385 2.84121" />
+                <geom class="visual" pos="0.0077 0.0001 -0.0234" quat="0.707107 -0.707107 0 0" material="sts3215_03a_v1_material" mesh="sts3215_03a_v1" />
+                <geom class="visual" pos="0 -0.000218 0.00095" quat="0 1 0 0" material="wrist_roll_follower_so101_v1_material" mesh="wrist_roll_follower_so101_v1" />
+                <geom name="fixed_jaw_box1" class="collision_gripper" size="0.0325 0.015 0.015" pos="-0.0025 0 -0.022" type="box" mass="0" />
+                <geom name="fixed_jaw_box2" class="collision_gripper" size="0.01 0.015 0.005" pos="-0.024 0 -0.04" type="box" mass="0" />
+                <geom name="fixed_jaw_sph_tip1" class="collision_gripper" size="0.00075" pos="-0.0081 0 -0.101" mass="0" />
+                <geom name="fixed_jaw_sph_tip2" class="collision_gripper" size="0.00075" pos="-0.0081 0.0035 -0.0975" mass="0" />
+                <geom name="fixed_jaw_sph_tip3" class="collision_gripper" size="0.00075" pos="-0.0081 -0.0035 -0.0975" mass="0" />
+                <geom name="fixed_jaw_box3" class="collision_gripper" size="0.0011 0.002" pos="-0.009 0 -0.103" quat="0.707388 0.706825 0 0" type="capsule" mass="0" />
+                <geom name="fixed_jaw_box4" class="collision_gripper" size="0.001 0.004 0.004" pos="-0.009 0 -0.0982" type="box" mass="0" />
+                <geom name="fixed_jaw_box5" class="collision_gripper" size="0.001 0.005 0.006" pos="-0.0108 0 -0.0905" type="box" mass="0" />
+                <geom name="fixed_jaw_box6" class="collision_gripper" size="0.001 0.009 0.008" pos="-0.0125 0 -0.0727" type="box" mass="0" />
+                <geom name="fixed_jaw_box7" class="collision_gripper" size="0.001 0.01 0.008" pos="-0.0143 0 -0.053" type="box" mass="0" />
+                <site name="gripperframe" pos="0.012 -0.000218 -0.098127" quat="0 0 1 0" group="3" />
+                <body name="camera_mount">
+                  <geom name="camera_box1" class="collision_gripper" size="0.015 0.015 0.003" pos="0.0025 -0.03 -0.03" type="box" mass="0" />
+                  <geom name="camera_box2" class="collision_gripper" size="0.021 0.021 0.003" pos="0.001 -0.06 -0.04" quat="0.962425 0.271547 0 0" type="box" mass="0" />
+                  <camera name="wrist_rgb" pos="0.003 -0.065 -0.045" fovy="65" xyaxes="-1 0 0 -0 -0.6459422415 -0.7633862854" />
+                </body>
+                <body name="moving_jaw_so101_v1" pos="0.0202 0.0188 -0.0234" quat="0.707107 0.707107 0 0">
+                  <inertial pos="-0.001575 -0.0300244 0.0192755" quat="0.695265 0.717965 -0.0245618 -0.0230097" mass="0.012" diaginertia="6.63582e-06 5.29092e-06 1.86523e-06" />
+                  <joint name="gripper" class="sts3215" range="-0.174533 1.74533" />
+                  <geom class="visual" pos="0 0 0.0189" quat="1 0 0 0" material="moving_jaw_so101_v1_material" mesh="moving_jaw_so101_v1" />
+                  <geom name="moving_jaw_box1" class="collision_gripper" size="0.01 0.01 0.015" pos="0 -0.013 0.019" type="box" mass="0" />
+                  <geom name="moving_jaw_sph_tip1" class="collision_gripper" size="0.00075" pos="-0.012 -0.078 0.0192" mass="0" />
+                  <geom name="moving_jaw_sph_tip2" class="collision_gripper" size="0.00075" pos="-0.012 -0.0745 0.0225" mass="0" />
+                  <geom name="moving_jaw_sph_tip3" class="collision_gripper" size="0.00075" pos="-0.012 -0.0745 0.0155" mass="0" />
+                  <geom name="moving_jaw_box2" class="collision_gripper" size="0.001 0.004 0.004" pos="-0.0113 -0.076 0.01875" type="box" mass="0" />
+                  <geom name="moving_jaw_box3" class="collision_gripper" size="0.001 0.005 0.006" pos="-0.0093 -0.067 0.01875" type="box" mass="0" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <light name="key_light" directional="true" pos="0.15 -0.25 0.6" dir="0.1 0.2 -1" diffuse="0.9 0.9 0.9" specular="0.25 0.25 0.25" />
+    <light name="fill_light" directional="true" pos="0.45 0.3 0.45" dir="-0.3 -0.2 -1" diffuse="0.5 0.5 0.55" specular="0.1 0.1 0.1" />
+    <geom name="table" type="plane" size="0.7 0.7 0.02" pos="0 0 -0.002" friction="1.2 0.02 0.002" rgba="0.72 0.76 0.75 1" condim="6" />
+    <camera name="inspection" pos="0.34 -0.24 0.215" xyaxes="0.9161573349021891 0.4008188340197079 -0.0 -0.13023334074714296 0.29767620742204093 0.9457421173304426" fovy="45" />
+    <site name="inspection_station" type="sphere" size="0.008" pos="0.235 0.0 0.125" rgba="0.1 0.8 0.8 0.8" group="4" />
+    <body name="duplo_brick" pos="0.235 0 0.00965" quat="1 0 0 0">
+      <freejoint name="brick_free" />
+      <geom name="brick_collision" type="box" size="0.0159 0.0159 0.0096" mass="0.003" friction="1.8 0.05 0.003" condim="6" solref="0.006 1" rgba="0.3 0.68 0.92 1" group="3" material="duplo_plastic_0" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="-0.00795 -0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.3 0.68 0.92 1" name="stud_collision_0" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_0" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="-0.00795 0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.3 0.68 0.92 1" name="stud_collision_1" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_0" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="0.00795 -0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.3 0.68 0.92 1" name="stud_collision_2" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_0" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="0.00795 0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.3 0.68 0.92 1" name="stud_collision_3" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_0" />
+      <geom name="duplo_visual" type="mesh" mesh="duplo_3437" group="2" mass="0" contype="0" conaffinity="0" rgba="0.3 0.68 0.92 1" material="duplo_plastic_0" />
+      <geom name="checker_0" type="box" size="0.0021 0.000025 0.0018" pos="-0.0063 -0.01596 -0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_1" type="box" size="0.0021 0.000025 0.0018" pos="0.0021 -0.01596 -0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_2" type="box" size="0.0021 0.000025 0.0018" pos="-0.0021 -0.01596 -0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_3" type="box" size="0.0021 0.000025 0.0018" pos="0.0063 -0.01596 -0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_4" type="box" size="0.0021 0.000025 0.0018" pos="-0.0063 -0.01596 0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_5" type="box" size="0.0021 0.000025 0.0018" pos="0.0021 -0.01596 0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_6" type="box" size="0.0021 0.000025 0.0018" pos="-0.0021 -0.01596 0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_7" type="box" size="0.0021 0.000025 0.0018" pos="0.0063 -0.01596 0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+    </body>
+    <geom name="plate_floor" type="cylinder" size="0.075 0.001" pos="0.235 0 -0.001" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_0" type="mesh" mesh="plate_lip_0" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_1" type="mesh" mesh="plate_lip_1" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_2" type="mesh" mesh="plate_lip_2" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_3" type="mesh" mesh="plate_lip_3" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_4" type="mesh" mesh="plate_lip_4" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_5" type="mesh" mesh="plate_lip_5" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_6" type="mesh" mesh="plate_lip_6" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_7" type="mesh" mesh="plate_lip_7" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_8" type="mesh" mesh="plate_lip_8" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_9" type="mesh" mesh="plate_lip_9" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_10" type="mesh" mesh="plate_lip_10" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_11" type="mesh" mesh="plate_lip_11" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_12" type="mesh" mesh="plate_lip_12" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_13" type="mesh" mesh="plate_lip_13" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_14" type="mesh" mesh="plate_lip_14" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <geom name="plate_lip_15" type="mesh" mesh="plate_lip_15" pos="0.235 0 0" material="plate_orange" friction="1.2 0.02 0.002" condim="3" />
+    <body name="duplo_brick_1" pos="0.229349373 0.0358927905 0.00965" quat="-0.0779952455 -0 0 0.996953731">
+      <freejoint name="brick_free_1" />
+      <geom name="brick_collision_1" type="box" size="0.0159 0.0159 0.0096" mass="0.003" friction="1.8 0.05 0.003" condim="6" solref="0.006 1" rgba="0.82 0.1 0.07 1" group="3" material="duplo_plastic_1" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="-0.00795 -0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.82 0.1 0.07 1" name="stud_collision_0_1" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_1" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="-0.00795 0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.82 0.1 0.07 1" name="stud_collision_1_1" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_1" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="0.00795 -0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.82 0.1 0.07 1" name="stud_collision_2_1" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_1" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="0.00795 0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.82 0.1 0.07 1" name="stud_collision_3_1" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_1" />
+      <geom name="duplo_visual_1" type="mesh" mesh="duplo_3437" group="2" mass="0" contype="0" conaffinity="0" rgba="0.82 0.1 0.07 1" material="duplo_plastic_1" />
+      <geom name="checker_0_1" type="box" size="0.0021 0.000025 0.0018" pos="-0.0063 -0.01596 -0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_1_1" type="box" size="0.0021 0.000025 0.0018" pos="0.0021 -0.01596 -0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_2_1" type="box" size="0.0021 0.000025 0.0018" pos="-0.0021 -0.01596 -0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_3_1" type="box" size="0.0021 0.000025 0.0018" pos="0.0063 -0.01596 -0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_4_1" type="box" size="0.0021 0.000025 0.0018" pos="-0.0063 -0.01596 0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_5_1" type="box" size="0.0021 0.000025 0.0018" pos="0.0021 -0.01596 0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_6_1" type="box" size="0.0021 0.000025 0.0018" pos="-0.0021 -0.01596 0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_7_1" type="box" size="0.0021 0.000025 0.0018" pos="0.0063 -0.01596 0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+    </body>
+    <body name="duplo_brick_2" pos="0.201955119 0.00577338641 0.01595" quat="-0.454943273 -0.454943273 0.541319332 0.541319332">
+      <freejoint name="brick_free_2" />
+      <geom name="brick_collision_2" type="box" size="0.0159 0.0159 0.0096" mass="0.003" friction="1.8 0.05 0.003" condim="6" solref="0.006 1" rgba="0.82 0.1 0.07 1" group="3" material="duplo_plastic_2" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="-0.00795 -0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.82 0.1 0.07 1" name="stud_collision_0_2" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_2" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="-0.00795 0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.82 0.1 0.07 1" name="stud_collision_1_2" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_2" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="0.00795 -0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.82 0.1 0.07 1" name="stud_collision_2_2" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_2" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="0.00795 0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.82 0.1 0.07 1" name="stud_collision_3_2" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_2" />
+      <geom name="duplo_visual_2" type="mesh" mesh="duplo_3437" group="2" mass="0" contype="0" conaffinity="0" rgba="0.82 0.1 0.07 1" material="duplo_plastic_2" />
+      <geom name="checker_0_2" type="box" size="0.0021 0.000025 0.0018" pos="-0.0063 -0.01596 -0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_1_2" type="box" size="0.0021 0.000025 0.0018" pos="0.0021 -0.01596 -0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_2_2" type="box" size="0.0021 0.000025 0.0018" pos="-0.0021 -0.01596 -0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_3_2" type="box" size="0.0021 0.000025 0.0018" pos="0.0063 -0.01596 -0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_4_2" type="box" size="0.0021 0.000025 0.0018" pos="-0.0063 -0.01596 0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_5_2" type="box" size="0.0021 0.000025 0.0018" pos="0.0021 -0.01596 0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_6_2" type="box" size="0.0021 0.000025 0.0018" pos="-0.0021 -0.01596 0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_7_2" type="box" size="0.0021 0.000025 0.0018" pos="0.0063 -0.01596 0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+    </body>
+    <body name="duplo_brick_3" pos="0.213378726 -0.0342434095 0.00965" quat="-0.960613702 -0 0 0.277887234">
+      <freejoint name="brick_free_3" />
+      <geom name="brick_collision_3" type="box" size="0.0159 0.0159 0.0096" mass="0.003" friction="1.8 0.05 0.003" condim="6" solref="0.006 1" rgba="0.94 0.94 0.91 1" group="3" material="duplo_plastic_3" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="-0.00795 -0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.94 0.94 0.91 1" name="stud_collision_0_3" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_3" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="-0.00795 0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.94 0.94 0.91 1" name="stud_collision_1_3" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_3" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="0.00795 -0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.94 0.94 0.91 1" name="stud_collision_2_3" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_3" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="0.00795 0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.94 0.94 0.91 1" name="stud_collision_3_3" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_3" />
+      <geom name="duplo_visual_3" type="mesh" mesh="duplo_3437" group="2" mass="0" contype="0" conaffinity="0" rgba="0.94 0.94 0.91 1" material="duplo_plastic_3" />
+      <geom name="checker_0_3" type="box" size="0.0021 0.000025 0.0018" pos="-0.0063 -0.01596 -0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 1" />
+      <geom name="checker_1_3" type="box" size="0.0021 0.000025 0.0018" pos="0.0021 -0.01596 -0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 1" />
+      <geom name="checker_2_3" type="box" size="0.0021 0.000025 0.0018" pos="-0.0021 -0.01596 -0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 1" />
+      <geom name="checker_3_3" type="box" size="0.0021 0.000025 0.0018" pos="0.0063 -0.01596 -0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 1" />
+      <geom name="checker_4_3" type="box" size="0.0021 0.000025 0.0018" pos="-0.0063 -0.01596 0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 1" />
+      <geom name="checker_5_3" type="box" size="0.0021 0.000025 0.0018" pos="0.0021 -0.01596 0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 1" />
+      <geom name="checker_6_3" type="box" size="0.0021 0.000025 0.0018" pos="-0.0021 -0.01596 0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 1" />
+      <geom name="checker_7_3" type="box" size="0.0021 0.000025 0.0018" pos="0.0063 -0.01596 0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 1" />
+    </body>
+    <body name="duplo_brick_4" pos="0.263861738 0.0118958135 0.01595" quat="0.39336159 0.39336159 0.587593958 0.587593958">
+      <freejoint name="brick_free_4" />
+      <geom name="brick_collision_4" type="box" size="0.0159 0.0159 0.0096" mass="0.003" friction="1.8 0.05 0.003" condim="6" solref="0.006 1" rgba="0.82 0.1 0.07 1" group="3" material="duplo_plastic_4" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="-0.00795 -0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.82 0.1 0.07 1" name="stud_collision_0_4" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_4" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="-0.00795 0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.82 0.1 0.07 1" name="stud_collision_1_4" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_4" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="0.00795 -0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.82 0.1 0.07 1" name="stud_collision_2_4" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_4" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="0.00795 0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="0.82 0.1 0.07 1" name="stud_collision_3_4" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_4" />
+      <geom name="duplo_visual_4" type="mesh" mesh="duplo_3437" group="2" mass="0" contype="0" conaffinity="0" rgba="0.82 0.1 0.07 1" material="duplo_plastic_4" />
+      <geom name="checker_0_4" type="box" size="0.0021 0.000025 0.0018" pos="-0.0063 -0.01596 -0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_1_4" type="box" size="0.0021 0.000025 0.0018" pos="0.0021 -0.01596 -0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_2_4" type="box" size="0.0021 0.000025 0.0018" pos="-0.0021 -0.01596 -0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_3_4" type="box" size="0.0021 0.000025 0.0018" pos="0.0063 -0.01596 -0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_4_4" type="box" size="0.0021 0.000025 0.0018" pos="-0.0063 -0.01596 0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_5_4" type="box" size="0.0021 0.000025 0.0018" pos="0.0021 -0.01596 0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_6_4" type="box" size="0.0021 0.000025 0.0018" pos="-0.0021 -0.01596 0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_7_4" type="box" size="0.0021 0.000025 0.0018" pos="0.0063 -0.01596 0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+    </body>
+    <body name="duplo_brick_5" pos="0.262991884 -0.0282716854 0.01595" quat="0.653952305 0.653952305 0.26897283 0.26897283">
+      <freejoint name="brick_free_5" />
+      <geom name="brick_collision_5" type="box" size="0.0159 0.0159 0.0096" mass="0.003" friction="1.8 0.05 0.003" condim="6" solref="0.006 1" rgba="1 0.78 0.04 1" group="3" material="duplo_plastic_5" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="-0.00795 -0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="1 0.78 0.04 1" name="stud_collision_0_5" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_5" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="-0.00795 0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="1 0.78 0.04 1" name="stud_collision_1_5" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_5" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="0.00795 -0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="1 0.78 0.04 1" name="stud_collision_2_5" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_5" />
+      <geom type="cylinder" size="0.00477 0.0022" pos="0.00795 0.00795 0.0118" contype="1" conaffinity="1" mass="0" rgba="1 0.78 0.04 1" name="stud_collision_3_5" group="3" condim="6" friction="1.8 0.05 0.003" solref="0.006 1" material="duplo_plastic_5" />
+      <geom name="duplo_visual_5" type="mesh" mesh="duplo_3437" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.78 0.04 1" material="duplo_plastic_5" />
+      <geom name="checker_0_5" type="box" size="0.0021 0.000025 0.0018" pos="-0.0063 -0.01596 -0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_1_5" type="box" size="0.0021 0.000025 0.0018" pos="0.0021 -0.01596 -0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_2_5" type="box" size="0.0021 0.000025 0.0018" pos="-0.0021 -0.01596 -0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_3_5" type="box" size="0.0021 0.000025 0.0018" pos="0.0063 -0.01596 -0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_4_5" type="box" size="0.0021 0.000025 0.0018" pos="-0.0063 -0.01596 0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_5_5" type="box" size="0.0021 0.000025 0.0018" pos="0.0021 -0.01596 0.0018" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_6_5" type="box" size="0.0021 0.000025 0.0018" pos="-0.0021 -0.01596 0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+      <geom name="checker_7_5" type="box" size="0.0021 0.000025 0.0018" pos="0.0063 -0.01596 0.0054" mass="0" contype="0" conaffinity="0" group="2" rgba="0.025 0.025 0.025 0" />
+    </body>
+    <camera name="depth_aux" pos="0.11 -0.26 0.23" fovy="45" xyaxes="0.9012524245 -0.4332944349 0 0.1722680697 0.3583175849 0.9175686462" />
+  </worldbody>
+  <actuator>
+    <position name="shoulder_pan" class="sts3215" joint="shoulder_pan" ctrlrange="-1.91986 1.91986" forcerange="-3.35 3.35" />
+    <position name="shoulder_lift" class="sts3215" joint="shoulder_lift" ctrlrange="-1.74533 1.74533" forcerange="-3.35 3.35" />
+    <position name="elbow_flex" class="sts3215" joint="elbow_flex" ctrlrange="-1.69 1.69" forcerange="-3.35 3.35" />
+    <position name="wrist_flex" class="sts3215" joint="wrist_flex" ctrlrange="-1.65806 1.65806" forcerange="-3.35 3.35" />
+    <position name="wrist_roll" class="sts3215" joint="wrist_roll" ctrlrange="-2.74385 2.84121" forcerange="-3.35 3.35" />
+    <position name="gripper" class="sts3215" joint="gripper" ctrlrange="-0.17453 1.74533" forcerange="-3.35 3.35" />
+  </actuator>
+</mujoco>

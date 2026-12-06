@@ -1,0 +1,31 @@
+{
+  "policy": {
+    "name": "duplo_support"
+  },
+  "model": {
+    "runner": {
+      "type": "single_pass"
+    },
+    "artifacts": {
+      "model": "model.xml"
+    }
+  },
+  "metadata": {
+    "created_by": "twocam_staged_openvino.py"
+  },
+  "duplo_perception": {
+    "source_sha256": "cc6a8f30924f9a8ee1c564afb96cb2332165de6949744e9a7f6eb8b868250f01",
+    "inputs": {
+      "support_features": {
+        "shape": [
+          1,
+          540
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "output": "supported"
+  },
+  "format": "policy_package",
+  "version": "1.0"
+}

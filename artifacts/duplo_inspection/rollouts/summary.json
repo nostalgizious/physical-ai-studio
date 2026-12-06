@@ -1,0 +1,389 @@
+{
+  "seed": 20261204,
+  "trials": [
+    {
+      "trial_index": 0,
+      "spawn_xy_m": [
+        0.22284578095314314,
+        0.03602985966704875
+      ],
+      "spawn_yaw_rad": -0.1323403711582944,
+      "success": false,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11103389524682515,
+      "min_hold_clearance_m": -0.0017749864535235582,
+      "final_station_error_m": 0.111827510161892,
+      "hold_drift_m": 0.08360429478625407,
+      "two_jaw_contact_fraction": 0.0
+    },
+    {
+      "trial_index": 1,
+      "spawn_xy_m": [
+        0.21558148729850388,
+        0.0021442127080605784
+      ],
+      "spawn_yaw_rad": 0.14607039509353845,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11253343800713674,
+      "min_hold_clearance_m": 0.10314534115680245,
+      "final_station_error_m": 0.004235732138641992,
+      "hold_drift_m": 5.5228255915439665e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 2,
+      "spawn_xy_m": [
+        0.24835665975971422,
+        0.012133967618088094
+      ],
+      "spawn_yaw_rad": 0.21954471565458664,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.10990682259669213,
+      "min_hold_clearance_m": 0.10146916334199851,
+      "final_station_error_m": 0.0071209663772639955,
+      "hold_drift_m": 0.0001524375185039339,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 3,
+      "spawn_xy_m": [
+        0.20798879176717047,
+        0.011631945830391021
+      ],
+      "spawn_yaw_rad": 0.0825241939142933,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11287837688435239,
+      "min_hold_clearance_m": 0.10299310563480674,
+      "final_station_error_m": 0.0039023719406882924,
+      "hold_drift_m": 5.360173951294307e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 4,
+      "spawn_xy_m": [
+        0.22045070898450844,
+        0.011733654891164073
+      ],
+      "spawn_yaw_rad": 0.18321645080880747,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11251365334401568,
+      "min_hold_clearance_m": 0.10312577034137932,
+      "final_station_error_m": 0.00424280891113904,
+      "hold_drift_m": 5.467732488596435e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 5,
+      "spawn_xy_m": [
+        0.21893802954124356,
+        0.043414090918897974
+      ],
+      "spawn_yaw_rad": -0.21189627850635367,
+      "success": false,
+      "lifted": false,
+      "recovery_used": true,
+      "max_lift_m": 0.008665913567322497,
+      "min_hold_clearance_m": null,
+      "final_station_error_m": 0.12962682924493665,
+      "hold_drift_m": null,
+      "two_jaw_contact_fraction": 0.0
+    },
+    {
+      "trial_index": 6,
+      "spawn_xy_m": [
+        0.25188741392232084,
+        0.025447809307017805
+      ],
+      "spawn_yaw_rad": 0.04247674535071569,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11314251276515574,
+      "min_hold_clearance_m": 0.10360734528679175,
+      "final_station_error_m": 0.003604736358180533,
+      "hold_drift_m": 5.337269241572158e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 7,
+      "spawn_xy_m": [
+        0.2523607724708529,
+        0.020937589688340096
+      ],
+      "spawn_yaw_rad": 0.08900429090815562,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11303298127191305,
+      "min_hold_clearance_m": 0.10380542188943452,
+      "final_station_error_m": 0.003724528795183217,
+      "hold_drift_m": 5.508207911418758e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 8,
+      "spawn_xy_m": [
+        0.25292982694228,
+        -0.01487872880242664
+      ],
+      "spawn_yaw_rad": 0.006823449446940216,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11300594818449369,
+      "min_hold_clearance_m": 0.10422812562956812,
+      "final_station_error_m": 0.0037670907542144915,
+      "hold_drift_m": 5.7653759855386936e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 9,
+      "spawn_xy_m": [
+        0.20883185090065445,
+        0.03177951065564048
+      ],
+      "spawn_yaw_rad": -0.027971435498696406,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11271215159423309,
+      "min_hold_clearance_m": 0.101839396257833,
+      "final_station_error_m": 0.004014939039861683,
+      "hold_drift_m": 4.856517993172637e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 10,
+      "spawn_xy_m": [
+        0.2127393736821191,
+        0.04058675174912334
+      ],
+      "spawn_yaw_rad": 0.05913192998068437,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.1129880594717615,
+      "min_hold_clearance_m": 0.10187421826333126,
+      "final_station_error_m": 0.0037212711571429683,
+      "hold_drift_m": 4.615436322085921e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 11,
+      "spawn_xy_m": [
+        0.23576913259363766,
+        -0.018409412878812165
+      ],
+      "spawn_yaw_rad": -0.065891137789998,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.1130549239076375,
+      "min_hold_clearance_m": 0.10351517935973514,
+      "final_station_error_m": 0.0037030297910778344,
+      "hold_drift_m": 5.44268651342316e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 12,
+      "spawn_xy_m": [
+        0.20822180716423452,
+        0.0334235583068514
+      ],
+      "spawn_yaw_rad": 0.07689595714418082,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11296168247435535,
+      "min_hold_clearance_m": 0.10210569369392197,
+      "final_station_error_m": 0.0037553305406439093,
+      "hold_drift_m": 4.775400556907515e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 13,
+      "spawn_xy_m": [
+        0.21848801270708004,
+        0.0178973300046783
+      ],
+      "spawn_yaw_rad": 0.14454196395048477,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11279134115079882,
+      "min_hold_clearance_m": 0.10310243448628248,
+      "final_station_error_m": 0.003977257126968018,
+      "hold_drift_m": 5.426057984287238e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 14,
+      "spawn_xy_m": [
+        0.25349134914114846,
+        -0.01638468555348166
+      ],
+      "spawn_yaw_rad": 0.09714395925324734,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.1128081835213715,
+      "min_hold_clearance_m": 0.1041811390378779,
+      "final_station_error_m": 0.003937289069999167,
+      "hold_drift_m": 5.711117949625481e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 15,
+      "spawn_xy_m": [
+        0.2356741789985179,
+        0.024276834494792555
+      ],
+      "spawn_yaw_rad": -0.09924054852218579,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11297307657217236,
+      "min_hold_clearance_m": 0.10285518008063418,
+      "final_station_error_m": 0.0037647193112612734,
+      "hold_drift_m": 5.1849731593308474e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 16,
+      "spawn_xy_m": [
+        0.24010893514825163,
+        0.0062806521812268645
+      ],
+      "spawn_yaw_rad": -0.21305669470890784,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11291903446285627,
+      "min_hold_clearance_m": 0.10319145307304634,
+      "final_station_error_m": 0.003833896974670857,
+      "hold_drift_m": 5.426761240556421e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 17,
+      "spawn_xy_m": [
+        0.21160193374352593,
+        0.033831202407174576
+      ],
+      "spawn_yaw_rad": -0.014622069280947808,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.1128374029383358,
+      "min_hold_clearance_m": 0.1019198795209247,
+      "final_station_error_m": 0.0038836578110052846,
+      "hold_drift_m": 4.801683220745078e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 18,
+      "spawn_xy_m": [
+        0.21028621361367852,
+        0.021458981750287025
+      ],
+      "spawn_yaw_rad": -0.21122520833490097,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11093828200285331,
+      "min_hold_clearance_m": 0.10102752064453321,
+      "final_station_error_m": 0.00701034847488589,
+      "hold_drift_m": 0.0005638855389076124,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 19,
+      "spawn_xy_m": [
+        0.20725361579882953,
+        0.0214668231997767
+      ],
+      "spawn_yaw_rad": 0.15535581911426774,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.1126054894358356,
+      "min_hold_clearance_m": 0.1024933765247219,
+      "final_station_error_m": 0.004154646097309462,
+      "hold_drift_m": 5.2338750760222876e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 20,
+      "spawn_xy_m": [
+        0.21806317067046183,
+        0.005372555667538258
+      ],
+      "spawn_yaw_rad": -0.02934655375523615,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.113003954665489,
+      "min_hold_clearance_m": 0.10328833060973011,
+      "final_station_error_m": 0.0037557915449186064,
+      "hold_drift_m": 5.371630132713947e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 21,
+      "spawn_xy_m": [
+        0.20766352016637057,
+        -0.015387262009167334
+      ],
+      "spawn_yaw_rad": -0.10631338363207267,
+      "success": true,
+      "lifted": true,
+      "recovery_used": true,
+      "max_lift_m": 0.11303463341809766,
+      "min_hold_clearance_m": 0.10237691839605656,
+      "final_station_error_m": 0.003714523088812271,
+      "hold_drift_m": 4.992551860543197e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 22,
+      "spawn_xy_m": [
+        0.20628837780924025,
+        -0.014694851044699971
+      ],
+      "spawn_yaw_rad": 0.14108604534109473,
+      "success": true,
+      "lifted": true,
+      "recovery_used": true,
+      "max_lift_m": 0.1125701149048709,
+      "min_hold_clearance_m": 0.1023222439773746,
+      "final_station_error_m": 0.004159443703618529,
+      "hold_drift_m": 4.998345227631856e-05,
+      "two_jaw_contact_fraction": 1.0
+    },
+    {
+      "trial_index": 23,
+      "spawn_xy_m": [
+        0.22632140640195145,
+        0.003786695784568375
+      ],
+      "spawn_yaw_rad": -0.03973444413605526,
+      "success": true,
+      "lifted": true,
+      "recovery_used": false,
+      "max_lift_m": 0.11288767403717177,
+      "min_hold_clearance_m": 0.10339176318312224,
+      "final_station_error_m": 0.003865817143546616,
+      "hold_drift_m": 5.4554514383828026e-05,
+      "two_jaw_contact_fraction": 1.0
+    }
+  ]
+}

@@ -1,0 +1,3185 @@
+{
+ "tracker": "controller",
+ "relook": true,
+ "setdown": 28,
+ "oracle_estimate": false,
+ "rig_limits": {
+  "shoulder_pan": {
+   "range_deg": [
+    -50.0,
+    50.0
+   ],
+   "max_deg_s": 60.0
+  },
+  "shoulder_lift": {
+   "range_deg": [
+    -100.0,
+    90.0
+   ],
+   "max_deg_s": 60.0
+  },
+  "elbow_flex": {
+   "range_deg": [
+    -10.0,
+    90.0
+   ],
+   "max_deg_s": 60.0
+  },
+  "wrist_flex": {
+   "range_deg": [
+    -90.0,
+    95.0
+   ],
+   "max_deg_s": 60.0
+  },
+  "wrist_roll": {
+   "range_deg": [
+    -157.0,
+    162.0
+   ],
+   "max_deg_s": 60.0
+  },
+  "gripper": {
+   "range_deg": [
+    -5.0,
+    90.0
+   ],
+   "max_deg_s": 60.0
+  }
+ },
+ "controller_failed": 7,
+ "controller_failures": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "the plan leaves the rig's joint ranges",
+  null,
+  "the plan leaves the rig's joint ranges",
+  null,
+  null,
+  "the plan leaves the rig's joint ranges",
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "the plan leaves the rig's joint ranges",
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "the plan leaves the rig's joint ranges",
+  null,
+  null,
+  null,
+  null,
+  "the plan leaves the rig's joint ranges",
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "the plan leaves the rig's joint ranges",
+  null
+ ],
+ "seed": 7001,
+ "split": "eval",
+ "profile": "offset",
+ "case_ids": [
+  3,
+  7,
+  12,
+  17,
+  23,
+  27,
+  29,
+  36,
+  43,
+  44,
+  50,
+  55,
+  60,
+  63,
+  71,
+  73,
+  79,
+  87,
+  88,
+  93,
+  102,
+  104,
+  112,
+  115,
+  119,
+  125,
+  129,
+  135,
+  140,
+  144,
+  151,
+  156,
+  159,
+  165,
+  169,
+  174,
+  177,
+  185,
+  186,
+  192,
+  198,
+  205,
+  210,
+  211,
+  216,
+  221,
+  229,
+  235
+ ],
+ "bank_sha256": "92722881f50a1dfc4500c902bf0940ea79e197d21434f8f11500552904f884c8",
+ "first_estimate": {
+  "count": 48,
+  "xy_mm_median": 3.8866255789468678,
+  "xy_mm_p90": 16.576913983049852,
+  "yaw_deg_median": 4.219262354904739,
+  "yaw_deg_p90": 17.021527066438775,
+  "upright": 48
+ },
+ "second_estimate": {
+  "count": 41,
+  "xy_mm_median": 3.3805824647541542,
+  "xy_mm_p90": 32.30344030225118,
+  "yaw_deg_median": 3.992512627600958,
+  "yaw_deg_p90": 22.07956086124,
+  "upright": 36
+ },
+ "first_plan_imagined_ok": 43,
+ "first_plan_usable": 48,
+ "regrasp_plans": 41,
+ "regrasp_plan_fallback": 0,
+ "grasp_checks_held": 0,
+ "grasp_checks_empty": 0,
+ "retried_worlds": 0,
+ "alternate_yaw_used": 0,
+ "plan_wall_s_median": 3.47,
+ "wall_s": 166.0,
+ "cases": 48,
+ "seconds": 48.24,
+ "top_seen": 47,
+ "first_pinch": 36,
+ "lifted": 36,
+ "reacquired": 23,
+ "handoff": 21,
+ "side_faces_2": 35,
+ "side_faces_4": 22,
+ "wrong_grips": 0,
+ "drops": 6,
+ "clean_handoff": 21,
+ "by_case": {
+  "top_seen": [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "first_pinch": [
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "lifted": [
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "setdown": [
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "reacquired": [
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "handoff": [
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "side_faces": [
+   4,
+   0,
+   4,
+   4,
+   0,
+   2,
+   0,
+   3,
+   0,
+   2,
+   0,
+   0,
+   4,
+   4,
+   4,
+   2,
+   2,
+   2,
+   2,
+   2,
+   4,
+   4,
+   0,
+   2,
+   2,
+   4,
+   0,
+   4,
+   2,
+   4,
+   4,
+   4,
+   0,
+   4,
+   4,
+   0,
+   4,
+   0,
+   2,
+   4,
+   4,
+   4,
+   2,
+   4,
+   4,
+   0,
+   0,
+   4
+  ],
+  "wrong_grip": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "stage": [
+   8,
+   1,
+   8,
+   8,
+   0,
+   4,
+   1,
+   6,
+   1,
+   5,
+   3,
+   1,
+   8,
+   8,
+   8,
+   5,
+   4,
+   4,
+   5,
+   4,
+   7,
+   8,
+   1,
+   5,
+   4,
+   8,
+   1,
+   8,
+   4,
+   8,
+   8,
+   8,
+   1,
+   8,
+   8,
+   1,
+   8,
+   1,
+   5,
+   8,
+   8,
+   8,
+   4,
+   8,
+   8,
+   1,
+   1,
+   8
+  ]
+ },
+ "controller_logs": [
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.66,
+    "waited_s": 41.38,
+    "attempt": 0,
+    "decisions": 263
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.43,
+    "waited_s": 1.79,
+    "attempt": 0,
+    "decisions": 186
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.23,
+    "waited_s": 41.19,
+    "attempt": 0,
+    "decisions": 256
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.64,
+    "waited_s": 4.73,
+    "attempt": 0,
+    "decisions": 187
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.12,
+    "waited_s": 41.19,
+    "attempt": 0,
+    "decisions": 257
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.51,
+    "waited_s": 2.42,
+    "attempt": 0,
+    "decisions": 179
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.78,
+    "waited_s": 41.17,
+    "attempt": 0,
+    "decisions": 254
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.52,
+    "waited_s": 5.24,
+    "attempt": 0,
+    "decisions": 234
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.31,
+    "waited_s": 41.17,
+    "attempt": 0,
+    "decisions": 254
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 5.13,
+    "waited_s": 5.24,
+    "attempt": 0,
+    "decisions": 194
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.05,
+    "waited_s": 41.17,
+    "attempt": 0,
+    "decisions": 253
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.63,
+    "waited_s": 1.73,
+    "attempt": 0,
+    "decisions": 237
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": false,
+    "usable": true,
+    "error": null,
+    "wall_s": 7.02,
+    "waited_s": 41.17,
+    "attempt": 0
+   },
+   {
+    "stage": "inspection",
+    "failed": "the plan leaves the rig's joint ranges"
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.85,
+    "waited_s": 41.17,
+    "attempt": 0,
+    "decisions": 258
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.04,
+    "waited_s": 5.98,
+    "attempt": 0,
+    "decisions": 253
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.63,
+    "waited_s": 41.16,
+    "attempt": 0
+   },
+   {
+    "stage": "inspection",
+    "failed": "the plan leaves the rig's joint ranges"
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.58,
+    "waited_s": 41.16,
+    "attempt": 0,
+    "decisions": 254
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": false,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.72,
+    "waited_s": 5.23,
+    "attempt": 0,
+    "decisions": 234
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.46,
+    "waited_s": 41.16,
+    "attempt": 0,
+    "decisions": 256
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.79,
+    "waited_s": 4.73,
+    "attempt": 0,
+    "decisions": 234
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": false,
+    "usable": true,
+    "error": null,
+    "wall_s": 7.93,
+    "waited_s": 41.16,
+    "attempt": 0
+   },
+   {
+    "stage": "inspection",
+    "failed": "the plan leaves the rig's joint ranges"
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.14,
+    "waited_s": 41.15,
+    "attempt": 0,
+    "decisions": 328
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.75,
+    "waited_s": 2.54,
+    "attempt": 0,
+    "decisions": 232
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.18,
+    "waited_s": 41.14,
+    "attempt": 0,
+    "decisions": 263
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.68,
+    "waited_s": 1.79,
+    "attempt": 0,
+    "decisions": 230
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.48,
+    "waited_s": 41.13,
+    "attempt": 0,
+    "decisions": 268
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.83,
+    "waited_s": 1.94,
+    "attempt": 0,
+    "decisions": 296
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 5.66,
+    "waited_s": 41.12,
+    "attempt": 0,
+    "decisions": 331
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.9,
+    "waited_s": 2.01,
+    "attempt": 0,
+    "decisions": 234
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.15,
+    "waited_s": 41.12,
+    "attempt": 0,
+    "decisions": 309
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.18,
+    "waited_s": 2.28,
+    "attempt": 0,
+    "decisions": 182
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.95,
+    "waited_s": 41.11,
+    "attempt": 0,
+    "decisions": 314
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.85,
+    "waited_s": 1.94,
+    "attempt": 0,
+    "decisions": 180
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.29,
+    "waited_s": 41.1,
+    "attempt": 0,
+    "decisions": 256
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.64,
+    "waited_s": 4.73,
+    "attempt": 0,
+    "decisions": 224
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.61,
+    "waited_s": 41.09,
+    "attempt": 0,
+    "decisions": 326
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.62,
+    "waited_s": 1.73,
+    "attempt": 0,
+    "decisions": 228
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": false,
+    "usable": true,
+    "error": null,
+    "wall_s": 9.97,
+    "waited_s": 41.09,
+    "attempt": 0,
+    "decisions": 258
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": false,
+    "usable": true,
+    "error": null,
+    "wall_s": 5.88,
+    "waited_s": 5.98,
+    "attempt": 0,
+    "decisions": 266
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.33,
+    "waited_s": 41.09,
+    "attempt": 0,
+    "decisions": 257
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.62,
+    "waited_s": 2.43,
+    "attempt": 0,
+    "decisions": 184
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": false,
+    "usable": true,
+    "error": null,
+    "wall_s": 5.99,
+    "waited_s": 41.09,
+    "attempt": 0
+   },
+   {
+    "stage": "inspection",
+    "failed": "the plan leaves the rig's joint ranges"
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": false,
+    "usable": true,
+    "error": null,
+    "wall_s": 8.24,
+    "waited_s": 41.08,
+    "attempt": 0,
+    "decisions": 256
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.8,
+    "waited_s": 4.73,
+    "attempt": 0,
+    "decisions": 231
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.94,
+    "waited_s": 41.08,
+    "attempt": 0,
+    "decisions": 254
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.02,
+    "waited_s": 5.23,
+    "attempt": 0,
+    "decisions": 209
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.51,
+    "waited_s": 41.08,
+    "attempt": 0,
+    "decisions": 334
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.14,
+    "waited_s": 2.24,
+    "attempt": 0,
+    "decisions": 250
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.05,
+    "waited_s": 41.08,
+    "attempt": 0,
+    "decisions": 264
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.02,
+    "waited_s": 2.23,
+    "attempt": 0,
+    "decisions": 177
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.86,
+    "waited_s": 41.07,
+    "attempt": 0,
+    "decisions": 262
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.97,
+    "waited_s": 2.72,
+    "attempt": 0,
+    "decisions": 300
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.21,
+    "waited_s": 41.07,
+    "attempt": 0,
+    "decisions": 257
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.87,
+    "waited_s": 2.42,
+    "attempt": 0,
+    "decisions": 184
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.06,
+    "waited_s": 41.07,
+    "attempt": 0,
+    "decisions": 257
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.31,
+    "waited_s": 2.42,
+    "attempt": 0,
+    "decisions": 257
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.47,
+    "waited_s": 41.07,
+    "attempt": 0,
+    "decisions": 257
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.09,
+    "waited_s": 2.42,
+    "attempt": 0,
+    "decisions": 253
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.77,
+    "waited_s": 41.07,
+    "attempt": 0,
+    "decisions": 270
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.22,
+    "waited_s": 2.33,
+    "attempt": 0,
+    "decisions": 294
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 8.08,
+    "waited_s": 41.07,
+    "attempt": 0
+   },
+   {
+    "stage": "inspection",
+    "failed": "the plan leaves the rig's joint ranges"
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 5.93,
+    "waited_s": 41.06,
+    "attempt": 0,
+    "decisions": 264
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.13,
+    "waited_s": 2.23,
+    "attempt": 0,
+    "decisions": 289
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.26,
+    "waited_s": 41.06,
+    "attempt": 0,
+    "decisions": 250
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.66,
+    "waited_s": 3.75,
+    "attempt": 0,
+    "decisions": 193
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.2,
+    "waited_s": 41.06,
+    "attempt": 0,
+    "decisions": 268
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.61,
+    "waited_s": 1.93,
+    "attempt": 0,
+    "decisions": 194
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 5.3,
+    "waited_s": 41.06,
+    "attempt": 0,
+    "decisions": 327
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.58,
+    "waited_s": 2.76,
+    "attempt": 0,
+    "decisions": 235
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 7.71,
+    "waited_s": 41.06,
+    "attempt": 0
+   },
+   {
+    "stage": "inspection",
+    "failed": "the plan leaves the rig's joint ranges"
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 5.18,
+    "waited_s": 41.05,
+    "attempt": 0,
+    "decisions": 317
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.76,
+    "waited_s": 2.87,
+    "attempt": 0,
+    "decisions": 233
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.57,
+    "waited_s": 41.05,
+    "attempt": 0,
+    "decisions": 270
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.7,
+    "waited_s": 2.32,
+    "attempt": 0,
+    "decisions": 268
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.31,
+    "waited_s": 41.05,
+    "attempt": 0,
+    "decisions": 262
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.61,
+    "waited_s": 2.71,
+    "attempt": 0,
+    "decisions": 184
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.32,
+    "waited_s": 41.05,
+    "attempt": 0,
+    "decisions": 263
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.62,
+    "waited_s": 1.79,
+    "attempt": 0,
+    "decisions": 186
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.13,
+    "waited_s": 41.05,
+    "attempt": 0,
+    "decisions": 306
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 2.09,
+    "waited_s": 2.19,
+    "attempt": 0,
+    "decisions": 185
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.15,
+    "waited_s": 41.05,
+    "attempt": 0,
+    "decisions": 297
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.64,
+    "waited_s": 1.74,
+    "attempt": 0,
+    "decisions": 190
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.47,
+    "waited_s": 41.05,
+    "attempt": 0,
+    "decisions": 292
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.63,
+    "waited_s": 1.73,
+    "attempt": 0,
+    "decisions": 195
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.66,
+    "waited_s": 41.04,
+    "attempt": 0,
+    "decisions": 264
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.56,
+    "waited_s": 2.23,
+    "attempt": 0,
+    "decisions": 183
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 4.12,
+    "waited_s": 41.04,
+    "attempt": 0
+   },
+   {
+    "stage": "inspection",
+    "failed": "the plan leaves the rig's joint ranges"
+   }
+  ],
+  [
+   {
+    "stage": "inspection",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 3.79,
+    "waited_s": 41.04,
+    "attempt": 0,
+    "decisions": 262
+   },
+   {
+    "stage": "regrasp",
+    "imagined_ok": true,
+    "usable": true,
+    "error": null,
+    "wall_s": 1.66,
+    "waited_s": 2.71,
+    "attempt": 0,
+    "decisions": 183
+   }
+  ]
+ ],
+ "controller_estimates": [
+  [
+   {
+    "xy": [
+     0.16771604120731354,
+     -0.05115670710802078
+    ],
+    "yaw": 0.4939015805721283,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.4939015805721283
+   },
+   {
+    "xy": [
+     0.17604899406433105,
+     -0.051536958664655685
+    ],
+    "yaw": 0.5951772928237915,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.5951772928237915
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.17149949073791504,
+     -0.04328012838959694
+    ],
+    "yaw": 0.13477802276611328,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.13477802276611328
+   },
+   {
+    "xy": [
+     0.18150579929351807,
+     -0.01606648415327072
+    ],
+    "yaw": -0.26441311836242676,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.26441311836242676
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.15788356959819794,
+     -0.03518872335553169
+    ],
+    "yaw": 0.16690291464328766,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.16690291464328766
+   },
+   {
+    "xy": [
+     0.15816394984722137,
+     -0.03495582938194275
+    ],
+    "yaw": 0.4355928301811218,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.4355928301811218
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.18890340626239777,
+     -0.04849057272076607
+    ],
+    "yaw": -0.5785679221153259,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.5785679221153259
+   },
+   {
+    "xy": [
+     0.1877836287021637,
+     -0.04849547892808914
+    ],
+    "yaw": -0.5524151921272278,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.5524151921272278
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.16125160455703735,
+     -0.024956637993454933
+    ],
+    "yaw": -0.17552192509174347,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.17552192509174347
+   },
+   {
+    "xy": [
+     0.15006832778453827,
+     -0.006627599708735943
+    ],
+    "yaw": 0.731820285320282,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.731820285320282
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.1964195966720581,
+     -0.025997603312134743
+    ],
+    "yaw": -0.18692247569561005,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.18692247569561005
+   },
+   {
+    "xy": [
+     0.19481275975704193,
+     -0.026562955230474472
+    ],
+    "yaw": -0.1445787250995636,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.1445787250995636
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.16702017188072205,
+     -0.031147155910730362
+    ],
+    "yaw": -0.4775187373161316,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.4775187373161316
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.15786592662334442,
+     -0.023309966549277306
+    ],
+    "yaw": 0.3989093601703644,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.3989093601703644
+   },
+   {
+    "xy": [
+     0.15710918605327606,
+     -0.020684029906988144
+    ],
+    "yaw": 0.10593025386333466,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.10593025386333466
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.1366390734910965,
+     -0.023779746145009995
+    ],
+    "yaw": -0.5331048965454102,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.5331048965454102
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.17616873979568481,
+     -0.02486841008067131
+    ],
+    "yaw": 0.1341247260570526,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.1341247260570526
+   },
+   {
+    "xy": [
+     0.17665864527225494,
+     -0.026920638978481293
+    ],
+    "yaw": -0.03285796567797661,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.03285796567797661
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.12407062947750092,
+     -0.04542338103055954
+    ],
+    "yaw": -0.2950551509857178,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.2950551509857178
+   },
+   {
+    "xy": [
+     0.1513865441083908,
+     -0.02704661712050438
+    ],
+    "yaw": -0.18841809034347534,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.18841809034347534
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.13567151129245758,
+     -0.03863796591758728
+    ],
+    "yaw": -0.013452007435262203,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.013452007435262203
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.17839837074279785,
+     0.0273809302598238
+    ],
+    "yaw": -0.18841581046581268,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.18841581046581268
+   },
+   {
+    "xy": [
+     0.18174926936626434,
+     0.016649305820465088
+    ],
+    "yaw": -0.14697472751140594,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.14697472751140594
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.15473447740077972,
+     -0.02677609771490097
+    ],
+    "yaw": -0.24846641719341278,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.24846641719341278
+   },
+   {
+    "xy": [
+     0.15739181637763977,
+     -0.025703176856040955
+    ],
+    "yaw": -0.27441349625587463,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.27441349625587463
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.1925431340932846,
+     -0.0858270451426506
+    ],
+    "yaw": 0.306364506483078,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.306364506483078
+   },
+   {
+    "xy": [
+     0.1885920763015747,
+     -0.05671658366918564
+    ],
+    "yaw": 0.19991406798362732,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.19991406798362732
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.22334948182106018,
+     -0.027026453986763954
+    ],
+    "yaw": -0.611778736114502,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.611778736114502
+   },
+   {
+    "xy": [
+     0.21685872972011566,
+     -0.02994193509221077
+    ],
+    "yaw": 0.36255720257759094,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.36255720257759094
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.19268415868282318,
+     0.01484803669154644
+    ],
+    "yaw": 0.3464473783969879,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.3464473783969879
+   },
+   {
+    "xy": [
+     0.18161198496818542,
+     0.005148609168827534
+    ],
+    "yaw": -0.5906944274902344,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.5906944274902344
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.22319383919239044,
+     0.005083043128252029
+    ],
+    "yaw": 0.22457489371299744,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.22457489371299744
+   },
+   {
+    "xy": [
+     0.20335739850997925,
+     -0.015706481412053108
+    ],
+    "yaw": -0.5588175654411316,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.5588175654411316
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.1833655685186386,
+     -0.060907796025276184
+    ],
+    "yaw": -0.19778040051460266,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.19778040051460266
+   },
+   {
+    "xy": [
+     0.18480545282363892,
+     -0.05555141344666481
+    ],
+    "yaw": -0.04335128143429756,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.04335128143429756
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.20541544258594513,
+     0.02276352420449257
+    ],
+    "yaw": -0.23290102183818817,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.23290102183818817
+   },
+   {
+    "xy": [
+     0.19441744685173035,
+     -0.00022111833095550537
+    ],
+    "yaw": -0.5232281684875488,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.5232281684875488
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.13010026514530182,
+     -0.01708700880408287
+    ],
+    "yaw": 0.4450027644634247,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.4450027644634247
+   },
+   {
+    "xy": [
+     0.13098309934139252,
+     -0.01738039404153824
+    ],
+    "yaw": 0.43998104333877563,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.43998104333877563
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.17234937846660614,
+     -0.0040421877056360245
+    ],
+    "yaw": 0.47683778405189514,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.47683778405189514
+   },
+   {
+    "xy": [
+     0.17517216503620148,
+     -0.005513033829629421
+    ],
+    "yaw": 0.4285130798816681,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.4285130798816681
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.17547492682933807,
+     -0.03877425566315651
+    ],
+    "yaw": -0.4814976453781128,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.4814976453781128
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.1353742778301239,
+     0.004173022694885731
+    ],
+    "yaw": -0.2033657282590866,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.2033657282590866
+   },
+   {
+    "xy": [
+     0.15044566988945007,
+     -0.0032542687840759754
+    ],
+    "yaw": -0.11973405629396439,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.11973405629396439
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.1970420926809311,
+     -0.03646313026547432
+    ],
+    "yaw": -0.48700863122940063,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.48700863122940063
+   },
+   {
+    "xy": [
+     0.20461346209049225,
+     -0.03579077497124672
+    ],
+    "yaw": -0.5758854150772095,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.5758854150772095
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.21858423948287964,
+     0.005393404047936201
+    ],
+    "yaw": -0.5120303630828857,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.5120303630828857
+   },
+   {
+    "xy": [
+     0.20992770791053772,
+     -0.003228689543902874
+    ],
+    "yaw": -0.49888086318969727,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.49888086318969727
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.14679653942584991,
+     -0.04067407175898552
+    ],
+    "yaw": -0.39991775155067444,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.39991775155067444
+   },
+   {
+    "xy": [
+     0.14244383573532104,
+     -0.02937987446784973
+    ],
+    "yaw": 0.13253569602966309,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.13253569602966309
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.19191628694534302,
+     -0.07018033415079117
+    ],
+    "yaw": -0.02951059676706791,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.02951059676706791
+   },
+   {
+    "xy": [
+     0.1916673332452774,
+     -0.064862459897995
+    ],
+    "yaw": 0.04800781235098839,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.04800781235098839
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.15291862189769745,
+     -0.054866597056388855
+    ],
+    "yaw": 0.08147691935300827,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.08147691935300827
+   },
+   {
+    "xy": [
+     0.1513647735118866,
+     -0.0559399239718914
+    ],
+    "yaw": 0.09253161400556563,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.09253161400556563
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.13942018151283264,
+     -0.03524547442793846
+    ],
+    "yaw": 0.06383045762777328,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.06383045762777328
+   },
+   {
+    "xy": [
+     0.1421310007572174,
+     -0.02913234755396843
+    ],
+    "yaw": -0.13223449885845184,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.13223449885845184
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.14576882123947144,
+     -0.055424273014068604
+    ],
+    "yaw": -0.007380898110568524,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.007380898110568524
+   },
+   {
+    "xy": [
+     0.14937801659107208,
+     -0.05133011192083359
+    ],
+    "yaw": -0.06834840774536133,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.06834840774536133
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.22637589275836945,
+     -0.010394098237156868
+    ],
+    "yaw": 0.4889253079891205,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.4889253079891205
+   },
+   {
+    "xy": [
+     0.2183297574520111,
+     -0.012386009097099304
+    ],
+    "yaw": 0.4634995758533478,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.4634995758533478
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.14465656876564026,
+     -0.02556123025715351
+    ],
+    "yaw": 0.5483120679855347,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.5483120679855347
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.23731200397014618,
+     -0.0322386808693409
+    ],
+    "yaw": 0.39680325984954834,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.39680325984954834
+   },
+   {
+    "xy": [
+     0.22118453681468964,
+     -0.03003046102821827
+    ],
+    "yaw": 0.3821628987789154,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.3821628987789154
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.17966967821121216,
+     -0.037165094166994095
+    ],
+    "yaw": -0.15569464862346646,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.15569464862346646
+   },
+   {
+    "xy": [
+     0.18044263124465942,
+     -0.03820732608437538
+    ],
+    "yaw": -0.2996024787425995,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.2996024787425995
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.22676518559455872,
+     -0.06288377195596695
+    ],
+    "yaw": 0.6161993741989136,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.6161993741989136
+   },
+   {
+    "xy": [
+     0.19598789513111115,
+     -0.03821524977684021
+    ],
+    "yaw": -0.012699674814939497,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.012699674814939497
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.21770979464054108,
+     -0.02661685086786747
+    ],
+    "yaw": -0.33573684096336365,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.33573684096336365
+   },
+   {
+    "xy": [
+     0.21873490512371063,
+     -0.025744013488292694
+    ],
+    "yaw": -0.2773035764694214,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.2773035764694214
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.15369020402431488,
+     0.02436435967683792
+    ],
+    "yaw": -0.7022400498390198,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.7022400498390198
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.20489968359470367,
+     -0.014715684577822685
+    ],
+    "yaw": 0.010073507204651834,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.010073507204651834
+   },
+   {
+    "xy": [
+     0.20386376976966858,
+     -0.02117997594177723
+    ],
+    "yaw": -0.2306724637746811,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.2306724637746811
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.21302026510238647,
+     -0.047341302037239075
+    ],
+    "yaw": 0.77531898021698,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.77531898021698
+   },
+   {
+    "xy": [
+     0.21056334674358368,
+     -0.047111477702856064
+    ],
+    "yaw": -0.6579086184501648,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": -0.6579086184501648
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.14372782409191132,
+     -0.06091786175966263
+    ],
+    "yaw": 0.29853978753089905,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.29853978753089905
+   },
+   {
+    "xy": [
+     0.15033136308193207,
+     -0.05661221593618393
+    ],
+    "yaw": 0.4666159152984619,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.4666159152984619
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.14545120298862457,
+     -0.04607997462153435
+    ],
+    "yaw": 0.4950817823410034,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.4950817823410034
+   },
+   {
+    "xy": [
+     0.14716579020023346,
+     -0.04957157000899315
+    ],
+    "yaw": 0.5550655722618103,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.5550655722618103
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.18925057351589203,
+     -0.0038723680190742016
+    ],
+    "yaw": 0.5253753066062927,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.5253753066062927
+   },
+   {
+    "xy": [
+     0.18938805162906647,
+     -0.00764425378292799
+    ],
+    "yaw": 0.5253723859786987,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.5253723859786987
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.15065304934978485,
+     -0.04885878413915634
+    ],
+    "yaw": 0.6472909450531006,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.6472909450531006
+   },
+   {
+    "xy": [
+     0.14956460893154144,
+     -0.047589704394340515
+    ],
+    "yaw": 0.6824182868003845,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.6824182868003845
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.14429280161857605,
+     -0.053479619324207306
+    ],
+    "yaw": 0.6540312170982361,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.6540312170982361
+   },
+   {
+    "xy": [
+     0.14691318571567535,
+     -0.051858481019735336
+    ],
+    "yaw": 0.7514683604240417,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.7514683604240417
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.22278796136379242,
+     -0.04871833324432373
+    ],
+    "yaw": 0.22221438586711884,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.22221438586711884
+   },
+   {
+    "xy": [
+     0.20036724209785461,
+     -0.03379925712943077
+    ],
+    "yaw": 0.4404698610305786,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.4404698610305786
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.16767491400241852,
+     -0.068037249147892
+    ],
+    "yaw": -0.4319860637187958,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": -0.4319860637187958
+   }
+  ],
+  [
+   {
+    "xy": [
+     0.16372886300086975,
+     -0.04322414845228195
+    ],
+    "yaw": 0.3329354524612427,
+    "regrasp": false,
+    "attempt": 0,
+    "planned_yaw": 0.3329354524612427
+   },
+   {
+    "xy": [
+     0.16574923694133759,
+     -0.04430835694074631
+    ],
+    "yaw": 0.36432209610939026,
+    "regrasp": true,
+    "attempt": 0,
+    "planned_yaw": 0.36432209610939026
+   }
+  ]
+ ],
+ "estimate_errors": [
+  [
+   {
+    "xy_mm": 9.852363319679059,
+    "yaw_deg": 0.5676006728591071,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 4.110462178728572,
+    "yaw_deg": 5.368877027277693,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 30.77924723223754,
+    "yaw_deg": 7.328236319006326,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 33.6737111024047,
+    "yaw_deg": 2.726403195899405,
+    "upright": -0.5081911087036133
+   }
+  ],
+  [
+   {
+    "xy_mm": 7.095641143414833,
+    "yaw_deg": 3.6427178961730435,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 7.355148595590588,
+    "yaw_deg": 15.03463459914687,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 11.020120497802953,
+    "yaw_deg": 14.011618313615244,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 1.119585308598456,
+    "yaw_deg": 0.522460749565364,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 15.061054169905194,
+    "yaw_deg": 8.975753932667917,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 37.17419141593125,
+    "yaw_deg": 28.007441814774833,
+    "upright": -4.76837158203125e-07
+   }
+  ],
+  [
+   {
+    "xy_mm": 3.580907964137517,
+    "yaw_deg": 4.527562499845849,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 4.165684858672592,
+    "yaw_deg": 1.7747614765779907,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 8.30668879269505,
+    "yaw_deg": 6.083731456000398,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 4.541725313662943,
+    "yaw_deg": 0.11757999901447701,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 5.159750756668878,
+    "yaw_deg": 17.321334975716596,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 28.226365273964895,
+    "yaw_deg": 1.7961416762274232,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 3.330791317246509,
+    "yaw_deg": 4.562007143830223,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 1.5797621862787665,
+    "yaw_deg": 10.047862046258373,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 25.286392974365448,
+    "yaw_deg": 22.847693113366333,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 12.201215461993732,
+    "yaw_deg": 2.9016137698095106,
+    "upright": 2.980232238769531e-07
+   }
+  ],
+  [
+   {
+    "xy_mm": 1.9920345357859994,
+    "yaw_deg": 4.141113971783671,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 0.9569063429276983,
+    "yaw_deg": 2.9403161829677416,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 0.4439919951634006,
+    "yaw_deg": 1.200853977794023,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 3.558288606843618,
+    "yaw_deg": 7.603921110041435,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 3.9727728812430665,
+    "yaw_deg": 2.0228424849693165,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 3.8928629169042277,
+    "yaw_deg": 3.0878653445129416,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 10.865266514839652,
+    "yaw_deg": 6.112647061851646,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 4.372782867279554,
+    "yaw_deg": 11.558578868250837,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 7.796422307403224,
+    "yaw_deg": 34.86722357629753,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 18.217801053752776,
+    "yaw_deg": 30.726766316530394,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 6.410415114683271,
+    "yaw_deg": 0.2893507189038352,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 4.15598225147801,
+    "yaw_deg": 2.4541313650151864,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 32.30344030225118,
+    "yaw_deg": 43.945868332396174,
+    "upright": 3.5762786865234375e-07
+   }
+  ],
+  [
+   {
+    "xy_mm": 11.799733714671387,
+    "yaw_deg": 1.0798272945696283,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 14.019674881558775,
+    "yaw_deg": 8.40513239520496,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 0.869763631309361,
+    "yaw_deg": 1.761826805837279,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 11.810166310420588,
+    "yaw_deg": 15.558621099060861,
+    "upright": 0.9208365082740784
+   }
+  ],
+  [
+   {
+    "xy_mm": 2.8892121810763465,
+    "yaw_deg": 10.278558729108136,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 2.6935989617299425,
+    "yaw_deg": 0.847689655248405,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 4.052558329982044,
+    "yaw_deg": 0.414069973148268,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 0.6724771277057979,
+    "yaw_deg": 3.2729583483784106,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 2.0810215214150554,
+    "yaw_deg": 1.3853433636915913,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 0.8209327017143534,
+    "yaw_deg": 4.297410738025806,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 0.7447196769998224,
+    "yaw_deg": 3.5864029864662883,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 8.565999382088092,
+    "yaw_deg": 14.52459876061263,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 7.368217871488119,
+    "yaw_deg": 5.750185998071995,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 0.6179540191149725,
+    "yaw_deg": 3.5742721436135225,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 0.7222622745984704,
+    "yaw_deg": 0.14985605793737225,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 19.807029889829348,
+    "yaw_deg": 35.189167901077894,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 11.840406185560713,
+    "yaw_deg": 7.522645700899691,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 1.2501349652121434,
+    "yaw_deg": 3.935051593475176,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 2.8368443837494217,
+    "yaw_deg": 3.8329980018263132,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 7.222638655004388,
+    "yaw_deg": 0.5446648976262043,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 1.9922983563522012,
+    "yaw_deg": 1.0700114589586738,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 9.171624554365641,
+    "yaw_deg": 10.30440629936158,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 9.136639977124812,
+    "yaw_deg": 11.50907963356211,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 1.476564113141914,
+    "yaw_deg": 2.709868215053303,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 3.1434501748838883,
+    "yaw_deg": 3.992512627600958,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 1.814880261863014,
+    "yaw_deg": 3.529245829057506,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 1.4571651130234033,
+    "yaw_deg": 2.0376861935830464,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 1.513130235854755,
+    "yaw_deg": 4.811014496627732,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 1.994492214006258,
+    "yaw_deg": 8.279842179834597,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 0.9336044295954778,
+    "yaw_deg": 0.9003691967694208,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 5.746136452118789,
+    "yaw_deg": 6.375496646775833,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 3.3805824647541542,
+    "yaw_deg": 8.681813326641834,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 7.02274792443075,
+    "yaw_deg": 37.7503198494935,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 38.08708265288911,
+    "yaw_deg": 22.07956086124,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 0.8733071004847529,
+    "yaw_deg": 4.3561153601684195,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 0.7573572416498854,
+    "yaw_deg": 2.6084150930820194,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 2.234524121708368,
+    "yaw_deg": 0.5193095278798244,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 7.944739082321941,
+    "yaw_deg": 1.846944196387155,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 8.880028532974908,
+    "yaw_deg": 13.560088351245106,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 3.8803882409895074,
+    "yaw_deg": 2.4582747853632205,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 2.372855659692103,
+    "yaw_deg": 7.142004381096758,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 1.2479290749470613,
+    "yaw_deg": 7.493339920492105,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 1.1516937856859337,
+    "yaw_deg": 9.477409982864199,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 1.2616759392155301,
+    "yaw_deg": 2.699130250543544,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 2.293370247345032,
+    "yaw_deg": 2.844787449688651,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 0.578535390658209,
+    "yaw_deg": 3.014603027928093,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 0.6820223253257327,
+    "yaw_deg": 0.35916208241053554,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 3.6647166751350206,
+    "yaw_deg": 6.682670744318815,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 3.3061205803853175,
+    "yaw_deg": 1.3609698336384006,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 0.46179712693502406,
+    "yaw_deg": 7.479818707256419,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 2.2547357105385966,
+    "yaw_deg": 5.001979755632118,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 15.605196977320553,
+    "yaw_deg": 35.32713009519212,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 35.78471449333333,
+    "yaw_deg": 43.71539213659056,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 2.125495020759967,
+    "yaw_deg": 2.4483786381867434,
+    "upright": 1.0
+   }
+  ],
+  [
+   {
+    "xy_mm": 15.8736766670343,
+    "yaw_deg": 3.3280489466764407,
+    "upright": 1.0
+   },
+   {
+    "xy_mm": 0.4691251194979434,
+    "yaw_deg": 1.260429449055813,
+    "upright": 1.0
+   }
+  ]
+ ]
+}

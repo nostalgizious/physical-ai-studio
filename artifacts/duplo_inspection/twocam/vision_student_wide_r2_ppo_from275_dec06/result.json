@@ -1,0 +1,24 @@
+{
+  "recovery_gain_supported": false,
+  "candidate": "/root/physical-ai-studio/artifacts/duplo_inspection/twocam/vision_student_wide_r2_ppo_from275_dec06/model_0.pt",
+  "distilled_baseline": "/root/physical-ai-studio/artifacts/duplo_inspection/twocam/vision_student_rgb_noref_clock_wide_h100_r2/model_275.pt",
+  "report": "artifacts/duplo_inspection/twocam/vision_student_wide_r2_ppo_from275_dec06/test/recovery_eval_final_seed982451.json",
+  "deployable_student": "/root/physical-ai-studio/artifacts/duplo_inspection/twocam/vision_student_wide_r2_ppo_from275_dec06/selected_student.pt",
+  "offset_recovery": {
+    "cases": 16,
+    "wins": 0,
+    "losses": 0,
+    "rate_delta": 0.0,
+    "one_sided_p": 1.0,
+    "metric": "recovered"
+  },
+  "nominal_full_task": {
+    "cases": 16,
+    "wins": 0,
+    "losses": 0,
+    "rate_delta": 0.0,
+    "one_sided_p": 1.0,
+    "metric": "full_task_success"
+  },
+  "selected_checkpoint": "/root/physical-ai-studio/artifacts/duplo_inspection/twocam/vision_student_rgb_noref_clock_wide_h100_r2/model_275.pt"
+}

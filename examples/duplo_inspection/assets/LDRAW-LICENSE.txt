@@ -1,0 +1,16 @@
+duplo_3437.obj is a conversion of the LDraw library's Duplo Brick 2 x 2,
+part 3437, by Tony Hafner. The geometry includes work by Takeshi Takahashi,
+James Jessiman, Mark Kennedy, Niels Karsdorp, Steffen, Tore Eriksson and
+Willy Tschager. Each source in the official part archive credits its author.
+
+Official part and source archive
+https://library.ldraw.org/parts/6083
+https://library.ldraw.org/library/official/parts/3437.zip
+
+Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Changes made here: expanded component transformations, triangulated polygon
+faces, converted to an OBJ in metres, aligned the stud axis with local +Z,
+and fitted the external body to the simulator's 31.8 x 31.8 x 19.2 mm box.
+The source includes the undersurface, central tube and four hollow studs.

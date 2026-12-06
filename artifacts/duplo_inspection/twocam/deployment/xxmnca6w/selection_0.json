@@ -1,0 +1,13 @@
+{
+  "run": "fsandco/so101-duplo-inspection/xxmnca6w",
+  "iteration": 0,
+  "selection": "0",
+  "checkpoint": "/home/ferdinand/Coding/IntelHackathon/physical-ai-studio/artifacts/duplo_inspection/twocam/vision_student_rgb_noref_clock_wide_h100/model_0.pt",
+  "checkpoint_sha256": "4ad730b1e628152a314aed7e34f02aa16ff639f0db6e483a0bd1842d299a5534",
+  "openvino": "/home/ferdinand/Coding/IntelHackathon/physical-ai-studio/artifacts/duplo_inspection/twocam/deployment/xxmnca6w/model_0",
+  "held_out_student": null,
+  "sim_inputs": {
+    "teacher_checkpoint": "/home/ferdinand/Coding/IntelHackathon/physical-ai-studio/artifacts/duplo_inspection/twocam/teacher_wide_plate_v1/plate_checkpoint_001000.pt",
+    "references": "/home/ferdinand/Coding/IntelHackathon/physical-ai-studio/artifacts/duplo_inspection/twocam/bank_wide/references.npz"
+  }
+}

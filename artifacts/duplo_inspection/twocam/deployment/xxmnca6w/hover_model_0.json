@@ -1,0 +1,135 @@
+{
+  "student_sha256": "4ad730b1e628152a314aed7e34f02aa16ff639f0db6e483a0bd1842d299a5534",
+  "teacher_sha256": "e6500ffce62c58dc66dc26a36c4bb6c09fed8037b44de391b7d0fa90183846a3",
+  "bank_sha256": "92722881f50a1dfc4500c902bf0940ea79e197d21434f8f11500552904f884c8",
+  "objective_version": 3,
+  "teacher_lift_lead": true,
+  "progress_clock": true,
+  "complete": true,
+  "controllers": {
+    "student": {
+      "driver": "student",
+      "cases": 4,
+      "seed": 9671,
+      "decision_budget": 1500,
+      "executed_decisions": 1500,
+      "case_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "initial_camera_sha256": [
+        "fea409cf78e07cba161f9923735e8ae304b00b07e26f7591a2d4a203a38ca1a5",
+        "a22449ed3d5e21b1eac96b8b32a40b14837acde7755f2cc191b04b74cf7003be",
+        "a7a0eb628c637e16db37f9772a8a8fbc0f1b3d22083ae306cee762beba873208",
+        "1a72cf4e6ce29147c04f9cf5938c20827b920bea905d939ced9934f743735a13"
+      ],
+      "initial_offsets_mm": [
+        [
+          1.4611482620239258,
+          11.803897857666016,
+          -34.582481384277344
+        ],
+        [
+          11.226118087768555,
+          5.807708740234375,
+          -5.5717902183532715
+        ],
+        [
+          1.4075040817260742,
+          -22.183334350585938,
+          -5.7314558029174805
+        ],
+        [
+          -19.54242515563965,
+          -11.49500560760498,
+          9.400002479553223
+        ]
+      ],
+      "initial_student_action": [
+        [
+          0.013797510415315628,
+          0.0057630836963653564,
+          -0.004886263981461525,
+          0.0035778244491666555,
+          0.0011125598102807999,
+          0.04185284301638603
+        ],
+        [
+          0.025004100054502487,
+          -0.011639508418738842,
+          -0.004680226556956768,
+          0.018570849671959877,
+          -0.005453455727547407,
+          0.05461202934384346
+        ],
+        [
+          0.011028829030692577,
+          -0.009157072752714157,
+          -0.015751780942082405,
+          0.02301698923110962,
+          0.0005642896285280585,
+          0.03944578766822815
+        ],
+        [
+          0.02123267389833927,
+          -0.02328171581029892,
+          -0.014684591442346573,
+          0.024540740996599197,
+          0.0005987066542729735,
+          0.04732464626431465
+        ]
+      ],
+      "pinches": 0,
+      "lifts": 0,
+      "clean_lifts": 0,
+      "completed": 0,
+      "wrong_grips": 0,
+      "timeouts": 4,
+      "mean_return": -4.369020462036133e-05,
+      "mean_episode_components": {
+        "milestone_event_top": 1.0,
+        "milestone_event_pinch": 0.0,
+        "milestone_event_lift": 0.0,
+        "milestone_event_face": 0.0,
+        "milestone_event_setdown": 0.0,
+        "milestone_event_reacquire": 0.0,
+        "milestone_event_handoff": 0.0,
+        "milestone_event_drop": 0.0,
+        "milestone_event_reward": 0.0,
+        "milestone_shaping": 1.126900315284729e-07,
+        "milestone_action_cost": 4.373056799522601e-05,
+        "milestone_harm_cost": 0.0,
+        "milestone_drop_cost": 0.0,
+        "milestone_event_wrong_grip": 0.0,
+        "milestone_event_wrong_lift": 0.0,
+        "milestone_terminal_rollback_cost": -0.11288522183895111
+      },
+      "per_case_return": [
+        -3.637373447418213e-05,
+        -3.7029385566711426e-05,
+        -3.737211227416992e-05,
+        -6.398558616638184e-05
+      ],
+      "first_pinch_decision": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "first_lift_decision": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "max_tip_descent_mm": [
+        1.533705711364746,
+        15.213399887084961,
+        0.0,
+        27.650922775268555
+      ]
+    }
+  }
+}

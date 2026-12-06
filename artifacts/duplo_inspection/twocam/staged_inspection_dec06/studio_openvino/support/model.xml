@@ -1,0 +1,304 @@
+<?xml version="1.0"?>
+<net name="Model38" version="11">
+	<layers>
+		<layer id="0" name="features.1" type="Parameter" version="opset1">
+			<data shape="1,540" element_type="f32" />
+			<output>
+				<port id="0" precision="FP32" names="support_features">
+					<dim>1</dim>
+					<dim>540</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="1" name="Constant_20843" type="Const" version="opset1">
+			<data element_type="f32" shape="1, 540" offset="0" size="2160" />
+			<output>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>540</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="2" name="aten::sub/Subtract" type="Add" version="opset1">
+			<data auto_broadcast="numpy" />
+			<input>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>540</dim>
+				</port>
+				<port id="1" precision="FP32">
+					<dim>1</dim>
+					<dim>540</dim>
+				</port>
+			</input>
+			<output>
+				<port id="2" precision="FP32" names="13">
+					<dim>1</dim>
+					<dim>540</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="3" name="Constant_20844" type="Const" version="opset1">
+			<data element_type="f32" shape="1, 540" offset="2160" size="2160" />
+			<output>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>540</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="4" name="aten::div/Divide" type="Divide" version="opset1">
+			<data auto_broadcast="numpy" m_pythondiv="true" />
+			<input>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>540</dim>
+				</port>
+				<port id="1" precision="FP32">
+					<dim>1</dim>
+					<dim>540</dim>
+				</port>
+			</input>
+			<output>
+				<port id="2" precision="FP32" names="14">
+					<dim>1</dim>
+					<dim>540</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="5" name="aten::clamp/Minimum" type="Clamp" version="opset1">
+			<data min="-8" max="8" />
+			<input>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>540</dim>
+				</port>
+			</input>
+			<output>
+				<port id="1" precision="FP32" names="15">
+					<dim>1</dim>
+					<dim>540</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="6" name="Constant_18542" type="Const" version="opset1">
+			<data element_type="f32" shape="48, 540" offset="4320" size="103680" />
+			<output>
+				<port id="0" precision="FP32" names="10,self.net.0.weight">
+					<dim>48</dim>
+					<dim>540</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="7" name="aten::linear/MatMul" type="MatMul" version="opset1">
+			<data transpose_a="false" transpose_b="true" />
+			<input>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>540</dim>
+				</port>
+				<port id="1" precision="FP32">
+					<dim>48</dim>
+					<dim>540</dim>
+				</port>
+			</input>
+			<output>
+				<port id="2" precision="FP32">
+					<dim>1</dim>
+					<dim>48</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="8" name="Constant_20845" type="Const" version="opset1">
+			<data element_type="f32" shape="1, 48" offset="108000" size="192" />
+			<output>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>48</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="9" name="aten::linear/Add" type="Add" version="opset1">
+			<data auto_broadcast="numpy" />
+			<input>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>48</dim>
+				</port>
+				<port id="1" precision="FP32">
+					<dim>1</dim>
+					<dim>48</dim>
+				</port>
+			</input>
+			<output>
+				<port id="2" precision="FP32" names="16,input0.1">
+					<dim>1</dim>
+					<dim>48</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="10" name="aten::silu/Swish" type="Swish" version="opset4">
+			<input>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>48</dim>
+				</port>
+			</input>
+			<output>
+				<port id="1" precision="FP32" names="17,input1.1">
+					<dim>1</dim>
+					<dim>48</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="11" name="Constant_18538" type="Const" version="opset1">
+			<data element_type="f32" shape="1, 48" offset="108192" size="192" />
+			<output>
+				<port id="0" precision="FP32" names="8,self.net.2.weight">
+					<dim>1</dim>
+					<dim>48</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="12" name="aten::linear/MatMul_1" type="MatMul" version="opset1">
+			<data transpose_a="false" transpose_b="true" />
+			<input>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>48</dim>
+				</port>
+				<port id="1" precision="FP32">
+					<dim>1</dim>
+					<dim>48</dim>
+				</port>
+			</input>
+			<output>
+				<port id="2" precision="FP32">
+					<dim>1</dim>
+					<dim>1</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="13" name="Constant_20846" type="Const" version="opset1">
+			<data element_type="f32" shape="1, 1" offset="108384" size="4" />
+			<output>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>1</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="14" name="aten::linear/Add_1" type="Add" version="opset1">
+			<data auto_broadcast="numpy" />
+			<input>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>1</dim>
+				</port>
+				<port id="1" precision="FP32">
+					<dim>1</dim>
+					<dim>1</dim>
+				</port>
+			</input>
+			<output>
+				<port id="2" precision="FP32" names="18">
+					<dim>1</dim>
+					<dim>1</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="15" name="2" type="Const" version="opset1">
+			<data element_type="i64" shape="" offset="108392" size="8" />
+			<output>
+				<port id="0" precision="I64" names="2" />
+			</output>
+		</layer>
+		<layer id="16" name="aten::squeeze/Squeeze" type="Squeeze" version="opset1">
+			<input>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+					<dim>1</dim>
+				</port>
+				<port id="1" precision="I64" />
+			</input>
+			<output>
+				<port id="2" precision="FP32" names="19,logits.1">
+					<dim>1</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="17" name="aten::sigmoid/Sigmoid" type="Sigmoid" version="opset1">
+			<input>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+				</port>
+			</input>
+			<output>
+				<port id="1" precision="FP32" names="20">
+					<dim>1</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="18" name="Constant_20847" type="Const" version="opset1">
+			<data element_type="f32" shape="1" offset="108400" size="4" />
+			<output>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="19" name="aten::ge/GreaterEqual" type="GreaterEqual" version="opset1">
+			<data auto_broadcast="numpy" />
+			<input>
+				<port id="0" precision="FP32">
+					<dim>1</dim>
+				</port>
+				<port id="1" precision="FP32">
+					<dim>1</dim>
+				</port>
+			</input>
+			<output>
+				<port id="2" precision="BOOL" names="supported">
+					<dim>1</dim>
+				</port>
+			</output>
+		</layer>
+		<layer id="20" name="Result_18578" type="Result" version="opset1" output_names="supported">
+			<input>
+				<port id="0" precision="BOOL">
+					<dim>1</dim>
+				</port>
+			</input>
+		</layer>
+	</layers>
+	<edges>
+		<edge from-layer="0" from-port="0" to-layer="2" to-port="0" />
+		<edge from-layer="1" from-port="0" to-layer="2" to-port="1" />
+		<edge from-layer="2" from-port="2" to-layer="4" to-port="0" />
+		<edge from-layer="3" from-port="0" to-layer="4" to-port="1" />
+		<edge from-layer="4" from-port="2" to-layer="5" to-port="0" />
+		<edge from-layer="5" from-port="1" to-layer="7" to-port="0" />
+		<edge from-layer="6" from-port="0" to-layer="7" to-port="1" />
+		<edge from-layer="7" from-port="2" to-layer="9" to-port="0" />
+		<edge from-layer="8" from-port="0" to-layer="9" to-port="1" />
+		<edge from-layer="9" from-port="2" to-layer="10" to-port="0" />
+		<edge from-layer="10" from-port="1" to-layer="12" to-port="0" />
+		<edge from-layer="11" from-port="0" to-layer="12" to-port="1" />
+		<edge from-layer="12" from-port="2" to-layer="14" to-port="0" />
+		<edge from-layer="13" from-port="0" to-layer="14" to-port="1" />
+		<edge from-layer="14" from-port="2" to-layer="16" to-port="0" />
+		<edge from-layer="15" from-port="0" to-layer="16" to-port="1" />
+		<edge from-layer="16" from-port="2" to-layer="17" to-port="0" />
+		<edge from-layer="17" from-port="1" to-layer="19" to-port="0" />
+		<edge from-layer="18" from-port="0" to-layer="19" to-port="1" />
+		<edge from-layer="19" from-port="2" to-layer="20" to-port="0" />
+	</edges>
+	<rt_info>
+		<info name="OpenVINO Runtime" value="2026.5.0-23836-f36b4c17f38-releases/2026/5" />
+		<Runtime_version value="2026.5.0-23836-f36b4c17f38-releases/2026/5" />
+		<conversion_parameters>
+			<framework value="pytorch" />
+			<is_python_object value="True" />
+		</conversion_parameters>
+	</rt_info>
+</net>

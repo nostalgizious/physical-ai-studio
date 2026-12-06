@@ -1,0 +1,9 @@
+# Six faces and a stable handoff
+
+The mixed robust vision student supplied learned joint corrections throughout a reference motion. In held-out trial 45 the inspection camera recorded all six faces of the red brick. At handoff both jaws kept the brick airborne for 0.48 seconds, the maximum position error was 8.1 mm and the sensor check passed. [Watch the three-view replay](six-face-handoff.mp4?raw=true) · [See the six camera exposures](six_faces.jpg?raw=true)
+
+The 14.96-second video replays 54.80 seconds of recorded motion at 4×, followed by a 1.2-second hold on the final frame. The inspection and wrist cameras use their scene geometry. The additional overhead view shares the same timestamps. The counter advances at the six exposure times in the recorded handoff. Clean replay images show the geometry of the trial, which was evaluated with simulated sensor corruption. [Handoff record and image filenames](handoff.json)
+
+The run used seed 48217, held-out placement 1005 and the severe sensor profile. The evaluation recorded 22 sensor-cleared handoffs in 24 nominal trials and 79 in 96 disturbed trials. Trial 45 was a disturbed start. [Checkpoint](../../../../../artifacts/duplo_inspection/multiview/mixed/student/robust/student_robust.pt) · [Full evaluation](../../../../../artifacts/duplo_inspection/multiview/mixed/student/eval_severe/evidence/full_task_eval.json)
+
+`trial-45.npz` contains the 686 recorded poses, velocities, contact bits, phases and timestamps, plus the 685 joint corrections and actuator targets. Reapplying the repository's independent scorer to these states confirms the same six exposure frames and stable handoff. Its current rule counts three distinct supported regrasps. The archived scorer counted five release windows, including repeated releases before the same later lift. [Trial data](trial-45.npz) · [Both audit results and source hashes](evidence.json)

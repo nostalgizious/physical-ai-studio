@@ -1,0 +1,132 @@
+{
+  "controller": "robust",
+  "trial_id": 45,
+  "clip_id": "1005",
+  "nominal": false,
+  "elapsed_s": 54.80049514770508,
+  "status": "ready_for_vla",
+  "camera": "inspection",
+  "bin_decision": null,
+  "frame": "robot_base",
+  "measured_joint_positions_rad": [
+    0.02844928205013275,
+    -0.5427497625350952,
+    0.24874761700630188,
+    1.4226595163345337,
+    1.562935709953308,
+    0.191282719373703
+  ],
+  "hold_joint_targets_rad": [
+    0.028385456651449203,
+    -0.5429461002349854,
+    0.24832460284233093,
+    1.422635793685913,
+    1.5629204511642456,
+    0.19090817868709564
+  ],
+  "gripper_target_rad": 0.19090817868709564,
+  "block_position_m": [
+    0.22798746824264526,
+    0.002034245291724801,
+    0.12264396995306015
+  ],
+  "block_quaternion_wxyz": [
+    0.6804467439651489,
+    0.011230903677642345,
+    0.01604604162275791,
+    -0.7325357794761658
+  ],
+  "target_position_m": [
+    0.235,
+    0.0,
+    0.125
+  ],
+  "target_quaternion_wxyz": [
+    0.7071067811865476,
+    0.0,
+    0.0,
+    -0.7071067811865476
+  ],
+  "terminal_phase": "handoff",
+  "views": {
+    "+x": {
+      "time_s": 22.639982223510742,
+      "state_index": 283,
+      "phase": "view_positive_x",
+      "grasp": 2,
+      "dwell_s": 0.32,
+      "visible_fraction": 1.0,
+      "normal_dot": 0.9896,
+      "visible_pixels": 3525.9,
+      "rgb_file": "face_plus_x.png"
+    },
+    "+z": {
+      "time_s": 19.03998565673828,
+      "state_index": 238,
+      "phase": "view_top",
+      "grasp": 2,
+      "dwell_s": 0.32,
+      "visible_fraction": 1.0,
+      "normal_dot": 0.5718,
+      "visible_pixels": 2096.5,
+      "rgb_file": "face_plus_z.png"
+    },
+    "-x": {
+      "time_s": 24.47998046875,
+      "state_index": 306,
+      "phase": "view_negative_x",
+      "grasp": 2,
+      "dwell_s": 0.32,
+      "visible_fraction": 1.0,
+      "normal_dot": 0.9994,
+      "visible_pixels": 2919.8,
+      "rgb_file": "face_minus_x.png"
+    },
+    "-z": {
+      "time_s": 20.87998390197754,
+      "state_index": 261,
+      "phase": "view_underside",
+      "grasp": 2,
+      "dwell_s": 0.32,
+      "visible_fraction": 1.0,
+      "normal_dot": 0.7191,
+      "visible_pixels": 4210.5,
+      "rgb_file": "face_minus_z.png"
+    },
+    "+y": {
+      "time_s": 38.48012161254883,
+      "state_index": 481,
+      "phase": "view_positive_y_regrasp",
+      "grasp": 4,
+      "dwell_s": 0.32,
+      "visible_fraction": 1.0,
+      "normal_dot": 0.9997,
+      "visible_pixels": 3587.7,
+      "rgb_file": "face_plus_y.png"
+    },
+    "-y": {
+      "time_s": 40.160160064697266,
+      "state_index": 502,
+      "phase": "view_negative_y_regrasp",
+      "grasp": 4,
+      "dwell_s": 0.24,
+      "visible_fraction": 1.0,
+      "normal_dot": 0.9835,
+      "visible_pixels": 2820.7,
+      "rgb_file": "face_minus_y.png"
+    }
+  },
+  "handoff_measurements": {
+    "measured_dwell_s": 0.480010986328125,
+    "final_phase_ok": true,
+    "continuous_airborne_pinch": true,
+    "max_position_error_m": 0.008062681514130959,
+    "max_rotation_error_deg": 4.804746651635644,
+    "max_drift_m": 0.001100259250961244,
+    "max_linear_speed_m_s": 0.001199975493364036,
+    "max_angular_speed_rad_s": 0.009925306774675846,
+    "max_arm_speed_rad_s": 0.009890878573060036
+  },
+  "pose_measurement_source": "simulation evaluation",
+  "sensor_handoff_ok": true
+}

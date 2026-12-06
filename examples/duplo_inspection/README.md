@@ -1,6 +1,6 @@
 # SO-101 pickup and inspection trajectories
 
-The [presentation media](presentation/) include synchronized student rollouts, a completed six-face simulation and physical anomaly images. The simulator and recurrent training changes for this branch are in the [companion mjlab commit](https://github.com/Atarilab/mjlab/commit/c44d27b6a2c960ee83266070901c473d3e6b03a8). Check it out alongside Studio as `../mjlab` when running the simulation and training commands below.
+The [presentation media](presentation/) include a direct camera student picking up a blue brick, a separate reference-assisted six-face inspection, and physical anomaly images. The simulator and recurrent training changes for this branch are in the [companion mjlab commit](https://github.com/Atarilab/mjlab/commit/c44d27b6a2c960ee83266070901c473d3e6b03a8). Check it out alongside Studio as `../mjlab` when running the simulation and training commands below.
 
 For the reference-free RGB progress-clock student, the [SO-101 deployment guide](DEPLOY.md) covers checkpoint
 selection, Physical AI Runtime/OpenVINO export, recorded replay, motor calibration, and live shadow control.

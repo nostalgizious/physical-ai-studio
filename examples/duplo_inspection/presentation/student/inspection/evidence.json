@@ -1,0 +1,220 @@
+{
+  "controller": "Mixed robust vision student predicts residual corrections to a reference motion",
+  "seed": 48217,
+  "trial": {
+    "duration_s": 54.80049514770508,
+    "shots": {
+      "+x": {
+        "time_s": 22.639982223510742,
+        "state_index": 283,
+        "phase": "view_positive_x",
+        "grasp": 2,
+        "dwell_s": 0.32,
+        "visible_fraction": 1.0,
+        "normal_dot": 0.9896,
+        "visible_pixels": 3525.9,
+        "rgb_file": "face_plus_x.png"
+      },
+      "+z": {
+        "time_s": 19.03998565673828,
+        "state_index": 238,
+        "phase": "view_top",
+        "grasp": 2,
+        "dwell_s": 0.32,
+        "visible_fraction": 1.0,
+        "normal_dot": 0.5718,
+        "visible_pixels": 2096.5,
+        "rgb_file": "face_plus_z.png"
+      },
+      "-x": {
+        "time_s": 24.47998046875,
+        "state_index": 306,
+        "phase": "view_negative_x",
+        "grasp": 2,
+        "dwell_s": 0.32,
+        "visible_fraction": 1.0,
+        "normal_dot": 0.9994,
+        "visible_pixels": 2919.8,
+        "rgb_file": "face_minus_x.png"
+      },
+      "-z": {
+        "time_s": 20.87998390197754,
+        "state_index": 261,
+        "phase": "view_underside",
+        "grasp": 2,
+        "dwell_s": 0.32,
+        "visible_fraction": 1.0,
+        "normal_dot": 0.7191,
+        "visible_pixels": 4210.5,
+        "rgb_file": "face_minus_z.png"
+      },
+      "+y": {
+        "time_s": 38.48012161254883,
+        "state_index": 481,
+        "phase": "view_positive_y_regrasp",
+        "grasp": 4,
+        "dwell_s": 0.32,
+        "visible_fraction": 1.0,
+        "normal_dot": 0.9997,
+        "visible_pixels": 3587.7,
+        "rgb_file": "face_plus_y.png"
+      },
+      "-y": {
+        "time_s": 40.160160064697266,
+        "state_index": 502,
+        "phase": "view_negative_y_regrasp",
+        "grasp": 4,
+        "dwell_s": 0.24,
+        "visible_fraction": 1.0,
+        "normal_dot": 0.9835,
+        "visible_pixels": 2820.7,
+        "rgb_file": "face_minus_y.png"
+      }
+    },
+    "missing_faces": [],
+    "first_seen_on_grasp": {
+      "+x": 2,
+      "+z": 2,
+      "-x": 2,
+      "-z": 2,
+      "+y": 4,
+      "-y": 4
+    },
+    "views_across_grasps": true,
+    "surface_sample_coverage": {
+      "+x": 1.0,
+      "-x": 1.0,
+      "+y": 1.0,
+      "-y": 1.0,
+      "+z": 1.0,
+      "-z": 1.0
+    },
+    "supported_regrasps": [
+      [
+        9.119994163513184,
+        14.479989051818848
+      ],
+      [
+        29.119976043701172,
+        30.319974899291992
+      ],
+      [
+        30.559974670410156,
+        34.720035552978516
+      ],
+      [
+        43.92024612426758,
+        49.440372467041016
+      ],
+      [
+        49.68037796020508,
+        50.32039260864258
+      ]
+    ],
+    "handoff": {
+      "measured_dwell_s": 0.480010986328125,
+      "final_phase_ok": true,
+      "continuous_airborne_pinch": true,
+      "max_position_error_m": 0.008062681514130959,
+      "max_rotation_error_deg": 4.804746651635644,
+      "max_drift_m": 0.001100259250961244,
+      "max_linear_speed_m_s": 0.001199975493364036,
+      "max_angular_speed_rad_s": 0.009925306774675846,
+      "max_arm_speed_rad_s": 0.009890878573060036
+    },
+    "stable_oriented_hover": true,
+    "ready_for_vla": true,
+    "trial_id": 45,
+    "clip_id": "1005",
+    "nominal": false,
+    "physical_completion": true,
+    "sensor_handoff_ok": true,
+    "start_family": "side_pos_x"
+  },
+  "held_out": true,
+  "reference_split": "eval",
+  "motion_source": "robust_trajectories.npz, row selected by trial_id == 45, valid states only",
+  "weights": "artifacts/duplo_inspection/multiview/mixed/student/robust/student_robust.pt",
+  "weights_sha256": "f6a6b8818cbd4cbf03f053fec82b691ecbeb42a78f9089b4838468b3f78c62f9",
+  "source_trajectories_sha256": "16cc79e21b401888dc613b1daf5e3a41f07b44aa9e7df057ad227aa7aa93c5a3",
+  "repeat_audit": {
+    "supported_regrasps": [
+      [
+        9.119994163513184,
+        14.479989051818848
+      ],
+      [
+        29.119976043701172,
+        30.319974899291992
+      ],
+      [
+        43.92024612426758,
+        49.440372467041016
+      ]
+    ],
+    "ready_for_vla": true,
+    "stable_oriented_hover": true,
+    "handoff": {
+      "measured_dwell_s": 0.480010986328125,
+      "final_phase_ok": true,
+      "continuous_airborne_pinch": true,
+      "max_position_error_m": 0.008062681514130959,
+      "max_rotation_error_deg": 4.804746651635644,
+      "max_drift_m": 0.001100259250961244,
+      "max_linear_speed_m_s": 0.001199975493364036,
+      "max_angular_speed_rad_s": 0.009925306774675846,
+      "max_arm_speed_rad_s": 0.009890878573060036
+    }
+  },
+  "base_scene_sha256": "7ab104f00c87209ccc73598ca275caa99cf8fd5756f02156c5b3b97004c1d445",
+  "render_scene_sha256": "c3622ede213bc351fc7239e0aae557e6ebde0cac042ba4747de05206099569c2",
+  "camera_views": {
+    "inspection": "scene camera",
+    "overhead": "additional observer camera",
+    "wrist_rgb": "scene camera"
+  },
+  "render": "Clean synchronized MuJoCo replay from recorded simulation states. The evaluation used severe sensor corruption.",
+  "episode_playback_speed": 4,
+  "terminal_freeze_s": 1.2,
+  "fps": 25,
+  "evaluated_trials": {
+    "nominal": {
+      "cases": 24,
+      "all_six_faces": 24,
+      "two_supported_regrasps": 24,
+      "faces_across_grasps": 24,
+      "stable_oriented_hover": 24,
+      "physical_completion": 24,
+      "sensor_gate_withheld": 2,
+      "ready_for_vla": 22,
+      "face_exposures": {
+        "+x": 24,
+        "-x": 24,
+        "+y": 24,
+        "-y": 24,
+        "+z": 24,
+        "-z": 24
+      }
+    },
+    "disturbed": {
+      "cases": 96,
+      "all_six_faces": 93,
+      "two_supported_regrasps": 93,
+      "faces_across_grasps": 93,
+      "stable_oriented_hover": 92,
+      "physical_completion": 92,
+      "sensor_gate_withheld": 13,
+      "ready_for_vla": 79,
+      "face_exposures": {
+        "+x": 93,
+        "-x": 93,
+        "+y": 93,
+        "-y": 93,
+        "+z": 93,
+        "-z": 93
+      }
+    }
+  },
+  "video_sha256": "f13fc7e3dcb734ba989c971dd5444b097bd063aae24f00395b198f7d902a5e9c",
+  "saved_trial_sha256": "1e4e36ac7014e134bf058035645ce1acacb46d5a4687e4503a98340b1b8c7971"
+}

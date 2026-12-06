@@ -1,0 +1,49 @@
+{
+  "stage": "final direct reference-free vision GRU, reflection held-out evaluation",
+  "controller": "vision student only, all six joints; no camera-guided pickup handoff",
+  "source_rollouts": "artifacts/duplo_inspection/plate/final-direct-reflection/rollouts.npz",
+  "source_rollouts_sha256": "0fd75cbc8b2d4941207ebc77d440352a512351ab84dacc9bbdb169c14b82e567",
+  "audit": "artifacts/duplo_inspection/plate/final-direct-reflection/plate_audit.json",
+  "audit_sha256": "f6aee8a0f82c94ed48f94e98ff255d5df265698ca502fc435759adf23ce71af3",
+  "evaluation": "artifacts/duplo_inspection/plate/final-direct-reflection/evaluation.json",
+  "evaluation_sha256": "108ce1f680eac922c47e8a3b5d03e0d66fbc20e42ca52dc97f3f439bf44ebcf3",
+  "scene": "artifacts/duplo_inspection/plate/scene.xml",
+  "scene_sha256": "a6ed2770c1d36c961c6af31be333a3d20e832f57ebd5aed8952d02de24cfaeb8",
+  "checkpoint": "artifacts/duplo_inspection/plate/student-visual-feedback/student.pt",
+  "checkpoint_sha256": "8e19fe563a7cd32878d7d3e0bbb3e88c7fb3a5205cbdfbc2730a273524a5f868",
+  "profile": "reflection",
+  "seed": 104927,
+  "trial_index": 3,
+  "case_id": 3,
+  "placement_id": "15",
+  "layout_seed": 303589622,
+  "target_color": "baby_blue",
+  "excerpt_time_s": [
+    1.6,
+    7.52
+  ],
+  "source_interval_s": 0.08,
+  "playback_speed": 1,
+  "video_fps": 12.5,
+  "full_episode_duration_s": 56.0,
+  "measured_bilateral_airborne_hold_s": [
+    4.88,
+    7.68
+  ],
+  "target_max_z_m": 0.1367974579334259,
+  "end_frame_target_z_m": 0.13502149283885956,
+  "end_frame_contacts": [
+    true,
+    true,
+    false
+  ],
+  "full_episode_target_lift": true,
+  "full_episode_physical_inspection": false,
+  "wrong_brick_lifts": [],
+  "camera_provenance": {
+    "top": "additional replay viewpoint; not policy input",
+    "side": "additional replay viewpoint (scene inspection camera); not policy input",
+    "wrist": "scene wrist_rgb camera at original policy camera geometry; rerendered clean RGB from saved states, not archived sensor pixels or the corrupted policy input"
+  },
+  "video_sha256": "2960b69e46fe45a2dc910783ba5c9239490c24eb577ea21931fdff0b8eb39d86"
+}

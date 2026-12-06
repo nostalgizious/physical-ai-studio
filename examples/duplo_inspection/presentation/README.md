@@ -1,20 +1,13 @@
 # SO-101 inspection media
 
-[Download the slide media ZIP](slide-media.zip?raw=true) for the videos, individual pictures and source notes.
+For a slide about the **vision student**, use the six-second pickup. The camera policy commands all six joints, closes both jaws around the blue brick and lifts it clear of the plate. The top, side and wrist panels replay the same held-out simulation trial. [Download the pickup MP4](student/pickup/vision_student_successful_pickup.mp4?raw=true) · [Download all slide media](slide-media.zip?raw=true)
 
-The vision-student clips show what each camera saw on the same simulation step. The six-face clip shows a completed inspection using a separate controller. The anomaly images come from the team's physical brick inspection.
+| Slide | What the audience sees | Media |
+| --- | --- | --- |
+| Vision-guided pickup | The blue brick rises between the jaws. Both jaws hold it clear of the plate for 2.8 seconds in the recorded trial. Real-time playback. | [Three views](student/pickup/vision_student_successful_pickup.mp4?raw=true) · [Top](student/views/top.mp4?raw=true) · [Side](student/views/side.mp4?raw=true) · [Wrist](student/views/wrist.mp4?raw=true) |
+| Six-face inspection and handoff | A separate vision student corrects a reference motion as the arm reorients the red brick. The inspection camera captures all six faces and the arm holds the brick at handoff. One continuous 54.8-second simulation trial shown at 4×. | [Three views](student/inspection/six-face-handoff.mp4?raw=true) · [Six captured faces](student/inspection/six_faces.jpg?raw=true) |
+| Physical anomaly detection | The original photo of the marked red brick, the YOLO mask and the PatchCore heatmap. The team's reported score was 56.3 against a threshold of 46.1. The fourth panel shows a simulated unmarked reference. | [Comparison image](anomalies/contact_sheet.png?raw=true) · [Individual images](anomalies/) |
 
-| File | What you can show |
-| --- | --- |
-| [Original vision student, three views](student/xxmnca6w_case0.mp4?raw=true) | 12 seconds at real time. Checkpoint `xxmnca6w/model_0` approaches the brick. The top, side and wrist views stay synchronized. This episode records no pinch or lift. |
-| [Later vision student, three views](student/later_student_case6.mp4?raw=true) | 12 seconds at real time from the later selected checkpoint. The student approaches a different layout and records no pinch or lift in the excerpt. |
-| [Completed six-face inspection](six-face-inspection-4x.mp4?raw=true) | 15 seconds at 4× playback. A camera-selected inspection routine with the mixed residual student reorients the brick, captures six faces and reaches handoff in simulation. The right panel fills with actual accepted camera crops. |
-| [Physical anomaly, mask and heatmap](anomalies/contact_sheet.png?raw=true) | A slide-ready comparison. The physical red brick has a dark surface mark. The team's slide reports a PatchCore score of 56.3 against a threshold of 46.1. The fourth panel is a simulated unmarked reference. |
+![Three synchronized views of the direct vision student holding the blue brick clear of the plate](student-views.jpg)
 
-For slide layout, the original student's [top](student/views/top.mp4?raw=true), [side](student/views/side.mp4?raw=true) and [wrist](student/views/wrist.mp4?raw=true) panels are also available as separate MP4s with the same timing. The [individual anomaly images](anomalies/) retain their original resolution. The [student notes](student/) include both checkpoint hashes, seeds, measured outcomes and rendering commands.
-
-The accelerated inspection clip uses [the original one-minute replay](../../../artifacts/duplo_inspection/multiview/demo/inspection.mp4?raw=true). The run used seed 64137, held-out placement 1000 and the mixed robust student on a camera-selected motion program. The [session result](../../../artifacts/duplo_inspection/multiview/demo/session_eval.json) and [replay audit](../../../artifacts/duplo_inspection/multiview/demo/replay_audit.json) record five supported regrasps and a validated handoff.
-
-![Camera views from the original vision student](student-views.jpg)
-
-![Physical surface mark with detector outputs and a simulated reference](anomalies/contact_sheet.png)
+The student notes identify the checkpoint, trial and measured outcome for each video. [Student evidence](student/) · [Anomaly image sources](anomalies/README.md)

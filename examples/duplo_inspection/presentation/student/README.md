@@ -1,21 +1,10 @@
-# SO-101 vision student simulation footage
+# Vision student simulation footage
 
-Both files are 1280×720, 12.5 fps H.264/yuv420p MP4 with a fast-start index. Each frame combines **the same simulation instant** from the fixed overhead camera (`cam_high`), fixed side camera (`cam_low`), and robot wrist RGB camera (`wrist_rgb`). All six robot joints are driven by the listed vision-student policy. The simulation uses `artifacts/duplo_inspection/twocam/plate_scene.xml` and `bank_wide/references.npz`; no physical robot recording is used.
+| Video | What drove the arm | Verified outcome |
+| --- | --- | --- |
+| [Blue target pickup](pickup/vision_student_successful_pickup.mp4?raw=true) | A recurrent camera policy used camera features and joint encoders to command all six joints directly. Reflection evaluation, seed 104927, case 3. | Both jaws held the target clear of the support from 4.88 to 7.68 s. This rollout qualified for pickup only. [Trial details](pickup/) |
+| [Red brick inspection](inspection/six-face-handoff.mp4?raw=true) | The mixed robust vision student applied learned corrections to a reference motion. Severe sensor evaluation, seed 48217, held-out placement 1005, trial 45. | The inspection camera captured all six faces across multiple grasps. The arm held the brick steady and passed the sensor handoff check. [Trial details and face images](inspection/) |
 
-| File | Controller and source | Episode | Observed outcome in the 12 s excerpt |
-| --- | --- | --- | --- |
-| `xxmnca6w_case0.mp4` | W&B `fsandco/so101-duplo-inspection/xxmnca6w`, iteration 0, `vision_student_rgb_noref_clock_wide_h100/model_0.pt` (SHA-256 `4ad730b1e628152a314aed7e34f02aa16ff639f0db6e483a0bd1842d299a5534`) | evaluation seed 9671, case 0 | Robot approaches the block. No target pinch, sustained lift, or task completion in the excerpt. |
-| `later_student_case6.mp4` | Later selected RGB vision student, `vision_student_wide_r2_ppo_from275_dec06/selected_student.pt` (SHA-256 `ced00608020191f1dfbefe8f65bda35eb17d0e41ea92bf771c23a4cdbc216c37`) | evaluation seed 982451, case 6 | Robot approaches the block. No target pinch, sustained lift, or task completion in the excerpt. |
+The clean camera replays show recorded MuJoCo states. The top, side and wrist panels in the pickup video can also be downloaded individually. [Top](views/top.mp4?raw=true) · [Side](views/side.mp4?raw=true) · [Wrist](views/wrist.mp4?raw=true)
 
-The matching `.json` files record the exact episode IDs and measured milestone events. `artifacts/duplo_inspection/twocam/deployment/xxmnca6w/selection_0.json` connects the original W&B run to its checkpoint. `artifacts/duplo_inspection/twocam/vision_student_wide_r2_ppo_from275_dec06/result.json` identifies the later selected checkpoint. The [completed six-face inspection](../six-face-inspection-4x.mp4?raw=true) used a separate controller.
-
-To render the clips again, first fetch the wide reference bank and teacher with the `--with-sim-inputs` command in the [deployment guide](../../DEPLOY.md). Run the following from the Studio checkout using the companion mjlab environment on a CUDA device.
-
-```bash
-export PYTHONPATH=examples/duplo_inspection:../mjlab/src MUJOCO_GL=egl
-PY=${MJLAB_PYTHON:-../mjlab/.venv/bin/python}
-$PY examples/duplo_inspection/presentation/student/render_student.py --checkpoint artifacts/duplo_inspection/twocam/vision_student_rgb_noref_clock_wide_h100/model_0.pt --output examples/duplo_inspection/presentation/student/xxmnca6w_case0.mp4 --seed 9671 --case 0 --decisions 150 --label 'W&B xxmnca6w / model_0'
-$PY examples/duplo_inspection/presentation/student/render_student.py --checkpoint artifacts/duplo_inspection/twocam/vision_student_wide_r2_ppo_from275_dec06/selected_student.pt --output examples/duplo_inspection/presentation/student/later_student_case6.mp4 --seed 982451 --case 6 --decisions 150 --label 'Later vision student / selected'
-```
-
-Checked with FFprobe and a full FFmpeg decode: both have 151 frames, duration 12.08 s, H.264, yuv420p, 1280×720. Representative frames were inspected visually.
+The originally requested W&B run, `fsandco/so101-duplo-inspection/xxmnca6w`, is a separate two-camera experiment. Its exported `model_0` recorded zero pinches, lifts and completions across four trials of 1,500 decisions each. Its later selected PPO descendant also recorded zero early acquisitions, endpoints and full-task successes on each of the 16-case nominal and offset evaluations. [Original run evaluation](../../../../artifacts/duplo_inspection/twocam/deployment/xxmnca6w/hover_model_0.json) · [Later checkpoint evaluation](../../../../artifacts/duplo_inspection/twocam/vision_student_wide_r2_ppo_from275_dec06/test/recovery_eval_final_seed982451.json)

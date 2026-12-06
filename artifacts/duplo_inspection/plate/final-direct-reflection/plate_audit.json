@@ -1,0 +1,743 @@
+{
+  "rollouts": {
+    "summary": {
+      "cases": 12,
+      "target_lifts": 6,
+      "wrong_brick_lifts": 0,
+      "six_faces_visible": 0,
+      "two_supported_regrasps": 1,
+      "stable_final_hover": 0,
+      "physical_inspections": 0,
+      "initially_blocked": 11,
+      "cleared_after_contact": 3,
+      "cleared_then_lifted": 1,
+      "bystander_outside_rim": 0
+    },
+    "by_target_color": {
+      "baby_blue": {
+        "cases": 2,
+        "target_lifts": 2,
+        "wrong_brick_lifts": 0,
+        "six_faces_visible": 0,
+        "two_supported_regrasps": 1,
+        "stable_final_hover": 0,
+        "physical_inspections": 0,
+        "initially_blocked": 2,
+        "cleared_after_contact": 0,
+        "cleared_then_lifted": 0,
+        "bystander_outside_rim": 0
+      },
+      "red": {
+        "cases": 4,
+        "target_lifts": 2,
+        "wrong_brick_lifts": 0,
+        "six_faces_visible": 0,
+        "two_supported_regrasps": 0,
+        "stable_final_hover": 0,
+        "physical_inspections": 0,
+        "initially_blocked": 4,
+        "cleared_after_contact": 1,
+        "cleared_then_lifted": 0,
+        "bystander_outside_rim": 0
+      },
+      "white_checker": {
+        "cases": 2,
+        "target_lifts": 1,
+        "wrong_brick_lifts": 0,
+        "six_faces_visible": 0,
+        "two_supported_regrasps": 0,
+        "stable_final_hover": 0,
+        "physical_inspections": 0,
+        "initially_blocked": 2,
+        "cleared_after_contact": 0,
+        "cleared_then_lifted": 0,
+        "bystander_outside_rim": 0
+      },
+      "yellow": {
+        "cases": 4,
+        "target_lifts": 1,
+        "wrong_brick_lifts": 0,
+        "six_faces_visible": 0,
+        "two_supported_regrasps": 0,
+        "stable_final_hover": 0,
+        "physical_inspections": 0,
+        "initially_blocked": 3,
+        "cleared_after_contact": 2,
+        "cleared_then_lifted": 1,
+        "bystander_outside_rim": 0
+      }
+    },
+    "by_start_height": {
+      "low": {
+        "cases": 3,
+        "target_lifts": 2,
+        "wrong_brick_lifts": 0,
+        "six_faces_visible": 0,
+        "two_supported_regrasps": 0,
+        "stable_final_hover": 0,
+        "physical_inspections": 0,
+        "initially_blocked": 3,
+        "cleared_after_contact": 1,
+        "cleared_then_lifted": 1,
+        "bystander_outside_rim": 0
+      },
+      "middle": {
+        "cases": 5,
+        "target_lifts": 2,
+        "wrong_brick_lifts": 0,
+        "six_faces_visible": 0,
+        "two_supported_regrasps": 0,
+        "stable_final_hover": 0,
+        "physical_inspections": 0,
+        "initially_blocked": 4,
+        "cleared_after_contact": 1,
+        "cleared_then_lifted": 0,
+        "bystander_outside_rim": 0
+      },
+      "high": {
+        "cases": 4,
+        "target_lifts": 2,
+        "wrong_brick_lifts": 0,
+        "six_faces_visible": 0,
+        "two_supported_regrasps": 1,
+        "stable_final_hover": 0,
+        "physical_inspections": 0,
+        "initially_blocked": 4,
+        "cleared_after_contact": 1,
+        "cleared_then_lifted": 0,
+        "bystander_outside_rim": 0
+      }
+    },
+    "trials": [
+      {
+        "duration_s": 56.0,
+        "shots": {},
+        "missing_faces": [
+          "+x",
+          "-x",
+          "+y",
+          "-y",
+          "+z",
+          "-z"
+        ],
+        "first_seen_on_grasp": {},
+        "views_across_grasps": false,
+        "surface_sample_coverage": {
+          "+x": 0.0,
+          "-x": 0.0,
+          "+y": 0.0,
+          "-y": 0.0,
+          "+z": 0.0,
+          "-z": 0.0
+        },
+        "supported_regrasps": [],
+        "handoff": {
+          "measured_dwell_s": 0.4799999999999969,
+          "final_phase_ok": true,
+          "continuous_airborne_pinch": false,
+          "max_position_error_m": 0.11693311199294562,
+          "max_rotation_error_deg": 135.14663912745345,
+          "max_drift_m": 5.771751148131443e-07,
+          "max_linear_speed_m_s": 1.170502946479246e-05,
+          "max_angular_speed_rad_s": 8.172512025339529e-05,
+          "max_arm_speed_rad_s": 1.0388091802597046
+        },
+        "stable_oriented_hover": false,
+        "target_lift": true,
+        "target_max_z_m": 0.14803378283977509,
+        "geometrically_visible_faces": 0,
+        "target_slot_color": "red",
+        "layout_seed": 361426054,
+        "start_dz_mm": -0.8480846881866455,
+        "approach_blockers": 1,
+        "contacted_blockers": 0,
+        "measured_clearances": [],
+        "clearance_then_pick": false,
+        "wrong_grasp_slots": [],
+        "distractor_centers_outside_rim": 0,
+        "physical_inspection": false
+      },
+      {
+        "duration_s": 56.0,
+        "shots": {},
+        "missing_faces": [
+          "+x",
+          "-x",
+          "+y",
+          "-y",
+          "+z",
+          "-z"
+        ],
+        "first_seen_on_grasp": {},
+        "views_across_grasps": false,
+        "surface_sample_coverage": {
+          "+x": 0.0,
+          "-x": 0.0,
+          "+y": 0.0,
+          "-y": 0.0,
+          "+z": 0.0,
+          "-z": 0.0
+        },
+        "supported_regrasps": [],
+        "handoff": {
+          "measured_dwell_s": 0.4799999999999969,
+          "final_phase_ok": true,
+          "continuous_airborne_pinch": false,
+          "max_position_error_m": 0.1102523117918778,
+          "max_rotation_error_deg": 104.77076602973119,
+          "max_drift_m": 3.1447611945623066e-06,
+          "max_linear_speed_m_s": 1.1347668078087736e-05,
+          "max_angular_speed_rad_s": 0.0002208203950431198,
+          "max_arm_speed_rad_s": 2.5340993404388428
+        },
+        "stable_oriented_hover": false,
+        "target_lift": false,
+        "target_max_z_m": 0.08989737927913666,
+        "geometrically_visible_faces": 0,
+        "target_slot_color": "yellow",
+        "layout_seed": 1084117511,
+        "start_dz_mm": -10.263495147228241,
+        "approach_blockers": 2,
+        "contacted_blockers": 1,
+        "measured_clearances": [],
+        "clearance_then_pick": false,
+        "wrong_grasp_slots": [],
+        "distractor_centers_outside_rim": 0,
+        "physical_inspection": false
+      },
+      {
+        "duration_s": 56.0,
+        "shots": {},
+        "missing_faces": [
+          "+x",
+          "-x",
+          "+y",
+          "-y",
+          "+z",
+          "-z"
+        ],
+        "first_seen_on_grasp": {},
+        "views_across_grasps": false,
+        "surface_sample_coverage": {
+          "+x": 0.0,
+          "-x": 0.0,
+          "+y": 0.0,
+          "-y": 0.0,
+          "+z": 0.0,
+          "-z": 0.0
+        },
+        "supported_regrasps": [],
+        "handoff": {
+          "measured_dwell_s": 0.4799999999999969,
+          "final_phase_ok": true,
+          "continuous_airborne_pinch": false,
+          "max_position_error_m": 0.11643422538808913,
+          "max_rotation_error_deg": 98.10905148553631,
+          "max_drift_m": 1.8820204559233389e-06,
+          "max_linear_speed_m_s": 0.012692605145275593,
+          "max_angular_speed_rad_s": 1.1009920835494995,
+          "max_arm_speed_rad_s": 1.6734451055526733
+        },
+        "stable_oriented_hover": false,
+        "target_lift": false,
+        "target_max_z_m": 0.08774656802415848,
+        "geometrically_visible_faces": 0,
+        "target_slot_color": "red",
+        "layout_seed": 1837601415,
+        "start_dz_mm": 7.998242974281311,
+        "approach_blockers": 4,
+        "contacted_blockers": 4,
+        "measured_clearances": [
+          {
+            "slot": 1,
+            "time_s": 3.92,
+            "gain_mm": 4.565969818021942
+          },
+          {
+            "slot": 5,
+            "time_s": 19.92,
+            "gain_mm": 11.233712332177985
+          }
+        ],
+        "clearance_then_pick": false,
+        "wrong_grasp_slots": [],
+        "distractor_centers_outside_rim": 0,
+        "physical_inspection": false
+      },
+      {
+        "duration_s": 56.0,
+        "shots": {},
+        "missing_faces": [
+          "+x",
+          "-x",
+          "+y",
+          "-y",
+          "+z",
+          "-z"
+        ],
+        "first_seen_on_grasp": {},
+        "views_across_grasps": false,
+        "surface_sample_coverage": {
+          "+x": 0.0,
+          "-x": 0.0,
+          "+y": 0.0,
+          "-y": 0.0,
+          "+z": 0.0,
+          "-z": 0.0
+        },
+        "supported_regrasps": [],
+        "handoff": {
+          "measured_dwell_s": 0.4799999999999969,
+          "final_phase_ok": true,
+          "continuous_airborne_pinch": false,
+          "max_position_error_m": 0.1215446021520457,
+          "max_rotation_error_deg": 162.74171359442667,
+          "max_drift_m": 4.950169113726588e-06,
+          "max_linear_speed_m_s": 0.00010954435128951445,
+          "max_angular_speed_rad_s": 0.005653037689626217,
+          "max_arm_speed_rad_s": 2.1958706378936768
+        },
+        "stable_oriented_hover": false,
+        "target_lift": true,
+        "target_max_z_m": 0.1367974579334259,
+        "geometrically_visible_faces": 0,
+        "target_slot_color": "baby_blue",
+        "layout_seed": 303589622,
+        "start_dz_mm": -9.267233312129974,
+        "approach_blockers": 1,
+        "contacted_blockers": 0,
+        "measured_clearances": [],
+        "clearance_then_pick": false,
+        "wrong_grasp_slots": [],
+        "distractor_centers_outside_rim": 0,
+        "physical_inspection": false
+      },
+      {
+        "duration_s": 56.0,
+        "shots": {
+          "-y": {
+            "time_s": 41.84,
+            "state_index": 523,
+            "phase": null,
+            "grasp": 4,
+            "dwell_s": 0.24,
+            "visible_fraction": 0.898,
+            "normal_dot": 0.7473,
+            "visible_pixels": 1920.4
+          }
+        },
+        "missing_faces": [
+          "+x",
+          "-x",
+          "+y",
+          "+z",
+          "-z"
+        ],
+        "first_seen_on_grasp": {
+          "-y": 4
+        },
+        "views_across_grasps": false,
+        "surface_sample_coverage": {
+          "+x": 0.0,
+          "-x": 0.0,
+          "+y": 0.0,
+          "-y": 0.898,
+          "+z": 0.0,
+          "-z": 0.0
+        },
+        "supported_regrasps": [
+          [
+            26.080000000000002,
+            32.160000000000004
+          ],
+          [
+            33.84,
+            34.24
+          ],
+          [
+            34.88,
+            38.72
+          ]
+        ],
+        "handoff": {
+          "measured_dwell_s": 0.4799999999999969,
+          "final_phase_ok": true,
+          "continuous_airborne_pinch": false,
+          "max_position_error_m": 0.11841364140099558,
+          "max_rotation_error_deg": 45.67561433448225,
+          "max_drift_m": 1.0695736136767664e-06,
+          "max_linear_speed_m_s": 0.030237603932619095,
+          "max_angular_speed_rad_s": 3.738677978515625,
+          "max_arm_speed_rad_s": 0.539428174495697
+        },
+        "stable_oriented_hover": false,
+        "target_lift": true,
+        "target_max_z_m": 0.102437324821949,
+        "geometrically_visible_faces": 1,
+        "target_slot_color": "baby_blue",
+        "layout_seed": 1827993765,
+        "start_dz_mm": 7.308848202228546,
+        "approach_blockers": 2,
+        "contacted_blockers": 1,
+        "measured_clearances": [],
+        "clearance_then_pick": false,
+        "wrong_grasp_slots": [],
+        "distractor_centers_outside_rim": 0,
+        "physical_inspection": false
+      },
+      {
+        "duration_s": 56.0,
+        "shots": {},
+        "missing_faces": [
+          "+x",
+          "-x",
+          "+y",
+          "-y",
+          "+z",
+          "-z"
+        ],
+        "first_seen_on_grasp": {},
+        "views_across_grasps": false,
+        "surface_sample_coverage": {
+          "+x": 0.0,
+          "-x": 0.0,
+          "+y": 0.0,
+          "-y": 0.0,
+          "+z": 0.0,
+          "-z": 0.0
+        },
+        "supported_regrasps": [],
+        "handoff": {
+          "measured_dwell_s": 0.4799999999999969,
+          "final_phase_ok": true,
+          "continuous_airborne_pinch": false,
+          "max_position_error_m": 0.11751650927190604,
+          "max_rotation_error_deg": 129.23408107500717,
+          "max_drift_m": 6.717572887282586e-06,
+          "max_linear_speed_m_s": 0.014181381091475487,
+          "max_angular_speed_rad_s": 1.6359304189682007,
+          "max_arm_speed_rad_s": 0.8965614438056946
+        },
+        "stable_oriented_hover": false,
+        "target_lift": false,
+        "target_max_z_m": 0.08103352785110474,
+        "geometrically_visible_faces": 0,
+        "target_slot_color": "yellow",
+        "layout_seed": 1734496617,
+        "start_dz_mm": 1.223348081111908,
+        "approach_blockers": 0,
+        "contacted_blockers": 0,
+        "measured_clearances": [],
+        "clearance_then_pick": false,
+        "wrong_grasp_slots": [],
+        "distractor_centers_outside_rim": 0,
+        "physical_inspection": false
+      },
+      {
+        "duration_s": 56.0,
+        "shots": {},
+        "missing_faces": [
+          "+x",
+          "-x",
+          "+y",
+          "-y",
+          "+z",
+          "-z"
+        ],
+        "first_seen_on_grasp": {},
+        "views_across_grasps": false,
+        "surface_sample_coverage": {
+          "+x": 0.0,
+          "-x": 0.0,
+          "+y": 0.0,
+          "-y": 0.0,
+          "+z": 0.0,
+          "-z": 0.0
+        },
+        "supported_regrasps": [],
+        "handoff": {
+          "measured_dwell_s": 0.4799999999999969,
+          "final_phase_ok": true,
+          "continuous_airborne_pinch": false,
+          "max_position_error_m": 0.11584793410824056,
+          "max_rotation_error_deg": 98.36505884701877,
+          "max_drift_m": 1.650544305675794e-07,
+          "max_linear_speed_m_s": 3.4367593571005273e-07,
+          "max_angular_speed_rad_s": 1.3513656085706316e-05,
+          "max_arm_speed_rad_s": 4.80646276473999
+        },
+        "stable_oriented_hover": false,
+        "target_lift": false,
+        "target_max_z_m": 0.009600000455975533,
+        "geometrically_visible_faces": 0,
+        "target_slot_color": "white_checker",
+        "layout_seed": 504599850,
+        "start_dz_mm": -0.37126243114471436,
+        "approach_blockers": 2,
+        "contacted_blockers": 1,
+        "measured_clearances": [],
+        "clearance_then_pick": false,
+        "wrong_grasp_slots": [],
+        "distractor_centers_outside_rim": 0,
+        "physical_inspection": false
+      },
+      {
+        "duration_s": 56.0,
+        "shots": {},
+        "missing_faces": [
+          "+x",
+          "-x",
+          "+y",
+          "-y",
+          "+z",
+          "-z"
+        ],
+        "first_seen_on_grasp": {},
+        "views_across_grasps": false,
+        "surface_sample_coverage": {
+          "+x": 0.0,
+          "-x": 0.0,
+          "+y": 0.0,
+          "-y": 0.0,
+          "+z": 0.0,
+          "-z": 0.0
+        },
+        "supported_regrasps": [],
+        "handoff": {
+          "measured_dwell_s": 0.4799999999999969,
+          "final_phase_ok": true,
+          "continuous_airborne_pinch": false,
+          "max_position_error_m": 0.11591993339225329,
+          "max_rotation_error_deg": 95.12282436721844,
+          "max_drift_m": 3.0635383154731244e-05,
+          "max_linear_speed_m_s": 0.0014526222366839647,
+          "max_angular_speed_rad_s": 0.09995563328266144,
+          "max_arm_speed_rad_s": 1.850602149963379
+        },
+        "stable_oriented_hover": false,
+        "target_lift": false,
+        "target_max_z_m": 0.010447652079164982,
+        "geometrically_visible_faces": 0,
+        "target_slot_color": "yellow",
+        "layout_seed": 673111499,
+        "start_dz_mm": -3.4180209040641785,
+        "approach_blockers": 2,
+        "contacted_blockers": 2,
+        "measured_clearances": [
+          {
+            "slot": 1,
+            "time_s": 4.4,
+            "gain_mm": 5.847896608186243
+          }
+        ],
+        "clearance_then_pick": false,
+        "wrong_grasp_slots": [],
+        "distractor_centers_outside_rim": 0,
+        "physical_inspection": false
+      },
+      {
+        "duration_s": 56.0,
+        "shots": {},
+        "missing_faces": [
+          "+x",
+          "-x",
+          "+y",
+          "-y",
+          "+z",
+          "-z"
+        ],
+        "first_seen_on_grasp": {},
+        "views_across_grasps": false,
+        "surface_sample_coverage": {
+          "+x": 0.0,
+          "-x": 0.0,
+          "+y": 0.0,
+          "-y": 0.0,
+          "+z": 0.0,
+          "-z": 0.0
+        },
+        "supported_regrasps": [],
+        "handoff": {
+          "measured_dwell_s": 0.4799999999999969,
+          "final_phase_ok": true,
+          "continuous_airborne_pinch": false,
+          "max_position_error_m": 0.11673800001359787,
+          "max_rotation_error_deg": 76.14223462290835,
+          "max_drift_m": 3.759406865810888e-07,
+          "max_linear_speed_m_s": 7.844831770853489e-07,
+          "max_angular_speed_rad_s": 3.1613948522135615e-05,
+          "max_arm_speed_rad_s": 3.7545008659362793
+        },
+        "stable_oriented_hover": false,
+        "target_lift": false,
+        "target_max_z_m": 0.010583952069282532,
+        "geometrically_visible_faces": 0,
+        "target_slot_color": "red",
+        "layout_seed": 616088659,
+        "start_dz_mm": 11.604979634284973,
+        "approach_blockers": 1,
+        "contacted_blockers": 1,
+        "measured_clearances": [],
+        "clearance_then_pick": false,
+        "wrong_grasp_slots": [],
+        "distractor_centers_outside_rim": 0,
+        "physical_inspection": false
+      },
+      {
+        "duration_s": 56.0,
+        "shots": {},
+        "missing_faces": [
+          "+x",
+          "-x",
+          "+y",
+          "-y",
+          "+z",
+          "-z"
+        ],
+        "first_seen_on_grasp": {},
+        "views_across_grasps": false,
+        "surface_sample_coverage": {
+          "+x": 0.0,
+          "-x": 0.0,
+          "+y": 0.0,
+          "-y": 0.0,
+          "+z": 0.0,
+          "-z": 0.0
+        },
+        "supported_regrasps": [],
+        "handoff": {
+          "measured_dwell_s": 0.4799999999999969,
+          "final_phase_ok": true,
+          "continuous_airborne_pinch": false,
+          "max_position_error_m": 0.11127669901174685,
+          "max_rotation_error_deg": 142.90871881091425,
+          "max_drift_m": 1.2254936336830724e-06,
+          "max_linear_speed_m_s": 1.6421085092588328e-05,
+          "max_angular_speed_rad_s": 0.0002505815355107188,
+          "max_arm_speed_rad_s": 1.1731716394424438
+        },
+        "stable_oriented_hover": false,
+        "target_lift": true,
+        "target_max_z_m": 0.1340695321559906,
+        "geometrically_visible_faces": 0,
+        "target_slot_color": "red",
+        "layout_seed": 1016657692,
+        "start_dz_mm": 6.60289078950882,
+        "approach_blockers": 2,
+        "contacted_blockers": 2,
+        "measured_clearances": [],
+        "clearance_then_pick": false,
+        "wrong_grasp_slots": [],
+        "distractor_centers_outside_rim": 0,
+        "physical_inspection": false
+      },
+      {
+        "duration_s": 56.0,
+        "shots": {},
+        "missing_faces": [
+          "+x",
+          "-x",
+          "+y",
+          "-y",
+          "+z",
+          "-z"
+        ],
+        "first_seen_on_grasp": {},
+        "views_across_grasps": false,
+        "surface_sample_coverage": {
+          "+x": 0.0,
+          "-x": 0.0,
+          "+y": 0.0,
+          "-y": 0.0,
+          "+z": 0.0,
+          "-z": 0.0
+        },
+        "supported_regrasps": [],
+        "handoff": {
+          "measured_dwell_s": 0.4799999999999969,
+          "final_phase_ok": true,
+          "continuous_airborne_pinch": false,
+          "max_position_error_m": 0.15442362329830014,
+          "max_rotation_error_deg": 129.90922180911673,
+          "max_drift_m": 0.0,
+          "max_linear_speed_m_s": 3.1030967319366567e-16,
+          "max_angular_speed_rad_s": 1.5623122912554466e-14,
+          "max_arm_speed_rad_s": 0.6382806301116943
+        },
+        "stable_oriented_hover": false,
+        "target_lift": true,
+        "target_max_z_m": 0.128936767578125,
+        "geometrically_visible_faces": 0,
+        "target_slot_color": "white_checker",
+        "layout_seed": 1834824335,
+        "start_dz_mm": -3.2455772161483765,
+        "approach_blockers": 3,
+        "contacted_blockers": 1,
+        "measured_clearances": [],
+        "clearance_then_pick": false,
+        "wrong_grasp_slots": [],
+        "distractor_centers_outside_rim": 0,
+        "physical_inspection": false
+      },
+      {
+        "duration_s": 56.0,
+        "shots": {},
+        "missing_faces": [
+          "+x",
+          "-x",
+          "+y",
+          "-y",
+          "+z",
+          "-z"
+        ],
+        "first_seen_on_grasp": {},
+        "views_across_grasps": false,
+        "surface_sample_coverage": {
+          "+x": 0.0,
+          "-x": 0.0,
+          "+y": 0.0,
+          "-y": 0.0,
+          "+z": 0.0,
+          "-z": 0.0
+        },
+        "supported_regrasps": [],
+        "handoff": {
+          "measured_dwell_s": 0.4799999999999969,
+          "final_phase_ok": true,
+          "continuous_airborne_pinch": false,
+          "max_position_error_m": 0.11643728648611698,
+          "max_rotation_error_deg": 93.90734095911385,
+          "max_drift_m": 7.591398798467708e-07,
+          "max_linear_speed_m_s": 0.014197631739079952,
+          "max_angular_speed_rad_s": 1.6351855993270874,
+          "max_arm_speed_rad_s": 2.2798726558685303
+        },
+        "stable_oriented_hover": false,
+        "target_lift": true,
+        "target_max_z_m": 0.08754022419452667,
+        "geometrically_visible_faces": 0,
+        "target_slot_color": "yellow",
+        "layout_seed": 1740573504,
+        "start_dz_mm": -9.231001138687134,
+        "approach_blockers": 3,
+        "contacted_blockers": 2,
+        "measured_clearances": [
+          {
+            "slot": 3,
+            "time_s": 3.84,
+            "gain_mm": 5.588080209072512
+          },
+          {
+            "slot": 5,
+            "time_s": 3.2800000000000002,
+            "gain_mm": 4.519429738888907
+          }
+        ],
+        "clearance_then_pick": true,
+        "wrong_grasp_slots": [],
+        "distractor_centers_outside_rim": 0,
+        "physical_inspection": false
+      }
+    ]
+  }
+}

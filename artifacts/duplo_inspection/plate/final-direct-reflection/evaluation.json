@@ -1,0 +1,367 @@
+{
+  "task": "duplo_plate_camera_recurrent_v1",
+  "student_checkpoint": "artifacts/duplo_inspection/plate/student-visual-feedback/student.pt",
+  "duration_s": 56.0,
+  "visual_acquisition": false,
+  "profile": "reflection",
+  "cases": [
+    {
+      "case_id": 0,
+      "seed": 104927,
+      "layout_seed": 361426054,
+      "placement_id": "0",
+      "colors": [
+        "red",
+        "white_checker",
+        "red",
+        "red",
+        "yellow",
+        "baby_blue"
+      ],
+      "start_tip_xyz": [
+        0.24348564445972443,
+        0.011826373636722565,
+        0.08575275540351868
+      ],
+      "start_achieved_offset": [
+        0.00033351778984069824,
+        -0.0005779890343546867,
+        -0.0008480846881866455
+      ],
+      "wrong_object_lifts": 1,
+      "final_completion_probability": 0.004732127301394939,
+      "student_stopped": false,
+      "height_group": "middle"
+    },
+    {
+      "case_id": 1,
+      "seed": 104927,
+      "layout_seed": 1084117511,
+      "placement_id": "5",
+      "colors": [
+        "yellow",
+        "baby_blue",
+        "red",
+        "white_checker",
+        "red",
+        "red"
+      ],
+      "start_tip_xyz": [
+        0.23815107345581055,
+        0.016514582559466362,
+        0.07633829116821289
+      ],
+      "start_achieved_offset": [
+        0.001291900873184204,
+        -0.00170997716486454,
+        -0.010263495147228241
+      ],
+      "wrong_object_lifts": 1,
+      "final_completion_probability": 0.001563752070069313,
+      "student_stopped": false,
+      "height_group": "low"
+    },
+    {
+      "case_id": 2,
+      "seed": 104927,
+      "layout_seed": 1837601415,
+      "placement_id": "10",
+      "colors": [
+        "red",
+        "white_checker",
+        "red",
+        "red",
+        "baby_blue",
+        "yellow"
+      ],
+      "start_tip_xyz": [
+        0.22969435155391693,
+        0.0013505974784493446,
+        0.09458532929420471
+      ],
+      "start_achieved_offset": [
+        0.0013561397790908813,
+        0.0012184118386358023,
+        0.007998242974281311
+      ],
+      "wrong_object_lifts": 1,
+      "final_completion_probability": 0.0002974435919895768,
+      "student_stopped": false,
+      "height_group": "high"
+    },
+    {
+      "case_id": 3,
+      "seed": 104927,
+      "layout_seed": 303589622,
+      "placement_id": "15",
+      "colors": [
+        "baby_blue",
+        "red",
+        "red",
+        "yellow",
+        "red",
+        "white_checker"
+      ],
+      "start_tip_xyz": [
+        0.2340267449617386,
+        0.003207187168300152,
+        0.07732321321964264
+      ],
+      "start_achieved_offset": [
+        0.0008302479982376099,
+        0.0011273599229753017,
+        -0.009267233312129974
+      ],
+      "wrong_object_lifts": 0,
+      "final_completion_probability": 0.002175186527892947,
+      "student_stopped": false,
+      "height_group": "low"
+    },
+    {
+      "case_id": 4,
+      "seed": 104927,
+      "layout_seed": 1827993765,
+      "placement_id": "20",
+      "colors": [
+        "baby_blue",
+        "red",
+        "red",
+        "white_checker",
+        "yellow",
+        "red"
+      ],
+      "start_tip_xyz": [
+        0.2289889007806778,
+        0.00021308287978172302,
+        0.09389486908912659
+      ],
+      "start_achieved_offset": [
+        -0.0010324716567993164,
+        0.0019009144743904471,
+        0.007308848202228546
+      ],
+      "wrong_object_lifts": 0,
+      "final_completion_probability": 0.0013187853619456291,
+      "student_stopped": false,
+      "height_group": "high"
+    },
+    {
+      "case_id": 5,
+      "seed": 104927,
+      "layout_seed": 1734496617,
+      "placement_id": "25",
+      "colors": [
+        "yellow",
+        "red",
+        "white_checker",
+        "baby_blue",
+        "red",
+        "red"
+      ],
+      "start_tip_xyz": [
+        0.2234312891960144,
+        0.012617223896086216,
+        0.08781991899013519
+      ],
+      "start_achieved_offset": [
+        -0.0013945996761322021,
+        -0.0014148065820336342,
+        0.001223348081111908
+      ],
+      "wrong_object_lifts": 0,
+      "final_completion_probability": 0.0019482854986563325,
+      "student_stopped": false,
+      "height_group": "middle"
+    },
+    {
+      "case_id": 6,
+      "seed": 104927,
+      "layout_seed": 504599850,
+      "placement_id": "30",
+      "colors": [
+        "white_checker",
+        "yellow",
+        "red",
+        "baby_blue",
+        "red",
+        "red"
+      ],
+      "start_tip_xyz": [
+        0.24097523093223572,
+        0.02056657150387764,
+        0.08623230457305908
+      ],
+      "start_achieved_offset": [
+        0.00015428662300109863,
+        0.001156151294708252,
+        -0.00037126243114471436
+      ],
+      "wrong_object_lifts": 0,
+      "final_completion_probability": 0.0001929918653331697,
+      "student_stopped": false,
+      "height_group": "middle"
+    },
+    {
+      "case_id": 7,
+      "seed": 104927,
+      "layout_seed": 673111499,
+      "placement_id": "35",
+      "colors": [
+        "yellow",
+        "baby_blue",
+        "red",
+        "red",
+        "white_checker",
+        "red"
+      ],
+      "start_tip_xyz": [
+        0.22997644543647766,
+        -0.0035983631387352943,
+        0.08316625654697418
+      ],
+      "start_achieved_offset": [
+        0.002728000283241272,
+        -0.0011483612470328808,
+        -0.0034180209040641785
+      ],
+      "wrong_object_lifts": 0,
+      "final_completion_probability": 0.0002995463728439063,
+      "student_stopped": false,
+      "height_group": "middle"
+    },
+    {
+      "case_id": 8,
+      "seed": 104927,
+      "layout_seed": 616088659,
+      "placement_id": "40",
+      "colors": [
+        "red",
+        "yellow",
+        "red",
+        "red",
+        "white_checker",
+        "baby_blue"
+      ],
+      "start_tip_xyz": [
+        0.22811070084571838,
+        0.014564364217221737,
+        0.09820324182510376
+      ],
+      "start_achieved_offset": [
+        -0.00023347139358520508,
+        -0.001006484031677246,
+        0.011604979634284973
+      ],
+      "wrong_object_lifts": 0,
+      "final_completion_probability": 3.59054101863876e-05,
+      "student_stopped": false,
+      "height_group": "high"
+    },
+    {
+      "case_id": 9,
+      "seed": 104927,
+      "layout_seed": 1016657692,
+      "placement_id": "45",
+      "colors": [
+        "red",
+        "red",
+        "white_checker",
+        "red",
+        "baby_blue",
+        "yellow"
+      ],
+      "start_tip_xyz": [
+        0.24447005987167358,
+        0.011515473946928978,
+        0.09320354461669922
+      ],
+      "start_achieved_offset": [
+        0.0016827583312988281,
+        -0.0007870635017752647,
+        0.00660289078950882
+      ],
+      "wrong_object_lifts": 0,
+      "final_completion_probability": 0.0003185590903740376,
+      "student_stopped": false,
+      "height_group": "high"
+    },
+    {
+      "case_id": 10,
+      "seed": 104927,
+      "layout_seed": 1834824335,
+      "placement_id": "50",
+      "colors": [
+        "white_checker",
+        "red",
+        "red",
+        "yellow",
+        "red",
+        "baby_blue"
+      ],
+      "start_tip_xyz": [
+        0.23511067032814026,
+        0.004255518317222595,
+        0.0833495706319809
+      ],
+      "start_achieved_offset": [
+        -0.0010323673486709595,
+        -0.0027969847433269024,
+        -0.0032455772161483765
+      ],
+      "wrong_object_lifts": 0,
+      "final_completion_probability": 0.0025512701831758022,
+      "student_stopped": false,
+      "height_group": "middle"
+    },
+    {
+      "case_id": 11,
+      "seed": 104927,
+      "layout_seed": 1740573504,
+      "placement_id": "55",
+      "colors": [
+        "yellow",
+        "red",
+        "red",
+        "baby_blue",
+        "red",
+        "white_checker"
+      ],
+      "start_tip_xyz": [
+        0.2431834191083908,
+        -0.005148753523826599,
+        0.07735758274793625
+      ],
+      "start_achieved_offset": [
+        -0.0005936324596405029,
+        5.6311022490262985e-05,
+        -0.009231001138687134
+      ],
+      "wrong_object_lifts": 0,
+      "final_completion_probability": 0.0011897558579221368,
+      "student_stopped": false,
+      "height_group": "low"
+    }
+  ],
+  "height_groups": {
+    "low": {
+      "trials": 3,
+      "wrong_object_lifts": 1
+    },
+    "middle": {
+      "trials": 5,
+      "wrong_object_lifts": 1
+    },
+    "high": {
+      "trials": 4,
+      "wrong_object_lifts": 1
+    }
+  },
+  "timing": {
+    "camera_s": 35.6091921521147,
+    "inference_s": 77.62753891618922
+  },
+  "wrong_object_lifts": 3,
+  "six_face_success": "requires separate offline physical/camera certification",
+  "vla_ready": false,
+  "readiness_reason": "learned completion alone never authorizes VLA handoff"
+}

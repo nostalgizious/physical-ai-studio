@@ -47,7 +47,8 @@ from twocam_scene import PLATE_FLOOR_Z, YELLOW_CENTER
 WH = (480, 270)
 CAMERAS = (("top", "cam_high"), ("side", "cam_low"))
 PARAMETERS = ("plate_dx_m", "plate_dy_m", "base_dz_m", *(f"{name}_offset_rad" for name in JOINTS))
-BOUNDS = np.array([0.06, 0.06, 0.03, 0.35, 0.35, 0.35, 0.35, 0.5, 0.5])
+BOUNDS = np.array([0.06, 0.06, 0.03, 0.35, 0.35, 0.35, 0.35, np.pi, 0.6])
+ROLL, GRIPPER = 7, 8
 
 
 class ArmRenderer:
@@ -61,6 +62,8 @@ class ArmRenderer:
                         ("base", "shoulder", "upper_arm", "lower_arm", "wrist", "gripper", "camera_mount",
                          "moving_jaw_so101_v1")}
         self.is_robot = np.array([self.model.geom_bodyid[g] in robot_bodies for g in range(self.model.ngeom)] + [False])
+        hand = {self.model.body(name).id for name in ("gripper", "moving_jaw_so101_v1")}
+        self.is_hand = np.array([self.model.geom_bodyid[g] in hand for g in range(self.model.ngeom)] + [False])
         brick = self.model.body("duplo_brick")
         self.data.qpos[self.model.jnt_qposadr[brick.jntadr[0]]: self.model.jnt_qposadr[brick.jntadr[0]] + 3] = (5, 5, 0)
         self.nominal = {}
@@ -74,7 +77,7 @@ class ArmRenderer:
         self.renderer = mujoco.Renderer(self.model, WH[1], WH[0])
         self.renderer.enable_segmentation_rendering()
 
-    def masks(self, joints: np.ndarray, plate_offset: np.ndarray) -> dict[str, np.ndarray]:
+    def masks(self, joints: np.ndarray, plate_offset: np.ndarray, hand: bool = False) -> dict[str, np.ndarray]:
         """``plate_offset``: real plate centre minus the simulator's, in the base frame."""
         self.data.qpos[self.qadr] = joints
         for _, name in CAMERAS:
@@ -83,7 +86,7 @@ class ArmRenderer:
         result = {}
         for _, name in CAMERAS:
             self.renderer.update_scene(self.data, camera=name)
-            result[name] = self.is_robot[self.renderer.render()[..., 0]]
+            result[name] = (self.is_hand if hand else self.is_robot)[self.renderer.render()[..., 0]]
         return result
 
 
@@ -147,26 +150,64 @@ def predicted(renderer: ArmRenderer, sample: dict, parameters: np.ndarray) -> di
     return {name: (now[name] ^ before[name]) & sample["valid"][name] for name in now}
 
 
-def overlap(renderer: ArmRenderer, samples: list[dict], parameters: np.ndarray, blur: float) -> float:
-    """Mean soft intersection-over-union of predicted and observed changed pixels."""
+def hand_regions(renderer: ArmRenderer, samples: list[dict], parameters: np.ndarray) -> None:
+    """Per sample and camera: the pixels the gripper can cover at any wrist roll."""
+    kernel = np.ones((31, 31), np.uint8)
+    for sample in samples:
+        region = {name: np.zeros(WH[::-1], bool) for _, name in CAMERAS}
+        for roll in np.radians(np.arange(-180, 180, 45)):
+            candidate = parameters.copy()
+            candidate[ROLL] = roll
+            for name, mask in renderer.masks(sample["q"] + candidate[3:], candidate[:3], hand=True).items():
+                region[name] |= mask
+        sample["hand"] = {name: cv2.dilate(mask.astype(np.uint8), kernel).astype(bool) for name, mask in region.items()}
+
+
+def overlap(renderer: ArmRenderer, samples: list[dict], parameters: np.ndarray, blur: float, hand: bool = False) -> float:
+    """Mean soft intersection-over-union of predicted and observed changed pixels.
+
+    ``hand`` scores only the pixels around the gripper (``hand_regions``), where the
+    wrist roll and the jaw opening show.
+    """
     total = 0.0
     for sample in samples:
         masks = predicted(renderer, sample, parameters)
         for name, mask in masks.items():
             a, b = mask.astype(np.float32), sample["changed"][name].astype(np.float32)
+            if hand:
+                a, b = a * sample["hand"][name], b * sample["hand"][name]
             if blur > 0:
                 a, b = cv2.GaussianBlur(a, (0, 0), blur), cv2.GaussianBlur(b, (0, 0), blur)
             total += float(np.minimum(a, b).sum() / max(float(np.maximum(a, b).sum()), 1.0))
     return total / (2 * len(samples))
 
 
-def fit(renderer: ArmRenderer, samples: list[dict], start: np.ndarray, free: np.ndarray, blurs=(8.0, 3.0)) -> np.ndarray:
+def fit_hand(renderer: ArmRenderer, samples: list[dict], parameters: np.ndarray) -> tuple[np.ndarray, list]:
+    """Wrist roll and jaw opening: a grid first (the silhouette repeats with roll), then a local fit."""
+    hovers = samples[2::3]  # the last frame of each episode: jaws over the plate, in both views
+    hand_regions(renderer, hovers, parameters)
+    scan = []
+    for roll in np.radians(np.arange(-180, 180, 15)):
+        for gripper in np.radians((-20, 0, 20)):
+            candidate = parameters.copy()
+            candidate[[ROLL, GRIPPER]] = roll, gripper
+            scan.append((overlap(renderer, hovers, candidate, 2.0, hand=True), float(roll), float(gripper)))
+    best = max(scan)
+    free = np.zeros(len(parameters), bool)
+    free[[ROLL, GRIPPER]] = True
+    start = parameters.copy()
+    start[[ROLL, GRIPPER]] = best[1:]
+    return fit(renderer, hovers, start, free, blurs=(2.0,), hand=True), sorted(scan, reverse=True)[:8]
+
+
+def fit(renderer: ArmRenderer, samples: list[dict], start: np.ndarray, free: np.ndarray, blurs=(8.0, 3.0),
+        hand: bool = False) -> np.ndarray:
     parameters = start.copy()
     for blur in blurs:
         def loss(x, blur=blur):
             candidate = parameters.copy()
             candidate[free] = x
-            return 1.0 - overlap(renderer, samples, candidate, blur)
+            return 1.0 - overlap(renderer, samples, candidate, blur, hand)
 
         result = minimize(loss, parameters[free], method="Powell", bounds=list(zip(-BOUNDS[free], BOUNDS[free], strict=True)),
                           options={"xtol": 5e-4, "ftol": 1e-4, "maxiter": 4})
@@ -208,7 +249,17 @@ def main() -> None:
     renderer = ArmRenderer()
     zero = np.zeros(len(PARAMETERS))
     free = np.array([name not in args.fix for name in PARAMETERS])
-    fitted = fit(renderer, train, zero, free)
+    # The arm's silhouette hardly changes with wrist roll or jaw opening: first everything else,
+    # then those two from the pixels around the gripper, then everything else once more.
+    arm = free.copy()
+    arm[[ROLL, GRIPPER]] = False
+    fitted = fit(renderer, train, zero, arm)
+    scan = []
+    if free[ROLL] or free[GRIPPER]:
+        fitted, scan = fit_hand(renderer, train, fitted)
+        fitted = fit(renderer, train, fitted, arm, blurs=(3.0,))
+    hovers = held_out[2::3]
+    hand_regions(renderer, hovers, fitted)
     report = {
         "dataset": str(args.dataset), "config": str(args.config), "samples": {"fit": len(train), "held_out": len(held_out)},
         "parameters": dict(zip(PARAMETERS, fitted.round(5).tolist(), strict=True)),
@@ -217,6 +268,9 @@ def main() -> None:
         "overlap": {split: {"before": round(overlap(renderer, group, zero, 0.0), 3),
                             "after": round(overlap(renderer, group, fitted, 0.0), 3)}
                     for split, group in (("fit", train), ("held_out", held_out))},
+        "gripper_overlap_held_out": {"before": round(overlap(renderer, hovers, zero, 0.0, hand=True), 3),
+                                     "after": round(overlap(renderer, hovers, fitted, 0.0, hand=True), 3)},
+        "roll_scan_best": [[round(score, 3), round(np.degrees(roll)), round(np.degrees(gripper))] for score, roll, gripper in scan],
         "seconds": round(time.time() - started, 1),
     }
     for sample in held_out[2::3][:6]:

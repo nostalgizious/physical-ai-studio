@@ -4,6 +4,8 @@ Run these commands from the `physical-ai-studio` checkout. The policy takes over
 
 ## Local setup
 
+The hackathon branch includes the two presentation student checkpoints, the OpenVINO packages for `xxmnca6w/model_0` and `ebdp6vrt/model_0`, and the MuJoCo scene assets. To rerun the original simulated episodes, fetch the wide-layout reference bank and teacher with `--with-sim-inputs` below. A physical deployment uses the operator's own rig configuration and Studio motor calibration.
+
 This checkout has a Python 3.12 environment at `.venv-duplo`. On another Linux machine, create it with the same Physical AI Runtime, OpenVINO and native student dependencies.
 
 ```bash
@@ -112,7 +114,7 @@ config=/path/to/rig.json
 
 The last command runs in **shadow**. It reads joints and RGB, warms the model, and logs proposed motion while leaving servo configuration, torque and setpoints alone. Check pose directions, camera freshness, timing and proposed targets. Shadow uses host acquisition timestamps to pair streams. Hardware exposure synchronization requires verification on the rig.
 
-For the connected follower `5C94083107`, run the local launcher from the Studio checkout. The optional argument sets the duration in seconds.
+On the original workstation, the local rig directory for follower `5C94083107` also contains a shadow launcher. The optional argument sets the duration in seconds. Use the commands above with your own rig configuration on a fresh checkout.
 
 ```bash
 artifacts/duplo_inspection/twocam/deployment/rig-5C94083107/shadow.sh 30
